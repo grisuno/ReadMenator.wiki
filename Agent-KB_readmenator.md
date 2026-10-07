@@ -1,0 +1,496 @@
+# Subsystem: readmenator (page 1 of 3)
+Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-KB_readmenator_p2), [KB_readmenator_p3.md](Agent-KB_readmenator_p3)
+
+## readmenator/__init__.py
+- Doc: ReadMenator -- Zero-token polyglot codebase knowledge graph generator.
+- Layer: utility
+- Language: py
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_category.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_diagrams.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_mcp_server.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rank.py), [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_readme_injector.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_uml.py)
+
+## readmenator/__main__.py
+- Doc: Command line entry point: argument parsing and subcommand dispatch.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `build_parser` (function, line 18) `def build_parser()`
+  - `_run_tests` (function, line 121) `def _run_tests()`
+  - `main` (function, line 136) `def main()`
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_mcp_server.py)
+- Imported by: [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator.py)
+
+## readmenator/_agent_injector.py
+- Doc: Injects KNOWLEDGE_BASE.md references into AI agent instruction files.
+- Layer: infrastructure
+- Language: py
+- Symbols:
+  - `ensure_readmenator_installed` (function, line 101) `def ensure_readmenator_installed()`
+  - `AgentInjector` (class, line 123) `class AgentInjector`
+  - `__init__` (method, line 134) `def __init__(self, kb_filename, agent_output_dir, agent_files, agent_globs, wiki_output_dir)`
+  - `inject` (method, line 148) `def inject(self, project_root)`
+  - `remove` (method, line 166) `def remove(self, project_root)`
+  - `find_agent_files` (method, line 179) `def find_agent_files(self, project_root)`
+  - `_find_agent_files` (method, line 183) `def _find_agent_files(self, root)`
+  - `_inject_single` (method, line 197) `def _inject_single(self, path)`
+  - `_extract_current_injection` (method, line 235) `def _extract_current_injection(content)`
+  - `_remove_old_injection` (method, line 244) `def _remove_old_injection(content)`
+  - `_remove_single` (method, line 254) `def _remove_single(self, path)`
+  - `_build_injection` (method, line 270) `def _build_injection(self, fmt)`
+  - `_build_mdc_injection` (method, line 282) `def _build_mdc_injection(self)`
+  - `_prepend_mdc_frontmatter` (method, line 287) `def _prepend_mdc_frontmatter(content, injection)`
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_injector.py), [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_output.py)
+
+## readmenator/_agent_output.py
+- Doc: Agent-friendly output generator for ReadMenator.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `AgentOutputGenerator` (class, line 70) `class AgentOutputGenerator`
+  - `__init__` (method, line 77) `def __init__(self, config)`
+  - `generate` (method, line 81) `def generate(self, nodes, edges, resolved_edges, analysis, analysis_v2, findings, layers, project_root)`
+  - `_infer_subsystems` (method, line 137) `def _infer_subsystems(self, nodes)`
+  - `_build_index` (method, line 172) `def _build_index(self, nodes, subsystems, imported_by)`
+  - `_build_architecture` (method, line 204) `def _build_architecture(self, edges, resolved_edges, nodes)`
+  - `_build_security` (method, line 256) `def _build_security(self, findings, nodes)`
+  - `_enclosing_symbol` (method, line 292) `def _enclosing_symbol(symbols, line)`
+  - `_is_public` (method, line 302) `def _is_public(self, sym)`
+  - `_qualified_names` (method, line 309) `def _qualified_names(symbols)`
+  - `_build_api` (method, line 327) `def _build_api(self, nodes, resolved_map, imported_by, layers)`
+  - `_build_manifest` (method, line 385) `def _build_manifest(self, nodes, edges, resolved_edges, findings, project_root, subsystems, layers, out_dir)`
+  - `_entrypoints` (method, line 457) `def _entrypoints(self, nodes, layers)`
+  - `_inventory` (method, line 468) `def _inventory(self, out_dir)`
+  - `_build_symbols` (method, line 481) `def _build_symbols(self, nodes)`
+  - `_closed_loop` (method, line 496) `def _closed_loop(cycle)`
+  - `_build_gotchas` (method, line 503) `def _build_gotchas(self, analysis, analysis_v2, nodes, layers, imported_by)`
+  - `_safe_name` (method, line 626) `def _safe_name(name)`
+  - `_write_subsystem_files` (method, line 633) `def _write_subsystem_files(self, out_dir, subsystems, resolved_map, imported_by, layers)`
+  - `_build_subsystem_content` (method, line 648) `def _build_subsystem_content(self, name, file_nodes, resolved_map, imported_by, layers)`
+  - `_write_recipes` (method, line 698) `def _write_recipes(self, recipes_dir, analysis, analysis_v2, findings, layers)`
+  - `_deps_by_source` (method, line 826) `def _deps_by_source(resolved_map)`
+  - `_build_resolved_map` (method, line 836) `def _build_resolved_map(resolved_edges)`
+  - `_build_imported_by_map` (method, line 846) `def _build_imported_by_map(resolved_edges)`
+  - `_page_name` (method, line 856) `def _page_name(filename, page)`
+  - `_split_units` (method, line 864) `def _split_units(body, is_table)`
+  - `_chunk_unit` (method, line 877) `def _chunk_unit(unit, budget)`
+  - `_paginate` (method, line 894) `def _paginate(self, filename, content)`
+  - `_write_paged` (method, line 933) `def _write_paged(self, out_dir, filename, content)`
+  - `_prune_owned` (method, line 943) `def _prune_owned(out_dir)`
+  - `_write` (method, line 950) `def _write(path, content)`
+  - `keep` (method, line 522) `def keep(file_id)`
+- Depends on: [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_gitmeta.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_purpose.py), [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_resolver.py), [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_security.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_output.py)
+
+## readmenator/_analyzer.py
+- Doc: Graph analysis engine for the readmenator knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `dominant_directory` (function, line 22) `def dominant_directory(file_ids)`
+  - `GraphAnalyzer` (class, line 40) `class GraphAnalyzer`
+  - `__init__` (method, line 48) `def __init__(self, config)`
+  - `analyze` (method, line 56) `def analyze(self, nodes, edges, resolved_edges)`
+  - `_build_adjacency` (method, line 109) `def _build_adjacency(self, nodes, edges)`
+  - `_build_reverse_adjacency` (method, line 123) `def _build_reverse_adjacency(self, adjacency)`
+  - `_compute_god_nodes` (method, line 133) `def _compute_god_nodes(self, nodes, adjacency, reverse_adjacency)`
+  - `_detect_communities` (method, line 155) `def _detect_communities(self, nodes, adjacency)`
+  - `_merge_small_communities` (method, line 217) `def _merge_small_communities(self, groups, adjacency, weights)`
+  - `_vote_weights` (method, line 264) `def _vote_weights(self, file_ids, adjacency)`
+  - `_label_communities` (method, line 281) `def _label_communities(self, nodes, communities)`
+  - `_core_file` (method, line 308) `def _core_file(members, node_map)`
+  - `_build_community_map` (method, line 328) `def _build_community_map(self, communities)`
+  - `_compute_cohesion` (method, line 338) `def _compute_cohesion(self, communities, adjacency)`
+  - `_find_surprising_connections` (method, line 363) `def _find_surprising_connections(self, nodes, adjacency, community_map)`
+  - `_shortest_path_communities` (method, line 403) `def _shortest_path_communities(self, source, target, adjacency, community_map)`
+  - `_suggest_questions` (method, line 430) `def _suggest_questions(self, nodes, god_nodes, communities, community_labels, surprising, adjacency)`
+  - `is_test` (method, line 314) `def is_test(fid)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_wiki.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_analyzer.py)
+
+## readmenator/_app.py
+- Doc: Application orchestrator: scan, resolve, analyze, and write every output.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `readmenatorApplication` (class, line 43) `class readmenatorApplication`
+  - `__init__` (method, line 44) `def __init__(self, config)`
+  - `_scan` (method, line 53) `def _scan(self, target_dir)`
+  - `_scan_with_content` (method, line 61) `def _scan_with_content(self, target_dir)`
+  - `_resolve_imports` (method, line 71) `def _resolve_imports(self, nodes, edges, target_dir)`
+  - `run` (method, line 90) `def run(self, target_dir, resolve_imports, run_analysis, run_security, run_v2_analysis)`
+  - `check_freshness` (method, line 214) `def check_freshness(self, target_dir)`
+  - `_maybe_refresh_pages` (method, line 241) `def _maybe_refresh_pages(self, root)`
+  - `_maybe_publish_github_wiki` (method, line 259) `def _maybe_publish_github_wiki(self, root)`
+  - `publish_github_wiki` (method, line 265) `def publish_github_wiki(self, target_dir, dry_run)`
+  - `_write_sidecar_outputs` (method, line 279) `def _write_sidecar_outputs(self, root, findings, analysis_v2)`
+  - `_inject_readme_link` (method, line 305) `def _inject_readme_link(self, root)`
+  - `_inject_agent_files` (method, line 313) `def _inject_agent_files(self, root)`
+  - `generate_uml_code` (method, line 321) `def generate_uml_code(self, target_dir, language, output_path)`
+  - `_log_summary` (method, line 333) `def _log_summary(self, nodes, edges, root, resolved_edges, analysis, layer_summary, analysis_v2, findings)`
+  - `update` (method, line 388) `def update(self, target_dir, run_security)`
+  - `_scan_for_cache` (method, line 493) `def _scan_for_cache(self, root, cache)`
+  - `query` (method, line 511) `def query(self, target_dir, question)`
+  - `explain` (method, line 516) `def explain(self, target_dir, symbol_name)`
+  - `find_path` (method, line 528) `def find_path(self, target_dir, symbol_a, symbol_b)`
+  - `summary` (method, line 541) `def summary(self, target_dir)`
+  - `rank_query` (method, line 546) `def rank_query(self, target_dir, query, top_n)`
+  - `rebuild` (method, line 576) `def rebuild(self, target_dir, run_security)`
+  - `analyze` (method, line 579) `def analyze(self, target_dir)`
+  - `export_json` (method, line 583) `def export_json(self, target_dir, output_path)`
+  - `export_html` (method, line 594) `def export_html(self, target_dir, output_path)`
+  - `export_svg` (method, line 605) `def export_svg(self, target_dir, output_path)`
+  - `export` (method, line 616) `def export(self, target_dir)`
+  - `export_graphml` (method, line 621) `def export_graphml(self, target_dir, output_path)`
+  - `export_cypher` (method, line 632) `def export_cypher(self, target_dir, output_path)`
+  - `export_obsidian` (method, line 645) `def export_obsidian(self, target_dir, output_dir)`
+  - `export_wiki` (method, line 655) `def export_wiki(self, target_dir, output_dir)`
+  - `lint_wiki` (method, line 678) `def lint_wiki(self, target_dir)`
+  - `export_diagrams` (method, line 696) `def export_diagrams(self, target_dir, output_dir, full)`
+  - `_live_renderer` (method, line 738) `def _live_renderer(self)`
+  - `export_diagram` (method, line 748) `def export_diagram(self, target_dir, kind, output_path, full)`
+  - `export_pages` (method, line 787) `def export_pages(self, target_dir, output_dir, full)`
+  - `export_video` (method, line 826) `def export_video(self, target_dir, output_path)`
+  - `_maybe_export_video` (method, line 850) `def _maybe_export_video(self, root, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2...`
+  - `watch` (method, line 890) `def watch(self, target_dir)`
+  - `audit` (method, line 900) `def audit(self, target_dir)`
+  - `audit_deep` (method, line 907) `def audit_deep(self, target_dir)`
+  - `export_sarif` (method, line 927) `def export_sarif(self, target_dir, output_path)`
+  - `export_rules` (method, line 937) `def export_rules(self, target_dir, output_dir)`
+  - `detect_layers` (method, line 947) `def detect_layers(self, target_dir)`
+  - `lint` (method, line 957) `def lint(self, target_dir)`
+  - `strip_dead_code` (method, line 970) `def strip_dead_code(self, target_dir)`
+  - `generate_cursorrules` (method, line 980) `def generate_cursorrules(self, target_dir)`
+  - `refactor_monolith` (method, line 995) `def refactor_monolith(self, target_dir)`
+  - `on_change` (method, line 894) `def on_change()`
+- Depends on: [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cursorrules_generator.py), [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_dead_code.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_diagrams.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_gh_wiki.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_layers.py), [`readmenator/_linter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_linter.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_query.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rank.py), [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_refactorizer.py), [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_resolver.py), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_video.py), [`readmenator/_watcher.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_watcher.py)
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__init__.py), [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__main__.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_mcp_server.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_diagrams.py), [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_integration.py), [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_mcp_server.py), [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_video.py)
+
+## readmenator/_cache.py
+- Doc: File-content hash cache for incremental scanning and analysis caching.
+- Layer: infrastructure
+- Language: py
+- Symbols:
+  - `FileCache` (class, line 20) `class FileCache`
+  - `source_fingerprint` (method, line 179) `def source_fingerprint(project_root, file_ids)`
+  - `__init__` (method, line 31) `def __init__(self, config, project_root)`
+  - `load` (method, line 38) `def load(self)`
+  - `save` (method, line 49) `def save(self, hashes)`
+  - `compute_hash` (method, line 55) `def compute_hash(self, file_path)`
+  - `compute_hashes` (method, line 64) `def compute_hashes(self, file_paths)`
+  - `find_changed` (method, line 72) `def find_changed(self, file_paths)`
+  - `prune_deleted` (method, line 84) `def prune_deleted(self, current_file_ids)`
+  - `save_analysis` (method, line 95) `def save_analysis(self, key, data)`
+  - `load_analysis` (method, line 118) `def load_analysis(self, key)`
+  - `clear_analysis` (method, line 135) `def clear_analysis(self, key)`
+  - `_prune_analysis_cache` (method, line 155) `def _prune_analysis_cache(self, current_file_ids)`
+  - `has_changed_since_last_analysis` (method, line 166) `def has_changed_since_last_analysis(self, file_paths)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py)
+- Imported by: [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_agent_output.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cache.py)
+
+## readmenator/_category.py
+- Doc: Category theory model for the readmenator code graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `EdgeKind` (class, line 24) `class EdgeKind(str, Enum)`
+  - `Morphism` (class, line 57) `class Morphism`
+  - `Category` (class, line 78) `class Category`
+  - `TypedGraph` (class, line 181) `class TypedGraph`
+  - `build_category_from_edges` (method, line 236) `def build_category_from_edges(edges, resolved_edges, node_ids)`
+  - `_infer_edge_kind` (method, line 278) `def _infer_edge_kind(relation)`
+  - `__str__` (method, line 38) `def __str__(self)`
+  - `weight` (method, line 73) `def weight(self)`
+  - `__init__` (method, line 86) `def __init__(self)`
+  - `add_object` (method, line 92) `def add_object(self, obj_id)`
+  - `add_morphism` (method, line 95) `def add_morphism(self, m)`
+  - `objects` (method, line 103) `def objects(self)`
+  - `morphisms` (method, line 107) `def morphisms(self)`
+  - `outgoing` (method, line 110) `def outgoing(self, obj_id)`
+  - `incoming` (method, line 113) `def incoming(self, obj_id)`
+  - `compose` (method, line 116) `def compose(self, a, b)`
+  - `paths` (method, line 133) `def paths(self, source, target, max_depth)`
+  - `_compose_kind` (method, line 157) `def _compose_kind(a, b)`
+  - `__init__` (method, line 188) `def __init__(self, category)`
+  - `_compute_out_weights` (method, line 197) `def _compute_out_weights(self)`
+  - `nodes` (method, line 203) `def nodes(self)`
+  - `size` (method, line 207) `def size(self)`
+  - `node_index` (method, line 210) `def node_index(self, node_id)`
+  - `transition_weight` (method, line 213) `def transition_weight(self, source, target)`
+  - `stochastic_row` (method, line 221) `def stochastic_row(self, source)`
+  - `dfs` (method, line 139) `def dfs(current, goal, path, depth)`
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__init__.py), [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_explain.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_projections.py), [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_query.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rank.py), [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py)
+
+## readmenator/_config.py
+- Doc: Immutable configuration dataclass for readmenator.
+- Layer: infrastructure
+- Language: py
+- Symbols:
+  - `Config` (class, line 15) `class Config`
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__init__.py), [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__main__.py), [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_agent_output.py), [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_analyzer.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cache.py), [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cursorrules_generator.py), [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_dataflow.py), [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_dead_code.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_diagrams.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_documentation.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_exporter.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_gh_wiki.py), [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_hotspots.py), [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_layer_rules.py), [`readmenator/_linter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_linter.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_mcp_server.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_refactorizer.py), [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_resolver.py), [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rule_gen.py), [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_scanner.py), [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_security.py), [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_taint.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_uml.py), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_video.py), [`readmenator/_watcher.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_watcher.py), [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_wiki.py), [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/parsers/__init__.py), [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/parsers/_base.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_output.py), [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_analyzer.py), [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cache.py), [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_config.py), [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cpg.py), [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cursorrules.py), [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_dataflow.py), [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_dead_code.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_diagrams.py), [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_documentation.py), [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_exporter.py), [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_gh_wiki.py), [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_hotspots.py), [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_integration.py), [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_layer_rules.py), [`tests/test_linter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_linter.py), [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_mcp_server.py), [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_parsers.py), [`tests/test_parsers_new.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_parsers_new.py), [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_parsers_property.py), [`tests/test_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_refactorizer.py), [`tests/test_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_rule_gen.py), [`tests/test_sarif.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_sarif.py), [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_scanner.py), [`tests/test_security.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_security.py), [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_taint.py), [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_taint_bdd.py), [`tests/test_uml.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_uml.py), [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_video.py), [`tests/test_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_wiki.py)
+
+## readmenator/_cpg.py
+- Doc: Code Property Graph (CPG) generator emitting JSON-LD for AI agents.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `CodePropertyGraph` (class, line 16) `class CodePropertyGraph`
+  - `__init__` (method, line 26) `def __init__(self, privacy_mode, cpg_context)`
+  - `generate` (method, line 30) `def generate(self, nodes, edges, resolved_edges, analysis, findings)`
+  - `_severity_counts` (method, line 147) `def _severity_counts(self, findings)`
+  - `_build_symbol_list` (method, line 153) `def _build_symbol_list(self, node)`
+  - `_compute_node_hash` (method, line 169) `def _compute_node_hash(node)`
+- Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_documentation.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cpg.py)
+
+## readmenator/_cursorrules_generator.py
+- Doc: Dynamic .cursorrules generator for the readmenator knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `CursorRulesGenerator` (class, line 18) `class CursorRulesGenerator`
+  - `__init__` (method, line 25) `def __init__(self, config)`
+  - `generate` (method, line 28) `def generate(self, nodes, edges, analysis, layers, violations, project_root)`
+  - `_build_base_rules` (method, line 63) `def _build_base_rules(self)`
+  - `_extract_layer_constraints` (method, line 81) `def _extract_layer_constraints(self, layers)`
+  - `_extract_analysis_constraints` (method, line 92) `def _extract_analysis_constraints(self, analysis)`
+  - `_extract_violation_rules` (method, line 107) `def _extract_violation_rules(self, violations)`
+  - `_write_file` (method, line 115) `def _write_file(self, project_root, content)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_layers.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_cursorrules.py)
+
+## readmenator/_dataflow.py
+- Doc: Procedural intra-function dataflow analysis for readmenator.
+- Layer: data_access
+- Language: py
+- Symbols:
+  - `_strip_noise` (function, line 96) `def _strip_noise(line)`
+  - `_strip_block_comments` (function, line 107) `def _strip_block_comments(content)`
+  - `_strip_sizeof` (function, line 116) `def _strip_sizeof(line)`
+  - `DataflowAnalyzer` (class, line 122) `class DataflowAnalyzer`
+  - `_blank` (method, line 110) `def _blank(match)`
+  - `__init__` (method, line 125) `def __init__(self, config)`
+  - `analyze` (method, line 129) `def analyze(self, nodes, content_map)`
+  - `_brace_depths` (method, line 153) `def _brace_depths(lines)`
+  - `_function_spans` (method, line 164) `def _function_spans(self, node, total_lines, depths)`
+  - `_analyze_function` (method, line 191) `def _analyze_function(self, file_id, func, lines, start, end)`
+  - `_scan_reads` (method, line 403) `def _scan_reads(text, lineno, reads, assigned, declared_names)`
+  - `_scan_inline_aliases` (method, line 427) `def _scan_inline_aliases(line, lineno, arrays, derived_alias, deriv_reads)`
+  - `_scan_out_params` (method, line 450) `def _scan_out_params(line, lineno, assigned)`
+  - `_scan_array_args` (method, line 461) `def _scan_array_args(line, lineno, arrays, assigned)`
+  - `_params_of` (method, line 474) `def _params_of(signature_line)`
+  - `_track_call_continuation` (method, line 494) `def _track_call_continuation(line, call_open, paren_balance)`
+  - `_mentions_param` (method, line 513) `def _mentions_param(text, params)`
+  - `_is_member` (method, line 521) `def _is_member(line, pos)`
+  - `_member_base` (method, line 527) `def _member_base(line, pos)`
+  - `_is_prototype` (method, line 535) `def _is_prototype(line)`
+  - `_null_checked` (method, line 540) `def _null_checked(body_text, name)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_dataflow.py)
+
+## readmenator/_dead_code.py
+- Doc: Dead code detection for the readmenator knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `DeadCodeStripper` (class, line 17) `class DeadCodeStripper`
+  - `__init__` (method, line 25) `def __init__(self, config)`
+  - `identify` (method, line 28) `def identify(self, nodes, edges, resolved_edges)`
+  - `_build_in_degree_map` (method, line 64) `def _build_in_degree_map(self, nodes, resolved_edges)`
+  - `_classify_recommendation` (method, line 88) `def _classify_recommendation(self, symbol)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_dead_code.py)
+
+## readmenator/_diagrams.py
+- Doc: Self-contained interactive system maps for the knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_escape_markup` (function, line 24) `def _escape_markup(value)`
+  - `_json_payload` (function, line 36) `def _json_payload(payload)`
+  - `_role_color` (function, line 48) `def _role_color(role, config)`
+  - `MapNode` (class, line 62) `class MapNode`
+  - `MapEdge` (class, line 93) `class MapEdge`
+  - `MapView` (class, line 110) `class MapView`
+  - `SystemMap` (class, line 127) `class SystemMap`
+  - `MapDiagnostic` (class, line 148) `class MapDiagnostic`
+  - `MapReceipt` (class, line 165) `class MapReceipt`
+  - `MapDelta` (class, line 182) `class MapDelta`
+  - `SystemMapValidator` (class, line 202) `class SystemMapValidator`
+  - `SystemMapBuilder` (class, line 426) `class SystemMapBuilder`
+  - `InteractiveMapRenderer` (class, line 1471) `class InteractiveMapRenderer`
+  - `VisNetworkRenderer` (class, line 2186) `class VisNetworkRenderer`
+  - `DocsSitePublisher` (class, line 2707) `class DocsSitePublisher`
+  - `__init__` (method, line 205) `def __init__(self, config)`
+  - `_effective_canvas` (method, line 213) `def _effective_canvas(self, system_map)`
+  - `validate` (method, line 234) `def validate(self, system_map)`
+  - `__init__` (method, line 455) `def __init__(self, config)`
+  - `supported_kinds` (method, line 464) `def supported_kinds(self)`
+  - `_is_full` (method, line 472) `def _is_full(self, full)`
+  - `build` (method, line 485) `def build(self, nodes, edges, resolved_edges, layers, findings, analysis, kind, full)`
+  - `build_all` (method, line 523) `def build_all(self, nodes, edges, resolved_edges, layers, findings, analysis, full)`
+  - `compare` (method, line 554) `def compare(self, base, head)`
+  - `_title_for` (method, line 593) `def _title_for(self, kind)`
+  - `_role_for` (method, line 607) `def _role_for(self, group, sensitive)`
+  - `_sensitive_files` (method, line 624) `def _sensitive_files(self, findings)`
+  - `_ranked_file_ids` (method, line 641) `def _ranked_file_ids(self, nodes, links, analysis)`
+  - `_select_primary` (method, line 676) `def _select_primary(self, nodes, links, analysis, full)`
+  - `_internal_links` (method, line 702) `def _internal_links(self, edges, selected, full)`
+  - `_symbol_records` (method, line 725) `def _symbol_records(self, node)`
+  - `_short_label` (method, line 747) `def _short_label(self, value)`
+  - `_layout_columns` (method, line 762) `def _layout_columns(self, items, kind, full)`
+  - `_lanes_that_fit` (method, line 810) `def _lanes_that_fit(self, lanes)`
+  - `_fitted_gap` (method, line 827) `def _fitted_gap(self, count, item, gap, total, margin)`
+  - `_lane_capacity` (method, line 851) `def _lane_capacity(self)`
+  - `_cap_lane_scope` (method, line 865) `def _cap_lane_scope(self, ranked, layer_of)`
+  - `_layout_sequence` (method, line 889) `def _layout_sequence(self, ordered, full)`
+  - `_sequence_capacity` (method, line 926) `def _sequence_capacity(self)`
+  - `_place` (method, line 940) `def _place(self, ranked, layer_of, kind, full)`
+  - `_canvas_for` (method, line 960) `def _canvas_for(self, positions, full)`
+  - `_meta_for` (method, line 978) `def _meta_for(self, kind, placed, links, total, positions, full)`
+  - `_make_views` (method, line 1001) `def _make_views(self, kind, primary, links)`
+  - `_build_architecture` (method, line 1073) `def _build_architecture(self, nodes, links, layers, findings, analysis, full)`
+  - `_build_workflow` (method, line 1133) `def _build_workflow(self, nodes, links, layers, findings, full)`
+  - `_build_sequence` (method, line 1213) `def _build_sequence(self, nodes, links, layers, analysis, full)`
+  - `_build_dataflow` (method, line 1295) `def _build_dataflow(self, nodes, links, layers, findings, full)`
+  - `_build_lifecycle` (method, line 1378) `def _build_lifecycle(self, nodes, links, layers, findings, full)`
+  - `__init__` (method, line 1474) `def __init__(self, config)`
+  - `_canvas_size` (method, line 1482) `def _canvas_size(self, system_map)`
+  - `render` (method, line 1503) `def render(self, system_map)`
+  - `write` (method, line 1605) `def write(self, system_map, output_path)`
+  - `_safe_json` (method, line 1624) `def _safe_json(self, payload)`
+  - `_escape` (method, line 1635) `def _escape(self, value)`
+  - `_role_color` (method, line 1646) `def _role_color(self, role)`
+  - `_edge_path` (method, line 1657) `def _edge_path(self, x1, y1, x2, y2)`
+  - `_nodes_svg` (method, line 1693) `def _nodes_svg(self, system_map)`
+  - `_edges_svg` (method, line 1741) `def _edges_svg(self, system_map)`
+  - `_template` (method, line 1788) `def _template(self)`
+  - `__init__` (method, line 2194) `def __init__(self, config)`
+  - `render` (method, line 2202) `def render(self, system_map)`
+  - `write` (method, line 2303) `def write(self, system_map, output_path)`
+  - `_tooltip` (method, line 2320) `def _tooltip(self, node)`
+  - `_template` (method, line 2351) `def _template(self)`
+  - `__init__` (method, line 2724) `def __init__(self, config)`
+  - `description_for` (method, line 2734) `def description_for(self, kind)`
+  - `publish` (method, line 2748) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries)`
+  - `collect_doc_sources` (method, line 2836) `def collect_doc_sources(self, project_root)`
+  - `publish_assets` (method, line 2862) `def publish_assets(self, project_root, output_dir)`
+  - `_prune_stale_docs` (method, line 2918) `def _prune_stale_docs(docs_root, keep)`
+  - `render_llms_txt` (method, line 2935) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
+  - `render_index` (method, line 3011) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries)`
+  - `_video_section` (method, line 3170) `def _video_section(self, video_rel)`
+  - `_docs_section` (method, line 3194) `def _docs_section(self, doc_entries)`
+  - `_href_prefix` (method, line 3239) `def _href_prefix(self)`
+  - `_card` (method, line 3250) `def _card(self, kind, system_map, href_prefix)`
+  - `_stats_line` (method, line 3289) `def _stats_line(self, stats)`
+  - `_escape` (method, line 3303) `def _escape(self, value)`
+  - `order` (method, line 2983) `def order(entry)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/__init__.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_diagrams.py)
+
+## readmenator/_documentation.py
+- Doc: KNOWLEDGE_BASE.md generator: the human-facing architecture reference.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `DocumentationGenerator` (class, line 33) `class DocumentationGenerator`
+  - `__init__` (method, line 45) `def __init__(self, config)`
+  - `_ranking_version` (method, line 63) `def _ranking_version(self)`
+  - `_get_git_commit` (method, line 81) `def _get_git_commit()`
+  - `generate` (method, line 91) `def generate(self, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2, ranked)`
+  - `_apply_context_budget` (method, line 178) `def _apply_context_budget(self, content, nodes, edges, resolved_edges, analysis, analysis_v2, findings)`
+  - `_build_toc` (method, line 316) `def _build_toc(self, nodes, analysis, layers, findings, analysis_v2, is_truncated, ranked)`
+  - `_build_layers` (method, line 404) `def _build_layers(self, layers, nodes)`
+  - `_build_dashboard` (method, line 438) `def _build_dashboard(self, nodes, edges, resolved_edges)`
+  - `_build_god_nodes` (method, line 518) `def _build_god_nodes(self, analysis, ranked)`
+  - `_build_community_analysis` (method, line 546) `def _build_community_analysis(self, analysis, nodes)`
+  - `_build_surprising_connections` (method, line 579) `def _build_surprising_connections(self, analysis, nodes)`
+  - `_build_suggested_questions` (method, line 604) `def _build_suggested_questions(self, analysis)`
+  - `_build_ranked_context` (method, line 620) `def _build_ranked_context(self, ranked)`
+  - `_build_orphans` (method, line 666) `def _build_orphans(self, nodes, analysis_v2, ranked)`
+  - `_build_query_recipes` (method, line 716) `def _build_query_recipes(self)`
+  - `_build_taint_analysis` (method, line 758) `def _build_taint_analysis(self, analysis_v2)`
+  - `_build_hotspots` (method, line 793) `def _build_hotspots(self, analysis_v2, ranked)`
+  - `_build_dataflow_analysis` (method, line 831) `def _build_dataflow_analysis(self, analysis_v2)`
+  - `_build_dependency_cycles` (method, line 862) `def _build_dependency_cycles(self, analysis_v2)`
+  - `_build_change_impact` (method, line 883) `def _build_change_impact(self, analysis_v2)`
+  - `_build_layer_violations` (method, line 908) `def _build_layer_violations(self, analysis_v2)`
+  - `_build_suggested_rules` (method, line 936) `def _build_suggested_rules(self, analysis_v2)`
+  - `_build_security_findings` (method, line 961) `def _build_security_findings(self, findings)`
+  - `_build_mermaid_section` (method, line 1008) `def _build_mermaid_section(self, graph_output, is_truncated)`
+  - `_build_uml_diagram` (method, line 1031) `def _build_uml_diagram(self, nodes, edges)`
+  - `_build_cpg_block` (method, line 1057) `def _build_cpg_block(self, nodes, edges, resolved_edges, analysis)`
+  - `_build_architecture_reference` (method, line 1083) `def _build_architecture_reference(self, nodes, edges)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_cpg.py), [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_mermaid.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rank.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_uml.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_documentation.py)
+
+## readmenator/_explain.py
+- Doc: Score explanation and path decomposition for the ranking system.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `explain_rank` (function, line 16) `def explain_rank(node_id, ranked, category)`
+  - `rank_summary` (function, line 140) `def rank_summary(ranked, top_n)`
+  - `_find_item` (function, line 163) `def _find_item(node_id, items)`
+- Depends on: [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_category.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_rank.py)
+- Imported by: [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py)
+
+## readmenator/_exporter.py
+- Doc: Multi-format exporter for the readmenator knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `GraphExporter` (class, line 21) `class GraphExporter`
+  - `__init__` (method, line 29) `def __init__(self, config)`
+  - `to_json` (method, line 37) `def to_json(self, nodes, edges, resolved_edges, analysis, findings)`
+  - `to_html` (method, line 150) `def to_html(self, nodes, edges, resolved_edges, analysis, findings)`
+  - `_community_color_map` (method, line 239) `def _community_color_map(self, analysis)`
+  - `_lighten` (method, line 257) `def _lighten(hex_color)`
+  - `_render_html` (method, line 265) `def _render_html(self, vis_nodes, vis_edges, analysis, findings)`
+  - `to_svg` (method, line 436) `def to_svg(self, nodes, edges, resolved_edges, analysis)`
+  - `_render_truncated_svg` (method, line 554) `def _render_truncated_svg(self, total_nodes)`
+  - `_layout_spring` (method, line 569) `def _layout_spring(self, nodes, edges, node_map)`
+  - `to_graphml` (method, line 650) `def to_graphml(self, nodes, edges, resolved_edges, analysis)`
+  - `to_cypher` (method, line 727) `def to_cypher(self, nodes, edges, resolved_edges, analysis, findings)`
+  - `to_obsidian` (method, line 832) `def to_obsidian(self, nodes, edges, output_dir, analysis)`
+  - `_project` (method, line 498) `def _project(pos)`
+  - `_sev_span` (method, line 337) `def _sev_span(sev, count)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_models.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_exporter.py)
+
+## readmenator/_gh_wiki.py
+- Doc: GitHub wiki publisher: mirrors generated knowledge into the repository wiki.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `WikiPublishResult` (class, line 39) `class WikiPublishResult`
+  - `GitHubWikiPublisher` (class, line 59) `class GitHubWikiPublisher`
+  - `__init__` (method, line 62) `def __init__(self, config, runner)`
+  - `page_name` (method, line 72) `def page_name(self, rel_path)`
+  - `collect_sources` (method, line 96) `def collect_sources(self, project_root)`
+  - `_blob_base` (method, line 121) `def _blob_base(self, remote, commit)`
+  - `rewrite` (method, line 129) `def rewrite(self, text, rel_path, names, project_root, blob_base)`
+  - `render` (method, line 179) `def render(self, project_root, remote)`
+  - `_fallback_home` (method, line 205) `def _fallback_home(self, project_name)`
+  - `_sidebar` (method, line 213) `def _sidebar(self, names)`
+  - `_footer` (method, line 241) `def _footer(git)`
+  - `wiki_remote` (method, line 249) `def wiki_remote(self, project_root)`
+  - `_origin` (method, line 267) `def _origin(self, project_root)`
+  - `_call` (method, line 279) `def _call(self, command, cwd)`
+  - `_write_pages` (method, line 293) `def _write_pages(self, target, pages)`
+  - `publish` (method, line 313) `def publish(self, project_root, dry_run)`
+  - `link` (method, line 151) `def link(match)`
+  - `permalink` (method, line 164) `def permalink(match)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_config.py), [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_gitmeta.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_pipeline.py), [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_gh_wiki.py)
+
+## readmenator/_gitmeta.py
+- Doc: Read-only git metadata for freshness stamps on generated documents.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_read_small` (function, line 19) `def _read_small(path)`
+  - `_git_dir` (function, line 38) `def _git_dir(root)`
+  - `_packed_ref` (function, line 59) `def _packed_ref(git_dir, ref)`
+  - `read_git_head` (function, line 84) `def read_git_head(project_root)`
+- Imported by: [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_agent_output.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/readmenator/_gh_wiki.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_agent_friendliness.py)
+
+
+Next: [KB_readmenator_p2.md](Agent-KB_readmenator_p2)
