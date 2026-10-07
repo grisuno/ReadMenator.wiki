@@ -4,7 +4,7 @@
 - Doc: Launcher shim that runs the readmenator CLI from a source checkout.
 - Layer: utility
 - Language: py
-- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/46172b2503a6bc239d00000f59bed56eccd6a491/readmenator/__main__.py)
+- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/__main__.py)
 
 ## readmenator_orchestrator.py
 - Layer: utility
