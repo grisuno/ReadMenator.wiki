@@ -25,8 +25,10 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_readmenator_diagrams.md
-community_1_readmenator_category.md
-community_2_readmenator_parsers.md
-community_3_orphans.md
+community_0_readmenator_parsers.md
+community_1_readmenator_dataflow.md
+community_2_readmenator_pipeline.md
+community_3_readmenator_diagrams.md
+community_4_readmenator_agent_output.md
+community_5_orphans.md
 queries.md
