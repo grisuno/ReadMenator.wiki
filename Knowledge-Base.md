@@ -156,12 +156,12 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `_rule_gen.py` | 0.1222 | 0.0470 | 0.0053 | 0.00 | 1.00 |
 | 10 | `_diagrams.py` | 0.1211 | 0.0413 | 0.0069 | 0.00 | 1.01 |
 
-**Query anchors:** tests/test_rule_gen.py, tests/test_linter.py, tests/test_agent_friendliness.py, tests/test_documentation.py, readmenator/_agent_output.py, readmenator/_documentation.py, readmenator/_rule_gen.py, readmenator/_diagrams.py (+3 more)
+**Query anchors:** tests/test_ranking.py, tests/test_agent_friendliness.py, readmenator/_linter.py, readmenator/_diagrams.py, readmenator/_documentation.py, tests/test_linter.py, readmenator/_rule_gen.py, tests/test_documentation.py (+3 more)
 
 **Top result justification paths:**
 
-  `test_rule_gen.py -> _config.py`
-  `test_rule_gen.py -> _rule_gen.py -> _config.py`
+  `test_agent_friendliness.py -> _agent_output.py -> _cache.py -> _config.py`
+  `test_agent_friendliness.py -> _agent_output.py -> _config.py`
 
 ---
 
@@ -353,20 +353,20 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: _diagrams.py -> _models.py -> _category.py
 - `_documentation.py` imports `subprocess` (0 hop to `_documentation.py`) [high]
   Path: _documentation.py
-- `_documentation.py` imports `subprocess` (1 hop to `_uml.py`) [high]
-  Path: _documentation.py -> _uml.py
-- `_documentation.py` imports `subprocess` (1 hop to `_mermaid.py`) [high]
-  Path: _documentation.py -> _mermaid.py
-- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
-  Path: _documentation.py -> _rank.py
-- `_documentation.py` imports `subprocess` (1 hop to `_cpg.py`) [high]
-  Path: _documentation.py -> _cpg.py
 - `_documentation.py` imports `subprocess` (1 hop to `_models.py`) [high]
   Path: _documentation.py -> _models.py
+- `_documentation.py` imports `subprocess` (1 hop to `_uml.py`) [high]
+  Path: _documentation.py -> _uml.py
+- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
+  Path: _documentation.py -> _rank.py
 - `_documentation.py` imports `subprocess` (1 hop to `_config.py`) [high]
   Path: _documentation.py -> _config.py
+- `_documentation.py` imports `subprocess` (1 hop to `_cpg.py`) [high]
+  Path: _documentation.py -> _cpg.py
+- `_documentation.py` imports `subprocess` (1 hop to `_mermaid.py`) [high]
+  Path: _documentation.py -> _mermaid.py
 - `_documentation.py` imports `subprocess` (2 hops to `_category.py`) [high]
-  Path: _documentation.py -> _rank.py -> _category.py
+  Path: _documentation.py -> _models.py -> _category.py
 - `_gh_wiki.py` imports `subprocess` (0 hop to `_gh_wiki.py`) [high]
   Path: _gh_wiki.py
 - `_gh_wiki.py` imports `subprocess` (1 hop to `_config.py`) [high]
