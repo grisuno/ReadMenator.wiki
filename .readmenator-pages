@@ -26,11 +26,7 @@ Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
 community_0_readmenator_diagrams.md
-community_1_tests_agent_injector.md
-community_2_readmenator_agent_output.md
-community_3_readmenator_category.md
-community_4_readmenator_documentation.md
-community_5_readmenator_parsers.md
-community_6_tests_scanner.md
-community_7_orphans.md
+community_1_readmenator_category.md
+community_2_readmenator_parsers.md
+community_3_orphans.md
 queries.md

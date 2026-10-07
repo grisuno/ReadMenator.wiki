@@ -6,13 +6,9 @@
 **Wiki**
 
 - [community_0_readmenator_diagrams](community_0_readmenator_diagrams)
-- [community_1_tests_agent_injector](community_1_tests_agent_injector)
-- [community_2_readmenator_agent_output](community_2_readmenator_agent_output)
-- [community_3_readmenator_category](community_3_readmenator_category)
-- [community_4_readmenator_documentation](community_4_readmenator_documentation)
-- [community_5_readmenator_parsers](community_5_readmenator_parsers)
-- [community_6_tests_scanner](community_6_tests_scanner)
-- [community_7_orphans](community_7_orphans)
+- [community_1_readmenator_category](community_1_readmenator_category)
+- [community_2_readmenator_parsers](community_2_readmenator_parsers)
+- [community_3_orphans](community_3_orphans)
 - [queries](queries)
 - [REPORT](REPORT)
 

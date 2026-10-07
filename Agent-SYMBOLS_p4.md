@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `TestCategory` | class | [`tests/test_ranking.py:104`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py#L104) | `class TestCategory` |
+| `TestCompositeRanker` | class | [`tests/test_ranking.py:403`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py#L403) | `class TestCompositeRanker` |
 | `TestEdgeKind` | class | [`tests/test_ranking.py:60`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py#L60) | `class TestEdgeKind` |
 | `TestExplain` | class | [`tests/test_ranking.py:539`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py#L539) | `class TestExplain` |
 | `TestGlobalPageRank` | class | [`tests/test_ranking.py:247`](https://github.com/grisuno/ReadMenator/blob/6691d117b5be0d24305e9bdfc8c2be1174380dfa/tests/test_ranking.py#L247) | `class TestGlobalPageRank` |
