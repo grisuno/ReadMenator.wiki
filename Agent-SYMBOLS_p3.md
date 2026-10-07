@@ -3,6 +3,14 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_analyze_is_repeatable` | method | [`tests/test_analyzer.py:130`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py#L130) | `def test_analyze_is_repeatable(self)` |
+| `test_analyze_with_resolved_edges_counts_them` | method | [`tests/test_analyzer.py:116`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py#L116) | `def test_analyze_with_resolved_edges_counts_them(self)` |
+| `test_community_cohesion_is_between_zero_and_one` | method | [`tests/test_analyzer.py:92`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py#L92) | `def test_community_cohesion_is_between_zero_and_one(self)` |
+| `test_dominant_directory_prefers_specific_on_tie` | method | [`tests/test_analyzer.py:141`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py#L141) | `def test_dominant_directory_prefers_specific_on_tie(self)` |
+| `test_isolated_nodes_do_not_form_communities` | method | [`tests/test_analyzer.py:107`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py#L107) | `def test_isolated_nodes_do_not_form_communities(self)` |
+| `TestFileCacheContract` | class | [`tests/test_cache.py:18`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L18) | `class TestFileCacheContract(TestCase)` |
+| `_write` | method | [`tests/test_cache.py:30`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L30) | `def _write(self, rel_path, content)` |
+| `setUp` | method | [`tests/test_cache.py:21`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L21) | `def setUp(self)` |
 | `tearDown` | method | [`tests/test_cache.py:26`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L26) | `def tearDown(self)` |
 | `test_clear_analysis_all_keys` | method | [`tests/test_cache.py:127`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L127) | `def test_clear_analysis_all_keys(self)` |
 | `test_clear_analysis_specific_key` | method | [`tests/test_cache.py:120`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py#L120) | `def test_clear_analysis_specific_key(self)` |
@@ -488,13 +496,5 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 | `test_never_crashes_on_unicode_code` | method | [`tests/test_parsers_property.py:180`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L180) | `def test_never_crashes_on_unicode_code(self, ext, code)` |
 | `test_parser_imports_is_list_of_strings` | method | [`tests/test_parsers_property.py:257`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L257) | `def test_parser_imports_is_list_of_strings(self, ext)` |
 | `test_python_never_crashes_on_any_text` | method | [`tests/test_parsers_property.py:310`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L310) | `def test_python_never_crashes_on_any_text(self, code)` |
-| `test_python_never_crashes_on_weird_ascii` | method | [`tests/test_parsers_property.py:296`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L296) | `def test_python_never_crashes_on_weird_ascii(self, code)` |
-| `test_repeated_keywords_no_crash` | method | [`tests/test_parsers_property.py:238`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L238) | `def test_repeated_keywords_no_crash(self, ext)` |
-| `test_unknown_extension_returns_none` | method | [`tests/test_parsers_property.py:269`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L269) | `def test_unknown_extension_returns_none(self)` |
-| `test_whitespace_code_returns_empty_or_valid` | method | [`tests/test_parsers_property.py:208`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L208) | `def test_whitespace_code_returns_empty_or_valid(self, ext)` |
-| `wrapper` | method | [`tests/test_parsers_property.py:71`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L71) | `def wrapper(fn)` |
-| `wrapper` | method | [`tests/test_parsers_property.py:77`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L77) | `def wrapper(fn)` |
-| `TestQueryEngineContract` | class | [`tests/test_query.py:22`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L22) | `class TestQueryEngineContract(TestCase)` |
-| `_make_node` | function | [`tests/test_query.py:7`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L7) | `def _make_node(node_id, symbols)` |
 
 Next: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)

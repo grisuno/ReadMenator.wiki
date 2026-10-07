@@ -85,7 +85,7 @@ This community groups 23 file(s) rooted at `tests` with dominant language py (co
 - [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/__main__.py imports readmenator/_config.py.
 - [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_config.py.
 - [EXTRACTED] depends_on community 1 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/_dataflow.py imports readmenator/_models.py.
-- [INFERRED] shares_context community 1 <-> 5 (strength 0.5): Inferred shared context (language py and layer testing) with no import path between community 1 (readmenator: _dataflow) and community 5 (orphans).
+- [INFERRED] shares_context community 1 <-> 5 (strength 0.5): Inferred shared context (language py) with no import path between community 1 (readmenator: _dataflow) and community 5 (orphans).
 
 ## Risks
 

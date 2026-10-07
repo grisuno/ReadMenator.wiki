@@ -3,6 +3,14 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_python_never_crashes_on_weird_ascii` | method | [`tests/test_parsers_property.py:296`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L296) | `def test_python_never_crashes_on_weird_ascii(self, code)` |
+| `test_repeated_keywords_no_crash` | method | [`tests/test_parsers_property.py:238`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L238) | `def test_repeated_keywords_no_crash(self, ext)` |
+| `test_unknown_extension_returns_none` | method | [`tests/test_parsers_property.py:269`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L269) | `def test_unknown_extension_returns_none(self)` |
+| `test_whitespace_code_returns_empty_or_valid` | method | [`tests/test_parsers_property.py:208`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L208) | `def test_whitespace_code_returns_empty_or_valid(self, ext)` |
+| `wrapper` | method | [`tests/test_parsers_property.py:71`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L71) | `def wrapper(fn)` |
+| `wrapper` | method | [`tests/test_parsers_property.py:77`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_parsers_property.py#L77) | `def wrapper(fn)` |
+| `TestQueryEngineContract` | class | [`tests/test_query.py:22`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L22) | `class TestQueryEngineContract(TestCase)` |
+| `_make_node` | function | [`tests/test_query.py:7`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L7) | `def _make_node(node_id, symbols)` |
 | `_make_sym` | function | [`tests/test_query.py:18`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L18) | `def _make_sym(name, kind, line)` |
 | `setUp` | method | [`tests/test_query.py:23`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L23) | `def setUp(self)` |
 | `test_explain_returns_details` | method | [`tests/test_query.py:51`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_query.py#L51) | `def test_explain_returns_details(self)` |

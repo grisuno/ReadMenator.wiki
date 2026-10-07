@@ -24,6 +24,7 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `TestCommunityShaping` (class, line 363) `class TestCommunityShaping(TestCase)`
   - `TestSiteDocsPruning` (class, line 394) `class TestSiteDocsPruning(TestCase)`
   - `TestLouvainCommunities` (class, line 411) `class TestLouvainCommunities(TestCase)`
+  - `TestGalleryIndex` (class, line 456) `class TestGalleryIndex(TestCase)`
   - `test_agent_output_pages_respect_line_cap_on_large_projects` (method, line 58) `def test_agent_output_pages_respect_line_cap_on_large_projects(self)`
   - `test_agent_output_pagination_keeps_every_symbol_greppable` (method, line 71) `def test_agent_output_pagination_keeps_every_symbol_greppable(self)`
   - `test_agent_output_pages_repeat_table_header_and_link_next` (method, line 84) `def test_agent_output_pages_repeat_table_header_and_link_next(self)`
@@ -58,6 +59,11 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_louvain_splits_bridged_cliques` (method, line 426) `def test_louvain_splits_bridged_cliques(self)`
   - `test_louvain_is_deterministic_and_numbered_by_size` (method, line 435) `def test_louvain_is_deterministic_and_numbered_by_size(self)`
   - `test_community_label_ignores_test_directory` (method, line 446) `def test_community_label_ignores_test_directory(self)`
+  - `_entries` (method, line 459) `def _entries(self)`
+  - `test_gallery_groups_docs_and_collapses_pages` (method, line 470) `def test_gallery_groups_docs_and_collapses_pages(self)`
+  - `test_gallery_video_has_poster_and_start_here` (method, line 480) `def test_gallery_video_has_poster_and_start_here(self)`
+  - `test_gallery_has_no_external_resources_and_escapes_titles` (method, line 486) `def test_gallery_has_no_external_resources_and_escapes_titles(self)`
+  - `test_doc_preview_skips_markdown_syntax` (method, line 494) `def test_doc_preview_skips_markdown_syntax(self)`
 - Depends on: [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_agent_output.py), [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_analyzer.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_app.py), [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_diagrams.py), [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_gitmeta.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_layers.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_models.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_purpose.py), [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_resolver.py), [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_scanner.py)
 
 ## tests/test_agent_injector.py

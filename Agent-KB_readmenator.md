@@ -322,7 +322,7 @@ Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-K
   - `SystemMapBuilder` (class, line 433) `class SystemMapBuilder`
   - `InteractiveMapRenderer` (class, line 1478) `class InteractiveMapRenderer`
   - `VisNetworkRenderer` (class, line 2193) `class VisNetworkRenderer`
-  - `DocsSitePublisher` (class, line 2897) `class DocsSitePublisher`
+  - `DocsSitePublisher` (class, line 2896) `class DocsSitePublisher`
   - `__init__` (method, line 212) `def __init__(self, config)`
   - `_effective_canvas` (method, line 220) `def _effective_canvas(self, system_map)`
   - `validate` (method, line 241) `def validate(self, system_map)`
@@ -372,27 +372,29 @@ Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-K
   - `write` (method, line 2310) `def write(self, system_map, output_path)`
   - `_tooltip` (method, line 2327) `def _tooltip(self, node)`
   - `_template` (method, line 2358) `def _template(self)`
-  - `__init__` (method, line 2914) `def __init__(self, config)`
-  - `description_for` (method, line 2924) `def description_for(self, kind)`
-  - `publish` (method, line 2938) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries)`
-  - `collect_doc_sources` (method, line 3028) `def collect_doc_sources(self, project_root)`
-  - `publish_assets` (method, line 3054) `def publish_assets(self, project_root, output_dir)`
+  - `__init__` (method, line 2913) `def __init__(self, config)`
+  - `description_for` (method, line 2923) `def description_for(self, kind)`
+  - `publish` (method, line 2937) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries)`
+  - `collect_doc_sources` (method, line 3027) `def collect_doc_sources(self, project_root)`
+  - `publish_assets` (method, line 3053) `def publish_assets(self, project_root, output_dir)`
   - `_render_poster` (method, line 3122) `def _render_poster(self, video, site_root)`
-  - `_doc_preview` (method, line 3159) `def _doc_preview(self, text)`
-  - `_prune_stale_docs` (method, line 3195) `def _prune_stale_docs(docs_root, keep)`
-  - `render_llms_txt` (method, line 3212) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
-  - `render_index` (method, line 3288) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries, poster_rel)`
-  - `_stat_tiles` (method, line 3357) `def _stat_tiles(self, stats)`
-  - `_start_here` (method, line 3377) `def _start_here(self, entries, video_rel)`
-  - `_video_section` (method, line 3417) `def _video_section(self, video_rel, poster_rel)`
-  - `_doc_group` (method, line 3444) `def _doc_group(self, name)`
-  - `_docs_section` (method, line 3454) `def _docs_section(self, doc_entries)`
-  - `_href_prefix` (method, line 3528) `def _href_prefix(self)`
-  - `_glyph` (method, line 3558) `def _glyph(self, kind)`
-  - `_card` (method, line 3576) `def _card(self, kind, system_map, href_prefix)`
-  - `_stats_line` (method, line 3617) `def _stats_line(self, stats)`
-  - `_escape` (method, line 3631) `def _escape(self, value)`
-  - `order` (method, line 3260) `def order(entry)`
+  - `_doc_title` (method, line 3160) `def _doc_title(text)`
+  - `_doc_preview` (method, line 3169) `def _doc_preview(self, text)`
+  - `_prune_stale_docs` (method, line 3205) `def _prune_stale_docs(docs_root, keep)`
+  - `render_llms_txt` (method, line 3222) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
+  - `render_index` (method, line 3298) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries, poster_rel)`
+  - `_stat_tiles` (method, line 3366) `def _stat_tiles(self, stats)`
+  - `_start_here` (method, line 3386) `def _start_here(self, entries, video_rel)`
+  - `_video_section` (method, line 3426) `def _video_section(self, video_rel, poster_rel)`
+  - `_doc_group` (method, line 3453) `def _doc_group(self, name)`
+  - `_docs_section` (method, line 3463) `def _docs_section(self, doc_entries)`
+  - `_href_prefix` (method, line 3544) `def _href_prefix(self)`
+  - `_glyph` (method, line 3574) `def _glyph(self, kind)`
+  - `_card` (method, line 3592) `def _card(self, kind, system_map, href_prefix)`
+  - `_stats_line` (method, line 3633) `def _stats_line(self, stats)`
+  - `_escape` (method, line 3647) `def _escape(self, value)`
+  - `order` (method, line 3270) `def order(entry)`
+  - `doc_order` (method, line 3489) `def doc_order(base)`
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_models.py)
 - Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/__init__.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_pipeline.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_agent_friendliness.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_diagrams.py)
 

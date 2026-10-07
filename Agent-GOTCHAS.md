@@ -11,7 +11,7 @@ These files have the most connections. Changes here have high blast radius.
 - [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/parsers/__init__.py) (score: 48.20, imported by 3 files)
 - [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/parsers/_base.py) (score: 44.60, imported by 20 files)
 - [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_agent_output.py) (score: 23.20, imported by 3 files)
-- [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_diagrams.py) (score: 22.50, imported by 5 files)
+- [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_diagrams.py) (score: 22.70, imported by 5 files)
 
 ## Blast Radius (change impact)
 

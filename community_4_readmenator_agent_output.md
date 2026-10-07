@@ -19,7 +19,7 @@ This community groups 17 file(s) rooted at `readmenator` with dominant language 
 | [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_scanner.py) | py | utility | 14 | yes |
 | [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_security.py) | py | utility | 32 | yes |
 | [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/readmenator/_wiki.py) | py | utility | 31 | yes |
-| [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_agent_friendliness.py) | py | testing | 48 | yes |
+| [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_agent_friendliness.py) | py | testing | 54 | yes |
 | [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_analyzer.py) | py | testing | 14 | yes |
 | [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_cache.py) | py | testing | 22 | yes |
 | [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/b8b4c8df21ea5a8c9c9199482744d8d305c2a4b9/tests/test_resolver.py) | py | testing | 22 | yes |
