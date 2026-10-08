@@ -4,7 +4,7 @@
 - Doc: Launcher shim that runs the readmenator CLI from a source checkout.
 - Layer: utility
 - Language: py
-- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/__main__.py)
+- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/__main__.py)
 
 ## readmenator_orchestrator.py
 - Doc: test_rebuild_command_includes_full_concept_layer: The orchestrator must force a full rebuild...

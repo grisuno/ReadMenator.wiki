@@ -18,13 +18,13 @@ Open work clusters around documentation (84% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 124 |
-| Symbols | 2304 |
+| Symbols | 2305 |
 | Resolved imports | 436 |
 | Languages | js, py |
 | Communities | 7 |
 | Doc coverage | 84% (104/124 files) |
 | Security findings | 0 |
-| Estimated read cost | ~55997 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~56023 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -51,11 +51,11 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_models.py) | 182.3 |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_config.py) | 152.1 |
-| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_pipeline.py) | 76.5 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_app.py) | 67.1 |
-| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/__init__.py) | 48.2 |
+| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_models.py) | 182.3 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_config.py) | 152.1 |
+| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_pipeline.py) | 76.5 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_app.py) | 67.1 |
+| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections
 
