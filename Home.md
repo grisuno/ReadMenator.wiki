@@ -18,13 +18,13 @@ Open work clusters around documentation (81% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 107 |
-| Symbols | 1909 |
+| Symbols | 1912 |
 | Resolved imports | 364 |
 | Languages | py |
 | Communities | 6 |
 | Doc coverage | 81% (87/107 files) |
 | Security findings | 0 |
-| Estimated read cost | ~41484 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~41543 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -34,7 +34,7 @@ Open work clusters around documentation (81% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target ReadMenator
+readmenator query "<question>" --target push_ReadMenator_20261007_212737
 ```
 
 ## Concept Wiki
@@ -50,11 +50,11 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/_models.py) | 164.3 |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/_config.py) | 126.1 |
-| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/_pipeline.py) | 57.5 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/_app.py) | 57.1 |
-| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/4a9a8db313b0eadd22ef8349b9096cdcbb38ddca/readmenator/parsers/__init__.py) | 48.2 |
+| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py) | 164.3 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py) | 126.1 |
+| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_pipeline.py) | 57.5 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py) | 57.1 |
+| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections
 
