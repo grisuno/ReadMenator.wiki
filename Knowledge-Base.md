@@ -3,16 +3,16 @@
 > Generated offline by **readmenator**. 124 files, 2304 symbols, 974 imports. Supports C, C++, Python, Go, Rust, JS/TS, Java, C#, Shell, PHP, Dart, GDScript, Nim, ASM, Ruby, Swift, Kotlin, Scala, Lua, Elixir.
 > No LLMs. No tokens. Pure static analysis. See more [here](https://github.com/grisuno/ReadMenator)
 
-**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
+**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
 
-**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
+**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
 
-**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator-wiki/REPORT.md).
+**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator-wiki/REPORT.md).
 
 **Total Files Parsed:** 124 | **Total Symbols Extracted:** 2304 | **Total Imports:** 974
  | **Resolved Imports:** 436
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:6bee3de | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:af9f404 | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -87,7 +87,7 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 
 ### utility
 
-- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py) (py, 0 symbols)
+- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py) (py, 0 symbols)
 - `__init__.py` (py, 0 symbols)
 - `__main__.py` (py, 3 symbols)
 - `_agent_output.py` (py, 33 symbols)
@@ -160,12 +160,12 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `_agent_output.py` | 0.1223 | 0.0411 | 0.0040 | 0.00 | 1.03 |
 | 10 | `_rule_gen.py` | 0.1220 | 0.0468 | 0.0045 | 0.00 | 1.00 |
 
-**Query anchors:** readmenator/_agent_output.py, readmenator/_diagrams.py, tests/test_documentation.py, readmenator/_documentation.py, readmenator/_rule_gen.py, readmenator/_linter.py, tests/test_rule_gen.py, tests/test_ranking.py (+3 more)
+**Query anchors:** tests/test_agent_friendliness.py, tests/test_linter.py, readmenator/_linter.py, tests/test_agent_output.py, tests/test_rule_gen.py, readmenator/_agent_output.py, tests/test_ranking.py, tests/test_documentation.py (+3 more)
 
 **Top result justification paths:**
 
-  `_agent_output.py -> _cache.py -> _config.py`
-  `_agent_output.py -> _config.py`
+  `test_agent_friendliness.py -> _agent_output.py -> _cache.py -> _config.py`
+  `test_agent_friendliness.py -> _agent_output.py -> _config.py`
 
 ---
 
@@ -248,7 +248,7 @@ Files grouped by import-based community detection. Cohesion measures how tightly
 
 **20 files** in this community:
 
-- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py) (py, 0 symbols)
+- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py) (py, 0 symbols)
 - `__init__.py` (py, 0 symbols)
 - `__main__.py` (py, 3 symbols)
 - `_app.py` (py, 71 symbols)
@@ -325,9 +325,9 @@ Files grouped by import-based community detection. Cohesion measures how tightly
 
 Files in different communities connected through 3+ indirect hops.
 
-- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py) <-> `test_agent_injector.py` (5 hops, across 3 communities)
-- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py) <-> `test_graphlayout.py` (5 hops, across 2 communities)
-- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py) <-> `test_readme_injector.py` (5 hops, across 2 communities)
+- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py) <-> `test_agent_injector.py` (5 hops, across 3 communities)
+- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py) <-> `test_graphlayout.py` (5 hops, across 2 communities)
+- [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py) <-> `test_readme_injector.py` (5 hops, across 2 communities)
 - `test_agent_injector.py` <-> `test_graphlayout.py` (5 hops, across 3 communities)
 - `test_agent_injector.py` <-> `test_resolver.py` (5 hops, across 3 communities)
 
@@ -347,7 +347,7 @@ Auto-generated exploration prompts based on graph structure:
 
 ## Force-Graph Explorer
 
-Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
+Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
 
 - Nodes: 179 (community: 6, external: 44, file: 124, layer: 5)
 - Edges: 1219
@@ -381,42 +381,42 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: _agent_injector.py
 - `_diagrams.py` imports `subprocess` (0 hop to `_diagrams.py`) [high]
   Path: _diagrams.py
-- `_diagrams.py` imports `subprocess` (1 hop to `_config.py`) [high]
-  Path: _diagrams.py -> _config.py
 - `_diagrams.py` imports `subprocess` (1 hop to `_models.py`) [high]
   Path: _diagrams.py -> _models.py
+- `_diagrams.py` imports `subprocess` (1 hop to `_config.py`) [high]
+  Path: _diagrams.py -> _config.py
 - `_diagrams.py` imports `subprocess` (2 hops to `_category.py`) [high]
   Path: _diagrams.py -> _models.py -> _category.py
 - `_documentation.py` imports `subprocess` (0 hop to `_documentation.py`) [high]
   Path: _documentation.py
-- `_documentation.py` imports `subprocess` (1 hop to `_uml.py`) [high]
-  Path: _documentation.py -> _uml.py
-- `_documentation.py` imports `subprocess` (1 hop to `_forcegraph.py`) [high]
-  Path: _documentation.py -> _forcegraph.py
-- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
-  Path: _documentation.py -> _rank.py
-- `_documentation.py` imports `subprocess` (1 hop to `_models.py`) [high]
-  Path: _documentation.py -> _models.py
-- `_documentation.py` imports `subprocess` (1 hop to `_config.py`) [high]
-  Path: _documentation.py -> _config.py
 - `_documentation.py` imports `subprocess` (1 hop to `_analytics.py`) [high]
   Path: _documentation.py -> _analytics.py
+- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
+  Path: _documentation.py -> _rank.py
 - `_documentation.py` imports `subprocess` (1 hop to `_cpg.py`) [high]
   Path: _documentation.py -> _cpg.py
 - `_documentation.py` imports `subprocess` (1 hop to `_mermaid.py`) [high]
   Path: _documentation.py -> _mermaid.py
+- `_documentation.py` imports `subprocess` (1 hop to `_forcegraph.py`) [high]
+  Path: _documentation.py -> _forcegraph.py
+- `_documentation.py` imports `subprocess` (1 hop to `_models.py`) [high]
+  Path: _documentation.py -> _models.py
+- `_documentation.py` imports `subprocess` (1 hop to `_uml.py`) [high]
+  Path: _documentation.py -> _uml.py
+- `_documentation.py` imports `subprocess` (1 hop to `_config.py`) [high]
+  Path: _documentation.py -> _config.py
+- `_documentation.py` imports `subprocess` (2 hops to `_category.py`) [high]
+  Path: _documentation.py -> _rank.py -> _category.py
+- `_documentation.py` imports `subprocess` (2 hops to `_graphlayout.py`) [high]
+  Path: _documentation.py -> _forcegraph.py -> _graphlayout.py
 - `_documentation.py` imports `subprocess` (2 hops to `_purpose.py`) [high]
   Path: _documentation.py -> _forcegraph.py -> _purpose.py
 - `_documentation.py` imports `subprocess` (2 hops to `_resolver.py`) [high]
   Path: _documentation.py -> _forcegraph.py -> _resolver.py
-- `_documentation.py` imports `subprocess` (2 hops to `_graphlayout.py`) [high]
-  Path: _documentation.py -> _forcegraph.py -> _graphlayout.py
-- `_documentation.py` imports `subprocess` (2 hops to `_category.py`) [high]
-  Path: _documentation.py -> _rank.py -> _category.py
 - `_gh_wiki.py` imports `subprocess` (0 hop to `_gh_wiki.py`) [high]
   Path: _gh_wiki.py
-- `_gh_wiki.py` imports `subprocess` (1 hop to `_gitmeta.py`) [high]
-  Path: _gh_wiki.py -> _gitmeta.py
+- `_gh_wiki.py` imports `subprocess` (1 hop to `_config.py`) [high]
+  Path: _gh_wiki.py -> _config.py
 
 ---
 
@@ -539,7 +539,7 @@ Files sorted by how many other files would be affected if they changed. High-imp
 
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
-| `_category.py` | 9 | 50 | 92 |
+| `_category.py` | 9 | 50 | 93 |
 | `_models.py` | 50 | 0 | 89 |
 | `_config.py` | 50 | 0 | 76 |
 | `_base.py` | 20 | 19 | 39 |
@@ -3920,7 +3920,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### JS (1 files)
 
 #### `force-graph.min.js`
-**Path:** [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_vendor/force-graph.min.js)
+**Path:** [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_vendor/force-graph.min.js)
 **File Doc:** *Version 1.52.0 force-graph - https://github.com/vasturiano/force-graph*
 
 **Classes:**
@@ -3965,13 +3965,13 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### PY (123 files)
 
 #### `__init__.py`
-**Path:** [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/__init__.py)
+**Path:** [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/__init__.py)
 **File Doc:** *ReadMenator -- Zero-token polyglot codebase knowledge graph generator.  Public API: Config, Symbol, Node, Edge, EdgeKind, Morphism, Category, and readmenatorApplication provide the complete toolkit for generating, querying, ranking, and UML diagramming codebase knowledge graphs without any LLM calls or cloud dependencies.*
 
 *No symbols extracted*
 
 #### `__main__.py`
-**Path:** [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/__main__.py)
+**Path:** [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/__main__.py)
 **File Doc:** *Command line entry point: argument parsing and subcommand dispatch.*
 
 **Functions:**
@@ -3980,7 +3980,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `main` (line 146) `def main()`
 
 #### `_agent_injector.py`
-**Path:** [`readmenator/_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_agent_injector.py)
+**Path:** [`readmenator/_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_agent_injector.py)
 **File Doc:** *Injects KNOWLEDGE_BASE.md references into AI agent instruction files.  Detects common AI agent configuration files (AGENTS.md, CLAUDE.md, .cursorrules, etc.) and appends a pointer to KNOWLEDGE_BASE.md so that agents can discover project context quickly without manual setup.  The injected text includes instructions for the agent to regenerate KNOWLEDGE_BASE.md by running readmenator when needed.*
 
 **Classes:**
@@ -4017,7 +4017,7 @@ Returns the number of files actually modified.*
 - `_prepend_mdc_frontmatter` (line 293) `def _prepend_mdc_frontmatter(content, injection)` - *Prepend Cursor frontmatter so the rule is auto-attached.*
 
 #### `_agent_output.py`
-**Path:** [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_agent_output.py)
+**Path:** [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_agent_output.py)
 **File Doc:** *Agent-friendly output generator for ReadMenator.  Generates grep-optimized, flat-markdown files in a dedicated output directory.  File names for per-subsystem files are **inferred** from the project's directory structure, never hardcoded.  The generated files are designed to be consumed by AI agents that perform ``grep`` / ``read`` operations and need queryable, small-context documents.  Every document is capped at ``AGENT_OUTPUT_MAX_LINES``: oversized documents are split on section boundaries into ``NAME.md``, ``NAME_p2.md``, ... with the table header repeated on each page, so a ``grep`` over ``NAME*.md`` still sees every line and a single read never blows an agent's context window.  Output layout::  readmenator-agent/ ├── MANIFEST.json         # freshness (git commit), read order, token costs ├── INDEX.md              # file -> purpose -> blast radius map ├── SYMBOLS.md            # one line per symbol ├── ARCHITECTURE.md       # dependency pairs (flat list) ├── SECURITY.md           # findings by severity ├── API.md                # public functions, one line each ├── GOTCHAS.md            # "don't change X because Y" ├── recipes/ │   └── *.md              # actionable task blocks └── KB_<subsystem>.md     # 1 file per inferred subsystem*
 
 **Classes:**
@@ -4076,7 +4076,7 @@ the risk of editing production code.*
 - `keep` (line 525) `def keep(file_id)` - *Return whether a file belongs in the gotcha lists.*
 
 #### `_analytics.py`
-**Path:** [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_analytics.py)
+**Path:** [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_analytics.py)
 **File Doc:** *Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule yield) from file-level code graphs so the force-graph explorer and gallery can render an analytics dashboard from a single payload.*
 
 **Classes:**
@@ -4109,7 +4109,7 @@ Returns:
 - `_scatter` (line 181) `def _scatter(self, nodes, fan_in, fan_out, layers)` - *Build a file scatter of symbols versus connectivity.*
 
 #### `_analyzer.py`
-**Path:** [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_analyzer.py)
+**Path:** [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_analyzer.py)
 **File Doc:** *Graph analysis engine for the readmenator knowledge graph.  Provides community detection (Louvain-like greedy modularity), god node identification (degree/PageRank centrality), surprising connection discovery (cross-community bridges), and suggested exploration questions derived from graph structure. All operations are deterministic and token-free.*
 
 **Classes:**
@@ -4214,7 +4214,7 @@ crosses community boundaries.*
 - `_suggest_questions` (line 543) `def _suggest_questions(self, nodes, god_nodes, communities, community_labels, surprising, adjacency)` - *Generate plain-language exploration questions from graph structure.*
 
 #### `_app.py`
-**Path:** [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_app.py)
+**Path:** [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_app.py)
 **File Doc:** *Application orchestrator: scan, resolve, analyze, and write every output.  Thin facade over AnalyzerFactory that wires the scanner, analyzers, and generators into the run, rebuild, update, query, and export commands.*
 
 **Classes:**
@@ -4516,7 +4516,7 @@ Returns:
 - `on_change` (line 1381) `def on_change()`
 
 #### `_cache.py`
-**Path:** [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_cache.py)
+**Path:** [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_cache.py)
 **File Doc:** *File-content hash cache for incremental scanning and analysis caching.  Computes SHA256 digests of file contents and persists them to disk so that subsequent scans can skip unchanged files. Also supports caching of analysis results (security findings, v2 analysis, etc.) for faster incremental rebuilds.*
 
 **Classes:**
@@ -4572,7 +4572,7 @@ Returns True if there are no cached hashes (first run) or if
 any file hash differs from the cached value.*
 
 #### `_category.py`
-**Path:** [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_category.py)
+**Path:** [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_category.py)
 **File Doc:** *Category theory model for the readmenator code graph.  Defines typed morphisms (edges with semantic kind), objects (file nodes), and a Category class for algebraic path composition. Every edge in the knowledge graph carries an EdgeKind that survives through to ranking computations.  The gain from category theory is that ReadMenator can answer queries by transformation, not just proximity:  - "What code implements this concept?"  -> documents -> defines - "What breaks if I change this node?"  -> composition of reverse edges - "What tests validate this abstraction?" -> defines <- tests - "How do I get from public API to impl?" -> composite paths*
 
 **Classes:**
@@ -4646,7 +4646,7 @@ Returns empty dict for dangling nodes.*
 - `dfs` (line 139) `def dfs(current, goal, path, depth)`
 
 #### `_concepts.py`
-**Path:** [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_concepts.py)
+**Path:** [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_concepts.py)
 **File Doc:** *Deterministic semantic concept graph over the structural knowledge graph.  Implements the second-brain parameters as an extra layer: nouns become concept nodes, verbs become typed edges, every sentence is decomposed atomically into individual tokens, and each noun maps to a file set. Zero tokens, zero network, fully deterministic.*
 
 **Classes:**
@@ -4664,7 +4664,7 @@ Returns empty dict for dangling nodes.*
 - `_build_dialectic` (line 169) `def _build_dialectic(self, concepts, relations)` - *Generate deterministic thesis/antithesis/synthesis prompts.*
 
 #### `_config.py`
-**Path:** [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_config.py)
+**Path:** [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_config.py)
 **File Doc:** *Immutable configuration dataclass for readmenator.  All tuneable parameters live here as frozen dataclass fields. No magic numbers or hardcoded paths exist elsewhere in the codebase. Derived consumers import Config and read values from an instance.*
 
 **Classes:**
@@ -4676,7 +4676,7 @@ tokens, graph analysis thresholds, and export settings -- is
 defined here and consumed by reference elsewhere.*
 
 #### `_cpg.py`
-**Path:** [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_cpg.py)
+**Path:** [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_cpg.py)
 **File Doc:** *Code Property Graph (CPG) generator emitting JSON-LD for AI agents.  Merges symbols, call, import, and inheritance edges, content hashes, and optional analysis metadata into one embeddable, zero-token graph.*
 
 **Classes:**
@@ -4707,7 +4707,7 @@ Returns:
 - `_compute_node_hash` (line 169) `def _compute_node_hash(node)`
 
 #### `_cursorrules_generator.py`
-**Path:** [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_cursorrules_generator.py)
+**Path:** [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_cursorrules_generator.py)
 **File Doc:** *Dynamic .cursorrules generator for the readmenator knowledge graph.  Reads architectural analysis results and linter violations to produce a deterministic .cursorrules file that feeds structural constraints back into AI coding assistants.*
 
 **Classes:**
@@ -4737,7 +4737,7 @@ Returns:
 - `_write_file` (line 115) `def _write_file(self, project_root, content)`
 
 #### `_dataflow.py`
-**Path:** [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_dataflow.py)
+**Path:** [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_dataflow.py)
 **File Doc:** *Procedural intra-function dataflow analysis for readmenator.  Detects classic logic bug classes without tokens, types, or control-flow graphs: use of uninitialized locals, dead stores (assigned but never read), and unchecked allocator results. Pure regex over function body spans derived from parsed symbol line ranges. Every finding is marked INFERRED: heuristics trade recall for reviewable, line-grounded leads.*
 
 **Classes:**
@@ -4775,7 +4775,7 @@ do not truncate the enclosing function.*
 - `_null_checked` (line 540) `def _null_checked(body_text, name)` - *Return True when body contains a NULL/boolean check for name.*
 
 #### `_dead_code.py`
-**Path:** [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_dead_code.py)
+**Path:** [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_dead_code.py)
 **File Doc:** *Dead code detection for the readmenator knowledge graph.  Identifies orphaned symbols with zero in-degree in the resolved import graph, excluding known entry points. Generates structured reports without auto-deleting any code.*
 
 **Classes:**
@@ -4800,7 +4800,7 @@ Returns:
 - `_classify_recommendation` (line 88) `def _classify_recommendation(self, symbol)` - *Classify the recommended action for a dead symbol.*
 
 #### `_diagrams.py`
-**Path:** [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_diagrams.py)
+**Path:** [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_diagrams.py)
 **File Doc:** *Self-contained interactive system maps for the knowledge graph.  Builds typed intermediate representations for five diagram kinds (architecture, workflow, sequence, dataflow, lifecycle) from scanned nodes and edges, validates each map deterministically, and renders a single self-contained HTML document with inline SVG, search, focus, reach tracing, route probing, role comparison, guided views, presentation stage, themes, presets, keyboard access, deep links, finite motion, and client-side export.*
 
 **Classes:**
@@ -5475,7 +5475,7 @@ Returns:
 - `doc_order` (line 3700) `def doc_order(base)` - *Entry points first, then alphabetical.*
 
 #### `_documentation.py`
-**Path:** [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_documentation.py)
+**Path:** [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_documentation.py)
 **File Doc:** *KNOWLEDGE_BASE.md generator: the human-facing architecture reference.  Renders the dashboard, layers, communities, CPG, taint, hotspots, cycles, security audit, Mermaid graph, and per-file reference sections.*
 
 **Classes:**
@@ -5522,7 +5522,7 @@ sections with pluralised symbol kind headings.*
 - `_build_architecture_reference` (line 1217) `def _build_architecture_reference(self, nodes, edges)`
 
 #### `_embed.py`
-**Path:** [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_embed.py)
+**Path:** [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_embed.py)
 **File Doc:** *Optional semantic embeddings for the readmenator knowledge graph.  Provides sentence-transformer encoding with HDBSCAN clustering and UMAP/t-SNE projection when the optional dependencies are installed, and a deterministic zero-dependency Jaccard fallback otherwise. The fallback keeps `near` queries and similarity grouping available offline without extra packages.*
 
 **Classes:**
@@ -5573,7 +5573,7 @@ Returns:
 - `union` (line 122) `def union(left, right)` - *Merge two union-find sets.*
 
 #### `_exclusions.py`
-**Path:** [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_exclusions.py)
+**Path:** [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_exclusions.py)
 **File Doc:** *False-positive exclusion list for readmenator findings.  The `exclusions.yaml` corpus blocklist records paths cleared through investigation with a reason, so known-clean patterns are skipped on future runs instead of being re-investigated.*
 
 **Classes:**
@@ -5627,7 +5627,7 @@ Returns:
     Findings not matched by any exclusion entry.*
 
 #### `_explain.py`
-**Path:** [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_explain.py)
+**Path:** [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_explain.py)
 **File Doc:** *Score explanation and path decomposition for the ranking system.  Provides human-readable explanations of why a particular node ranks where it does, including score breakdown, strongest paths from seeds, and quality signal summary.*
 
 **Functions:**
@@ -5646,7 +5646,7 @@ Returns:
 - `_find_item` (line 163) `def _find_item(node_id, items)`
 
 #### `_explorer.py`
-**Path:** [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_explorer.py)
+**Path:** [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_explorer.py)
 **File Doc:** *Stdlib explorer HTTP server for the readmenator knowledge graph.  A zero-dependency http.server process serving the force-graph UI plus JSON APIs for graph, analytics, samples, and rules. Used by `readmenator <dir> explorer` for local interactive exploration.*
 
 **Classes:**
@@ -5711,7 +5711,7 @@ Args:
 - `_serve_json` (line 128) `def _serve_json(self, payload)` - *Serve a JSON payload with permissive CORS headers.*
 
 #### `_exporter.py`
-**Path:** [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_exporter.py)
+**Path:** [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_exporter.py)
 **File Doc:** *Multi-format exporter for the readmenator knowledge graph.  Produces JSON (GraphRAG-ready node-link format), interactive HTML (vis.js standalone), and static SVG (matplotlib-based) outputs from the scanned nodes, edges, and optional analysis results.*
 
 **Classes:**
@@ -5837,7 +5837,7 @@ Returns:
 - `_sev_span` (line 370) `def _sev_span(sev, count)`
 
 #### `_forcegraph.py`
-**Path:** [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_forcegraph.py)
+**Path:** [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_forcegraph.py)
 **File Doc:** *Force-graph explorer for the readmenator knowledge graph.  Builds a heterogeneous node-link payload (files, communities, layers, externals) and renders a standalone HTML document on top of the vasturiano force-graph library. The 2D engine ships vendored beside the page so it works offline and via file://; the CDN copy is only a fallback and the 3D engine loads on demand. Visual language (theme tokens, cards, chips, toolbar) matches the system-maps gallery.*
 
 **Classes:**
@@ -5930,7 +5930,7 @@ Returns:
 - `add_node` (line 189) `def add_node(node_id, label, node_type)` - *Insert a node unless already present.*
 
 #### `_gh_wiki.py`
-**Path:** [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_gh_wiki.py)
+**Path:** [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_gh_wiki.py)
 **File Doc:** *GitHub wiki publisher: mirrors generated knowledge into the repository wiki.  Turns the readmenator wiki, agent docs, recipes, and KNOWLEDGE_BASE.md into flat GitHub wiki pages (Home, _Sidebar, _Footer), rewrites relative markdown links to wiki page names, and turns backticked project paths into commit-pinned source permalinks. Publishing clones ``<repo>.wiki.git``, replaces only pages it generated before (tracked in a state file), commits, and pushes. It runs after every rebuild of a git checkout (GH_WIKI_ENABLED), never during analysis, and shells out with argument lists only (no shell).*
 
 **Classes:**
@@ -6010,7 +6010,7 @@ Returns:
 - `permalink` (line 164) `def permalink(match)` - *Link a backticked project file (optionally with a line) to source.*
 
 #### `_gitmeta.py`
-**Path:** [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_gitmeta.py)
+**Path:** [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_gitmeta.py)
 **File Doc:** *Read-only git metadata for freshness stamps on generated documents.  Reads ``.git`` plumbing files directly (no subprocess, no network) so agents can compare a generated MANIFEST against ``git rev-parse HEAD`` and know whether the knowledge base is stale before trusting it.*
 
 **Functions:**
@@ -6046,7 +6046,7 @@ Returns:
     unknown or not a git repository).*
 
 #### `_graphlayout.py`
-**Path:** [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_graphlayout.py)
+**Path:** [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_graphlayout.py)
 **File Doc:** *Deterministic graph layout algorithms for animated renders.  Implements two layout families used by the cinematic video:  - ForceAtlas2 (Jacomy et al., 2014): degree-weighted repulsion, LinLog attraction, degree-weighted gravity, and the adaptive global speed driven by swing and traction. Snapshots are recorded during the run so the convergence itself can be animated. - Hierarchical edge bundling (Holten, 2006): leaves placed on a circle grouped by community, every edge routed through the community hierarchy as a control polygon, straightened by the bundling strength beta, and sampled as a uniform cubic B-spline.  numpy is used when available for the O(n^2) force pass; a pure Python path keeps the module dependency-free (the iteration budget shrinks to keep the fallback fast). Results are deterministic for a given seed and input ordering.*
 
 **Classes:**
@@ -6117,7 +6117,7 @@ Returns:
     BundleLayout with leaf positions, group arcs, and sampled curves.*
 
 #### `_graphrag.py`
-**Path:** [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_graphrag.py)
+**Path:** [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_graphrag.py)
 **File Doc:** *Zero-token GraphRAG index and retrieval for AI agents.  Builds a Microsoft-GraphRAG style index from the static scan without calling any language model: typed entities (files, symbols, concepts, external modules), typed relationships, source text units, and a hierarchy of community reports (Louvain communities, Louvain themes over the community quotient graph, and a project root). Reports are extractive: every sentence is computed from measured structure (PageRank, fan-in, findings, cycles, hotspots, layer violations).  Retrieval follows two complementary strategies:  - local search (HippoRAG style): BM25 over entities and text units seeds a Personalized PageRank walk on the entity graph; the top entities, the relationships between them, their community reports, and their source text units are packed into a token-budgeted Markdown context. - global search (GraphRAG map-reduce): community reports are scored against the query, the matching findings of each report are mapped out, and the results are reduced into one ranked answer context.*
 
 **Classes:**
@@ -6341,7 +6341,7 @@ Returns:
 - `resolve_symbol` (line 452) `def resolve_symbol(file_id, name)` - *Resolve a symbol name inside a file, else a globally unique name.*
 
 #### `_hotspots.py`
-**Path:** [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_hotspots.py)
+**Path:** [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_hotspots.py)
 **File Doc:** *Hotspot, dependency cycle, and change impact analysis.  Scores files by complexity plus centrality, finds import cycles with DFS, and measures transitive dependents with bounded BFS.*
 
 **Classes:**
@@ -6372,7 +6372,7 @@ graph traversal).*
 - `_record_cycle` (line 125) `def _record_cycle(start, end)`
 
 #### `_layer_rules.py`
-**Path:** [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_layer_rules.py)
+**Path:** [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_layer_rules.py)
 **File Doc:** *Architecture layer rule engine: forbidden and warning edges between layers.*
 
 **Classes:**
@@ -6399,7 +6399,7 @@ Returns:
 - `violation_summary` (line 111) `def violation_summary(violations)` - *Summarise violations by severity.*
 
 #### `_layers.py`
-**Path:** [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_layers.py)
+**Path:** [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_layers.py)
 **File Doc:** *Architectural layer detection for the readmenator knowledge graph.  Infers architectural layers (presentation, business logic, data access, infrastructure, testing, configuration) from file paths, naming conventions, and import patterns. No external API calls.*
 
 **Classes:**
@@ -6440,7 +6440,7 @@ Returns:
     Dict of layer_name -> file_count.*
 
 #### `_linter.py`
-**Path:** [`readmenator/_linter.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_linter.py)
+**Path:** [`readmenator/_linter.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_linter.py)
 **File Doc:** *Architecture linter for the readmenator knowledge graph.  Evaluates files against predefined architectural rules: file length limits, cross-layer import violations, and circular dependency detection. All rules are deterministic and token-free.*
 
 **Classes:**
@@ -6469,7 +6469,7 @@ Returns:
 - `_dfs` (line 146) `def _dfs(current)`
 
 #### `_mcp_server.py`
-**Path:** [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_mcp_server.py)
+**Path:** [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_mcp_server.py)
 **File Doc:** *MCP (Model Context Protocol) stdio server for ReadMenator.  Exposes the full codebase knowledge graph as MCP tools and resources, allowing AI agents to query structural information without parsing KNOWLEDGE_BASE.md as text. Each query costs ~50-200 tokens vs 2000-8000+ tokens of reading the full KB file.  Tools: readmenator.summary       — codebase overview (files, symbols, langs) readmenator.query         — free-text symbol/file search readmenator.explain       — detailed symbol explanation readmenator.path          — dependency chain between two symbols readmenator.findings      — security findings readmenator.taint         — taint propagation analysis readmenator.hotspots      — hotspot analysis readmenator.cycles        — dependency cycles readmenator.communities   — community detection readmenator.layers        — architectural layers readmenator.layer_violations — layer rule violations readmenator.rebuild       — regenerate KNOWLEDGE_BASE.md readmenator.update        — incremental update (SHA256 cache) readmenator.export_json   — export graph.json readmenator.security_summary — security audit summary readmenator.graphrag      — GraphRAG local/global context retrieval readmenator.memory        — project memory (rules, workflow, session log) readmenator.remember      — append to the preserved session log  Resources: readmenator://summary     — structured JSON summary readmenator://graph       — graph data (nodes + edges)*
 
 **Classes:**
@@ -6541,7 +6541,7 @@ Returns:
 - `_get_query_engine` (line 1069) `def _get_query_engine(self, nodes, edges, resolved)`
 
 #### `_memory.py`
-**Path:** [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_memory.py)
+**Path:** [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_memory.py)
 **File Doc:** *Persistent project memory for agents, generated with zero tokens.  MEMORY.md is the cross-session context file an agent reads first. Its generated sections are rebuilt from the source tree on every run:  1. Purpose and domain: README lead sentence, domain vocabulary from the concept graph, and the main subsystems. 2. Workflow: build/test/run commands detected from project manifests, plus the knowledge refresh and session protocol. 3. Rules and constraints, 4. Style norms, 5. Minimum deliverables: each splits into *declared* lines extracted verbatim from instruction files (cited ``file:line``) and *measured* baselines computed from the code. 6. Risks to respect: god nodes, cycles, findings, hotspots.  Section 7 is the session log. Agents append decisions, business rules, and workflow notes with ``readmenator . remember "<note>"`` (or the MCP ``readmenator.remember`` tool); the block is preserved byte for byte across rebuilds, so knowledge survives between sessions without any model writing the rest of the file.*
 
 **Classes:**
@@ -6658,7 +6658,7 @@ Returns:
 - `_count_severe` (line 606) `def _count_severe(findings)` - *Count findings at medium severity or above.*
 
 #### `_mermaid.py`
-**Path:** [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_mermaid.py)
+**Path:** [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_mermaid.py)
 **File Doc:** *Mermaid graph renderer with intelligent pruning.  Converts the internal Node/Edge graph into a Mermaid flowchart (string) suitable for embedding in Markdown. Handles node limits, deduplication, CSS-like class styling, internal import edges, and community subgraphs.*
 
 **Classes:**
@@ -6686,7 +6686,7 @@ Returns:
     Tuple of (Mermaid source string, is_truncated bool).*
 
 #### `_models.py`
-**Path:** [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_models.py)
+**Path:** [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_models.py)
 **File Doc:** *Data model types for the readmenator knowledge graph.  Defines the core entity types -- Symbol, Node, Edge -- plus a utility function for pluralising symbol kind labels and a helper for constructing community analysis results. Every parser, scanner, renderer, and query engine depends on these definitions.*
 
 **Classes:**
@@ -6880,7 +6880,7 @@ Falls back to appending ``"s"`` when the kind is not found.
 This prevents obvious misspellings like ``"Classs"``.*
 
 #### `_pipeline.py`
-**Path:** [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_pipeline.py)
+**Path:** [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_pipeline.py)
 **File Doc:** *AnalyzerFactory (lazy component construction) and DeepAnalysisRunner.  Decouples the application orchestrator from concrete analyzers and runs the v2 analyses (taint, cycles, impact, hotspots, rules, layers, dataflow).*
 
 **Classes:**
@@ -6942,7 +6942,7 @@ coupling in the primary orchestration layer.*
 - `run` (line 402) `def run(self, nodes, edges, resolved_edges, layers, content_map)`
 
 #### `_projections.py`
-**Path:** [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_projections.py)
+**Path:** [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_projections.py)
 **File Doc:** *Functors and projections for the readmenator code category.  Defines projection functors that preserve structure but change the point of view: F_docs (code -> documentation), F_risk (code -> risk), and view-based projections for architecture, execution, quality, and change impact analysis.*
 
 **Classes:**
@@ -6986,7 +6986,7 @@ Returns:
 - `map_morphism` (line 91) `def map_morphism(self, m)`
 
 #### `_provenance.py`
-**Path:** [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_provenance.py)
+**Path:** [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_provenance.py)
 **File Doc:** *Evidence-provenance audit for readmenator security findings.  Every match must answer which evidence tier supports it. Findings resting only on weak or inferred signals (no snippet, inferred confidence) are flagged as `inferred_only`; findings with static extracts are `static`. Corpus frequency tells shared boilerplate apart from file-unique signals.*
 
 **Classes:**
@@ -7020,7 +7020,7 @@ Returns:
 - `_attach_frequency` (line 124) `def _attach_frequency(self, findings, content_map)` - *Attach corpus frequency counts to inferred-only findings.*
 
 #### `_purpose.py`
-**Path:** [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_purpose.py)
+**Path:** [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_purpose.py)
 **File Doc:** *Purpose extraction shared by every agent-facing document generator.  Turns raw file and symbol docstrings into one clean, bounded sentence that tells a reader what a file is for. Banner rules, SPDX headers, encoding cookies, and bare file names are rejected; files without a module docstring fall back to the docstring of their primary symbol so agent indexes never show an empty purpose when the code explains itself.*
 
 **Functions:**
@@ -7081,7 +7081,7 @@ Returns:
     documented symbol, else an empty string.*
 
 #### `_query.py`
-**Path:** [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_query.py)
+**Path:** [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_query.py)
 **File Doc:** *Query engine for the readmenator knowledge base.  Supports natural-language-like search (``query``), symbol explanation (``explain``), dependency-path tracing (``find_path``), ranked queries via PageRank/PPR integration (``ranked_query``), and a concise codebase overview (``summary``). All queries operate on an in-memory index built from the scanned Node/Edge list.*
 
 **Classes:**
@@ -7180,7 +7180,7 @@ diversity, top-level modules (by import popularity), and
 lists of key class-like and function-like symbols.*
 
 #### `_rank.py`
-**Path:** [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_rank.py)
+**Path:** [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_rank.py)
 **File Doc:** *PageRank, Personalized PageRank, HITS, and composite scoring.  Provides typed-graph-aware ranking for the readmenator knowledge graph. Global PageRank measures structural authority; Personalized PageRank measures query-specific relevance; HITS separates authorities from hubs; composite scoring combines multiple quality signals into a single explainable rank.*
 
 **Classes:**
@@ -7322,7 +7322,7 @@ Returns:
 - `_find_justification_paths` (line 520) `def _find_justification_paths(self, target, seed_ids, category, max_paths)` - *Find shortest paths from any seed to target.*
 
 #### `_readme_injector.py`
-**Path:** [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_readme_injector.py)
+**Path:** [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_readme_injector.py)
 **File Doc:** *Injects a knowledge base section into the project README (Markdown or RST).*
 
 **Classes:**
@@ -7342,7 +7342,7 @@ so that both human developers and AI agents know it exists.*
 - `_build_injection` (line 172) `def _build_injection(self, suffix)`
 
 #### `_refactorizer.py`
-**Path:** [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_refactorizer.py)
+**Path:** [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_refactorizer.py)
 **File Doc:** *Monolithic file refactoring planner for the readmenator knowledge graph.  Identifies large files exceeding configurable thresholds and generates deterministic refactoring plans based on symbol extraction and cohesive cluster detection. Never auto-executes; only produces plans.*
 
 **Classes:**
@@ -7372,7 +7372,7 @@ Returns:
 - `generate_script` (line 156) `def generate_script(self, plan, project_root)`
 
 #### `_resolver.py`
-**Path:** [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_resolver.py)
+**Path:** [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_resolver.py)
 **File Doc:** *Import path resolver for the readmenator knowledge graph.  Maps raw import strings (e.g. ``"os"``, ``"../utils"``, ``"java.util.List"``) to actual file node IDs within the scanned project so that dependency- tracing operations work on concrete files rather than opaque strings.*
 
 **Classes:**
@@ -7451,7 +7451,7 @@ Returns:
     The file stem used for stem index lookups.*
 
 #### `_rule_gen.py`
-**Path:** [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_rule_gen.py)
+**Path:** [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_rule_gen.py)
 **File Doc:** *Suggested linting rule generator producing Semgrep YAML from detected antipatterns.*
 
 **Classes:**
@@ -7483,7 +7483,7 @@ Returns the number of rule files written.*
 - `_next_rule_id` (line 260) `def _next_rule_id(self)` - *Generate the next rule identifier.*
 
 #### `_sarif.py`
-**Path:** [`readmenator/_sarif.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_sarif.py)
+**Path:** [`readmenator/_sarif.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_sarif.py)
 **File Doc:** *SARIF v2.1.0 exporter for security findings (GitHub Code Scanning compatible).*
 
 **Classes:**
@@ -7507,7 +7507,7 @@ Returns:
 - `_build_result` (line 106) `def _build_result(self, finding, rule_index)` - *Build a SARIF result object for a single finding.*
 
 #### `_scanner.py`
-**Path:** [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_scanner.py)
+**Path:** [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_scanner.py)
 **File Doc:** *Secure polyglot directory traversal and file analysis.  The scanner walks a directory tree, applies security and size checks, resolves each supported file through ParserFactory, and returns a flat list of Node and Edge objects that form the knowledge graph.*
 
 **Classes:**
@@ -7574,7 +7574,7 @@ Returns:
 - `_scan_impl` (line 286) `def _scan_impl(self, root)` - *Internal scan implementation returning nodes, edges, and content.*
 
 #### `_scantext.py`
-**Path:** [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_scantext.py)
+**Path:** [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_scantext.py)
 **File Doc:** *Synthesized scan-text builder for the readmenator knowledge graph.  Flattens per-file metadata (names, symbols, imports, docs, content snippets) into a single searchable text blob. The blob is the shared input for YARA-lite matching, provenance auditing, and embedding.*
 
 **Classes:**
@@ -7605,7 +7605,7 @@ Returns:
     Mapping of node_id to scan-text blob.*
 
 #### `_security.py`
-**Path:** [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_security.py)
+**Path:** [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_security.py)
 **File Doc:** *Pattern-based static security analysis for the readmenator knowledge graph.  Scans source files across all supported languages for dangerous patterns: command injection, SQL injection, XSS, weak crypto, unsafe deserialization, hardcoded secrets, and more. Pure regex-based, zero external dependencies.  Rules are loaded from readmenator-rules/_security_rules.yml at runtime, eliminating hardcoded patterns from source code (per the externalization principle). Falls back to built-in rules if the YAML file is not present.*
 
 **Classes:**
@@ -7679,7 +7679,7 @@ Returns:
 - `summary` (line 572) `def summary(self, findings)`
 
 #### `_skill_installer.py`
-**Path:** [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_skill_installer.py)
+**Path:** [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_skill_installer.py)
 **File Doc:** *Installs the packaged ReadMenator agent skills into a project.  Skills follow the Agent Skills layout (``<name>/SKILL.md`` with YAML frontmatter) used by Claude Code and compatible agents. Only the ``readmenator-*`` skill directories shipped in ``readmenator/_skills`` are written; any other skill in the target directory is left untouched.*
 
 **Classes:**
@@ -7721,7 +7721,7 @@ Returns:
     Paths written, empty when skipped.*
 
 #### `_taint.py`
-**Path:** [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_taint.py)
+**Path:** [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_taint.py)
 **File Doc:** *Taint propagation analysis of dangerous imports through the resolved import graph.*
 
 **Classes:**
@@ -7744,7 +7744,7 @@ taint paths from sources to sinks.*
 - `_build_forward_graph` (line 213) `def _build_forward_graph(nodes, resolved_edges)` - *Build a forward-directed import graph from resolved edges.*
 
 #### `_uml.py`
-**Path:** [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_uml.py)
+**Path:** [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_uml.py)
 **File Doc:** *UML class diagram renderer (Mermaid classDiagram) and 12-language stub generator.*
 
 **Classes:**
@@ -7777,7 +7777,7 @@ taint paths from sources to sinks.*
 - `_find_node` (line 165) `def _find_node(nodes, node_id)`
 
 #### `_video.py`
-**Path:** [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_video.py)
+**Path:** [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_video.py)
 **File Doc:** *Cinematic codebase overview video, general purpose.  Renders a short synthwave explainer for any project analysed by readmenator, in the visual language of the miniGCC self-host video (neon HUD panels, striped sun, scrolling grid, bloom, scanlines, chromatic text, glitch transitions). Every number on screen comes from a real scan: file/symbol/import counts, detected layers, god nodes, communities, the resolved import graph, per-file hash colors and top security findings.  Zero tokens: pure PIL frame drawing piped to ffmpeg. Optional dependency: when PIL or ffmpeg is missing the caller skips with a warning instead of failing the rebuild.*
 
 **Classes:**
@@ -7850,7 +7850,7 @@ leaves, so every dependent fits on screen without truncation.*
 - `render` (line 853) `def render(self, data, output_path)` - *Render all frames and encode to mp4, muxing music if configured.*
 
 #### `_watcher.py`
-**Path:** [`readmenator/_watcher.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_watcher.py)
+**Path:** [`readmenator/_watcher.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_watcher.py)
 **File Doc:** *Filesystem watcher for auto-rebuilding the knowledge base.  Monitors the project directory for file changes and triggers automatic regeneration of KNOWLEDGE_BASE.md. Uses polling with configurable interval to avoid external dependencies.*
 
 **Classes:**
@@ -7877,7 +7877,7 @@ removed, or modified.*
 - `stop` (line 97) `def stop(self)` - *Stop watching.*
 
 #### `_wiki.py`
-**Path:** [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_wiki.py)
+**Path:** [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_wiki.py)
 **File Doc:** *Deterministic agent wiki generator for readmenator.  Builds a navigable, progressively disclosed wiki on top of the scanned knowledge graph. The layout mirrors the Karpathy LLM Wiki Pattern used by graphify and second-brain (index plus one page per community plus machine-readable connections), but every page is synthesised deterministically from static analysis with zero LLM calls, zero tokens, and an honest confidence trail.  Output layout::  readmenator-wiki/ ├── index.md              # entry point: overview plus all links ├── community_<id>_<slug>.md  # one synthesis page per community ├── connections.json      # typed bridges with strength and confidence ├── queries.md            # suggested questions plus answer log └── REPORT.md             # honest audit: coverage, confidence, limits*
 
 **Classes:**
@@ -7919,7 +7919,7 @@ removed, or modified.*
 - `dominant` (line 428) `def dominant(ids, key)`
 
 #### `_yaralite.py`
-**Path:** [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/_yaralite.py)
+**Path:** [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/_yaralite.py)
 **File Doc:** *Zero-dependency YARA-lite rule parser and runner.  Implements the YARA subset readmenator needs (rule header, meta, strings, condition with `N of (...)`, `any of them`, `$identifiers`) so tiered T1/T2/T3 text rules ship without a native YARA dependency. Conditions evaluate through a restricted grammar, never through arbitrary code execution.*
 
 **Classes:**
@@ -7966,7 +7966,7 @@ Returns:
 - `replace_identifier` (line 292) `def replace_identifier(match)` - *Replace a string identifier with its hit boolean.*
 
 #### `__init__.py`
-**Path:** [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/__init__.py)
+**Path:** [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/__init__.py)
 **File Doc:** *Parser factory: maps file extensions to per-language LanguageParser classes.*
 
 **Functions:**
@@ -7974,7 +7974,7 @@ Returns:
 - `create_parser` (line 70) `def create_parser(extension, filename, config)` - *Factory: return a parser instance for the given file extension.*
 
 #### `_assembly.py`
-**Path:** [`readmenator/parsers/_assembly.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_assembly.py)
+**Path:** [`readmenator/parsers/_assembly.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_assembly.py)
 **File Doc:** *Assembly parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -7988,7 +7988,7 @@ directives are not always distinguishable.*
 - `_extract_specifics` (line 19) `def _extract_specifics(self, content)`
 
 #### `_base.py`
-**Path:** [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_base.py)
+**Path:** [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_base.py)
 **File Doc:** *LanguageParser base class with shared docstring and signature extraction.*
 
 **Classes:**
@@ -8021,7 +8021,7 @@ Scans forward to the opening brace or a fallback length,
 then truncates to 100 characters for display.*
 
 #### `_c.py`
-**Path:** [`readmenator/parsers/_c.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_c.py)
+**Path:** [`readmenator/parsers/_c.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_c.py)
 **File Doc:** *C and C++ parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8041,7 +8041,7 @@ unions, typedefs, functions (definitions and prototypes), extern
 declarations, globals, and macros.*
 
 #### `_csharp.py`
-**Path:** [`readmenator/parsers/_csharp.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_csharp.py)
+**Path:** [`readmenator/parsers/_csharp.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_csharp.py)
 **File Doc:** *C# parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8054,7 +8054,7 @@ declarations, and methods with access modifiers.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_dart.py`
-**Path:** [`readmenator/parsers/_dart.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_dart.py)
+**Path:** [`readmenator/parsers/_dart.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_dart.py)
 **File Doc:** *Dart parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8067,7 +8067,7 @@ and top-level or method function declarations by return type.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_elixir.py`
-**Path:** [`readmenator/parsers/_elixir.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_elixir.py)
+**Path:** [`readmenator/parsers/_elixir.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_elixir.py)
 **File Doc:** *Elixir parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8080,7 +8080,7 @@ module definitions, and named function definitions.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_gdscript.py`
-**Path:** [`readmenator/parsers/_gdscript.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_gdscript.py)
+**Path:** [`readmenator/parsers/_gdscript.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_gdscript.py)
 **File Doc:** *GDScript parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8093,7 +8093,7 @@ method declarations.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_go.py`
-**Path:** [`readmenator/parsers/_go.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_go.py)
+**Path:** [`readmenator/parsers/_go.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_go.py)
 **File Doc:** *Go parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8106,7 +8106,7 @@ functions (including methods), and type definitions (struct/interface).*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_java.py`
-**Path:** [`readmenator/parsers/_java.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_java.py)
+**Path:** [`readmenator/parsers/_java.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_java.py)
 **File Doc:** *Java parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8119,7 +8119,7 @@ and methods complete with access modifiers and type signatures.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_javascript.py`
-**Path:** [`readmenator/parsers/_javascript.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_javascript.py)
+**Path:** [`readmenator/parsers/_javascript.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_javascript.py)
 **File Doc:** *JavaScript and TypeScript parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8133,7 +8133,7 @@ declarations, arrow-function variables, and class definitions
 - `_extract_specifics` (line 19) `def _extract_specifics(self, content)`
 
 #### `_kotlin.py`
-**Path:** [`readmenator/parsers/_kotlin.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_kotlin.py)
+**Path:** [`readmenator/parsers/_kotlin.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_kotlin.py)
 **File Doc:** *Kotlin parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8146,7 +8146,7 @@ declarations, and function definitions.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_lua.py`
-**Path:** [`readmenator/parsers/_lua.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_lua.py)
+**Path:** [`readmenator/parsers/_lua.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_lua.py)
 **File Doc:** *Lua parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8159,7 +8159,7 @@ table-based), and module returns.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_nim.py`
-**Path:** [`readmenator/parsers/_nim.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_nim.py)
+**Path:** [`readmenator/parsers/_nim.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_nim.py)
 **File Doc:** *Nim parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8172,7 +8172,7 @@ declarations, and ``type`` definitions.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_php.py`
-**Path:** [`readmenator/parsers/_php.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_php.py)
+**Path:** [`readmenator/parsers/_php.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_php.py)
 **File Doc:** *PHP parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8185,7 +8185,7 @@ function declarations, and class declarations.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_python.py`
-**Path:** [`readmenator/parsers/_python.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_python.py)
+**Path:** [`readmenator/parsers/_python.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_python.py)
 **File Doc:** *Python parser: native ast extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8198,7 +8198,7 @@ definitions with docstrings via ``ast.get_docstring``.*
 - `_extract_specifics` (line 19) `def _extract_specifics(self, content)`
 
 #### `_ruby.py`
-**Path:** [`readmenator/parsers/_ruby.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_ruby.py)
+**Path:** [`readmenator/parsers/_ruby.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_ruby.py)
 **File Doc:** *Ruby parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8211,7 +8211,7 @@ module definitions with inheritance, and method definitions.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_rust.py`
-**Path:** [`readmenator/parsers/_rust.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_rust.py)
+**Path:** [`readmenator/parsers/_rust.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_rust.py)
 **File Doc:** *Rust parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8224,7 +8224,7 @@ structs, traits, and enums.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_scala.py`
-**Path:** [`readmenator/parsers/_scala.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_scala.py)
+**Path:** [`readmenator/parsers/_scala.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_scala.py)
 **File Doc:** *Scala parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8237,7 +8237,7 @@ and method definitions.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_shell.py`
-**Path:** [`readmenator/parsers/_shell.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_shell.py)
+**Path:** [`readmenator/parsers/_shell.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_shell.py)
 **File Doc:** *Shell parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8250,7 +8250,7 @@ and ``function`` keyword syntax.*
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
 #### `_swift.py`
-**Path:** [`readmenator/parsers/_swift.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator/parsers/_swift.py)
+**Path:** [`readmenator/parsers/_swift.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator/parsers/_swift.py)
 **File Doc:** *Swift parser: regex extraction of symbols, signatures, docstrings, and imports.*
 
 **Classes:**
@@ -8262,14 +8262,14 @@ declarations with inheritance, and function definitions.*
 **Methods:**
 - `_extract_specifics` (line 18) `def _extract_specifics(self, content)`
 
-#### [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py)
-**Path:** [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator.py)
+#### [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py)
+**Path:** [`readmenator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator.py)
 **File Doc:** *Launcher shim that runs the readmenator CLI from a source checkout.*
 
 *No symbols extracted*
 
-#### [`readmenator_orchestrator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator_orchestrator.py)
-**Path:** [`readmenator_orchestrator.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/readmenator_orchestrator.py)
+#### [`readmenator_orchestrator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator_orchestrator.py)
+**Path:** [`readmenator_orchestrator.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/readmenator_orchestrator.py)
 
 **Classes:**
 - `Config` (line 21) `class Config`
@@ -8313,12 +8313,12 @@ declarations with inheritance, and function definitions.*
 - `test_branch_name_validation` (line 472) `def test_branch_name_validation(self)`
 
 #### `__init__.py`
-**Path:** [`tests/__init__.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/__init__.py)
+**Path:** [`tests/__init__.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/__init__.py)
 
 *No symbols extracted*
 
 #### `test_agent_friendliness.py`
-**Path:** [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_agent_friendliness.py)
+**Path:** [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_agent_friendliness.py)
 **File Doc:** *Contract tests for agent-facing output quality: budgets, purposes, freshness, noise.*
 
 **Classes:**
@@ -8386,7 +8386,7 @@ declarations with inheritance, and function definitions.*
 - `test_vis_render_includes_legend_and_dot_scaling` (line 529) `def test_vis_render_includes_legend_and_dot_scaling(self)`
 
 #### `test_agent_injector.py`
-**Path:** [`tests/test_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_agent_injector.py)
+**Path:** [`tests/test_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_agent_injector.py)
 **File Doc:** *Contract tests for AI agent file injection.  SDD + TDD + BDD: Each test validates a specific behavioral contract of the AgentInjector for injecting/deleting knowledge base references into AI agent instruction files.*
 
 **Classes:**
@@ -8432,7 +8432,7 @@ declarations with inheritance, and function definitions.*
 - `test_inject_does_not_touch_unlisted_files` (line 275) `def test_inject_does_not_touch_unlisted_files(self)`
 
 #### `test_agent_output.py`
-**Path:** [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_agent_output.py)
+**Path:** [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_agent_output.py)
 
 **Classes:**
 - `TestAgentOutputContract` (line 49) `class TestAgentOutputContract(TestCase)`
@@ -8486,7 +8486,7 @@ declarations with inheritance, and function definitions.*
 - `test_readme_injector_skips_identical` (line 495) `def test_readme_injector_skips_identical(self)`
 
 #### `test_analyzer.py`
-**Path:** [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_analyzer.py)
+**Path:** [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_analyzer.py)
 **File Doc:** *Contract tests for the GraphAnalyzer.  Validates community detection, god node computation, surprising connection discovery, and suggested question generation.*
 
 **Classes:**
@@ -8508,7 +8508,7 @@ declarations with inheritance, and function definitions.*
 - `test_dominant_directory_prefers_specific_on_tie` (line 141) `def test_dominant_directory_prefers_specific_on_tie(self)`
 
 #### `test_cache.py`
-**Path:** [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_cache.py)
+**Path:** [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_cache.py)
 **File Doc:** *Contract tests for the FileCache.  Validates SHA256 hashing, cache persistence, change detection, and stale entry pruning.*
 
 **Classes:**
@@ -8538,7 +8538,7 @@ declarations with inheritance, and function definitions.*
 - `test_has_changed_since_last_analysis_returns_true_when_file_changed` (line 147) `def test_has_changed_since_last_analysis_returns_true_when_file_changed(self)`
 
 #### `test_concepts.py`
-**Path:** [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_concepts.py)
+**Path:** [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_concepts.py)
 
 **Classes:**
 - `TestConceptGraphContract` (line 20) `class TestConceptGraphContract(TestCase)`
@@ -8555,7 +8555,7 @@ declarations with inheritance, and function definitions.*
 - `test_concept_dialectic_questions_for_overlap` (line 85) `def test_concept_dialectic_questions_for_overlap(self)` - *Overlapping concepts emit thesis/antithesis prompts.*
 
 #### `test_config.py`
-**Path:** [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_config.py)
+**Path:** [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_config.py)
 
 **Classes:**
 - `TestConfigContract` (line 7) `class TestConfigContract(TestCase)`
@@ -8568,7 +8568,7 @@ declarations with inheritance, and function definitions.*
 - `test_supported_extensions_no_duplicates` (line 41) `def test_supported_extensions_no_duplicates(self)`
 
 #### `test_cpg.py`
-**Path:** [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_cpg.py)
+**Path:** [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_cpg.py)
 
 **Classes:**
 - `TestCodePropertyGraphContract` (line 11) `class TestCodePropertyGraphContract(TestCase)` - *Contract: CodePropertyGraph generates valid JSON-LD CPG output.*
@@ -8586,7 +8586,7 @@ declarations with inheritance, and function definitions.*
 - `test_empty_graph_returns_valid_json` (line 96) `def test_empty_graph_returns_valid_json(self)`
 
 #### `test_cursorrules.py`
-**Path:** [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_cursorrules.py)
+**Path:** [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_cursorrules.py)
 **File Doc:** *Contract tests for the CursorRulesGenerator.  Validates base rule generation, layer constraint extraction, analysis constraint extraction, and violation rule formatting.*
 
 **Classes:**
@@ -8606,7 +8606,7 @@ declarations with inheritance, and function definitions.*
 - `test_generate_idempotent` (line 111) `def test_generate_idempotent(self)`
 
 #### `test_dataflow.py`
-**Path:** [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_dataflow.py)
+**Path:** [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_dataflow.py)
 
 **Classes:**
 - `TestDataflowContract` (line 25) `class TestDataflowContract(TestCase)`
@@ -8662,7 +8662,7 @@ declarations with inheritance, and function definitions.*
 - `test_member_store_initializes_base` (line 377) `def test_member_store_initializes_base(self)`
 
 #### `test_dead_code.py`
-**Path:** [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_dead_code.py)
+**Path:** [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_dead_code.py)
 **File Doc:** *Contract tests for the DeadCodeStripper.  Validates dead code detection, in-degree computation, entry point exclusion, and recommendation classification.*
 
 **Classes:**
@@ -8685,7 +8685,7 @@ declarations with inheritance, and function definitions.*
 - `test_reports_sorted_by_file_path` (line 113) `def test_reports_sorted_by_file_path(self)`
 
 #### `test_diagrams.py`
-**Path:** [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_diagrams.py)
+**Path:** [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_diagrams.py)
 **File Doc:** *Contract tests for interactive system maps.  Validates typed intermediate representations, deterministic validation receipts, before and after comparison, and self-contained HTML rendering for the five diagram kinds.*
 
 **Classes:**
@@ -8762,7 +8762,7 @@ declarations with inheritance, and function definitions.*
 - `test_export_diagrams_falls_back_offline_when_disabled` (line 641) `def test_export_diagrams_falls_back_offline_when_disabled(self)` - *Disabled vis flag produces offline maps without CDN.*
 
 #### `test_documentation.py`
-**Path:** [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_documentation.py)
+**Path:** [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_documentation.py)
 
 **Classes:**
 - `TestDocumentationGeneratorContract` (line 17) `class TestDocumentationGeneratorContract(TestCase)`
@@ -8798,7 +8798,7 @@ declarations with inheritance, and function definitions.*
 - `test_context_budget_includes_security_findings` (line 293) `def test_context_budget_includes_security_findings(self)`
 
 #### `test_exporter.py`
-**Path:** [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_exporter.py)
+**Path:** [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_exporter.py)
 **File Doc:** *Contract tests for the GraphExporter.  Validates JSON, HTML, and SVG export formats with various node/edge configurations and analysis metadata.*
 
 **Classes:**
@@ -8821,7 +8821,7 @@ declarations with inheritance, and function definitions.*
 - `test_to_json_handles_resolved_edges` (line 160) `def test_to_json_handles_resolved_edges(self)`
 
 #### `test_gh_wiki.py`
-**Path:** [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_gh_wiki.py)
+**Path:** [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_gh_wiki.py)
 **File Doc:** *Contract tests for the GitHub wiki publisher (no network: git/gh calls are faked).*
 
 **Classes:**
@@ -8846,7 +8846,7 @@ declarations with inheritance, and function definitions.*
 - `test_rebuild_publishes_wiki_in_git_checkout` (line 167) `def test_rebuild_publishes_wiki_in_git_checkout(self)`
 
 #### `test_graphlayout.py`
-**Path:** [`tests/test_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_graphlayout.py)
+**Path:** [`tests/test_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_graphlayout.py)
 **File Doc:** *Contract tests for ForceAtlas2 and hierarchical edge bundling layouts.*
 
 **Classes:**
@@ -8872,7 +8872,7 @@ declarations with inheritance, and function definitions.*
 - `mean` (line 48) `def mean(pairs)`
 
 #### `test_graphrag.py`
-**Path:** [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_graphrag.py)
+**Path:** [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_graphrag.py)
 **File Doc:** *Contract tests for the zero-token GraphRAG index and retrieval.*
 
 **Classes:**
@@ -8910,7 +8910,7 @@ declarations with inheritance, and function definitions.*
 - `test_graphrag_bm25_prefers_rare_terms` (line 250) `def test_graphrag_bm25_prefers_rare_terms(self)` - *Documents containing the rarer query term score higher.*
 
 #### `test_hotspots.py`
-**Path:** [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_hotspots.py)
+**Path:** [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_hotspots.py)
 
 **Classes:**
 - `TestHotspotAnalyzerContract` (line 10) `class TestHotspotAnalyzerContract(TestCase)` - *Contract: HotspotAnalyzer detects hotspots, cycles, and change impact.*
@@ -8928,7 +8928,7 @@ declarations with inheritance, and function definitions.*
 - `test_hotspot_weights_from_config` (line 100) `def test_hotspot_weights_from_config(self)`
 
 #### `test_integration.py`
-**Path:** [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_integration.py)
+**Path:** [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_integration.py)
 
 **Classes:**
 - `TestEndToEndContract` (line 9) `class TestEndToEndContract(TestCase)`
@@ -8951,7 +8951,7 @@ declarations with inheritance, and function definitions.*
 - `test_export_sarif_produces_file` (line 114) `def test_export_sarif_produces_file(self)`
 
 #### `test_interactive_graph.py`
-**Path:** [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_interactive_graph.py)
+**Path:** [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_interactive_graph.py)
 **File Doc:** *Contract tests for the interactive explorer modules.  Validates force-graph payloads and rendering, scan-text synthesis, YARA-lite parsing and matching, provenance auditing, exclusion filtering, analytics aggregation, explorer state, offline embedding similarity, and the rebuild wiring into the maps directory.*
 
 **Classes:**
@@ -9008,7 +9008,7 @@ declarations with inheritance, and function definitions.*
 - `test_forcegraph_render_has_inspector_and_layouts` (line 466) `def test_forcegraph_render_has_inspector_and_layouts(self)` - *The explorer ships names, inspector, and the four layouts.*
 
 #### `test_layer_rules.py`
-**Path:** [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_layer_rules.py)
+**Path:** [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_layer_rules.py)
 
 **Classes:**
 - `TestLayerRuleEngineContract` (line 10) `class TestLayerRuleEngineContract(TestCase)` - *Contract: LayerRuleEngine detects architectural layer violations.*
@@ -9028,7 +9028,7 @@ declarations with inheritance, and function definitions.*
 - `test_presentation_to_data_access_forbidden` (line 115) `def test_presentation_to_data_access_forbidden(self)`
 
 #### `test_linter.py`
-**Path:** [`tests/test_linter.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_linter.py)
+**Path:** [`tests/test_linter.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_linter.py)
 **File Doc:** *Contract tests for the ArchitectureLinter.  Validates file length checks, cross-layer violation detection, and circular dependency identification.*
 
 **Classes:**
@@ -9050,7 +9050,7 @@ declarations with inheritance, and function definitions.*
 - `test_lint_returns_empty_when_disabled` (line 121) `def test_lint_returns_empty_when_disabled(self)`
 
 #### `test_mcp_server.py`
-**Path:** [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_mcp_server.py)
+**Path:** [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_mcp_server.py)
 **File Doc:** *Contract tests for the MCP server protocol and tool dispatch.  Validates JSON-RPC 2.0 message handling, tool definitions, resource definitions, proper error responses, and the full tool/resource lifecycle using a lightweight mock server.*
 
 **Classes:**
@@ -9083,7 +9083,7 @@ declarations with inheritance, and function definitions.*
 - `test_call_tool_returns_text_content_list` (line 251) `def test_call_tool_returns_text_content_list(self)`
 
 #### `test_memory.py`
-**Path:** [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_memory.py)
+**Path:** [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_memory.py)
 **File Doc:** *Contract tests for project memory, the session log, and agent skills.*
 
 **Classes:**
@@ -9110,7 +9110,7 @@ declarations with inheritance, and function definitions.*
 - `test_skills_install_on_run_respects_flag` (line 145) `def test_skills_install_on_run_respects_flag(self)` - *SKILLS_INSTALL_ON_RUN=False never writes.*
 
 #### `test_mermaid.py`
-**Path:** [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_mermaid.py)
+**Path:** [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_mermaid.py)
 
 **Classes:**
 - `TestMermaidRendererContract` (line 7) `class TestMermaidRendererContract(TestCase)`
@@ -9128,7 +9128,7 @@ declarations with inheritance, and function definitions.*
 - `test_handles_special_characters_in_ids` (line 82) `def test_handles_special_characters_in_ids(self)`
 
 #### `test_models.py`
-**Path:** [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_models.py)
+**Path:** [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_models.py)
 
 **Classes:**
 - `TestSymbolContract` (line 6) `class TestSymbolContract(TestCase)`
@@ -9146,7 +9146,7 @@ declarations with inheritance, and function definitions.*
 - `test_pluralize_unknown_appends_s` (line 62) `def test_pluralize_unknown_appends_s(self)`
 
 #### `test_parsers.py`
-**Path:** [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_parsers.py)
+**Path:** [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_parsers.py)
 
 **Classes:**
 - `TestCParserContract` (line 22) `class TestCParserContract(TestCase)`
@@ -9240,7 +9240,7 @@ declarations with inheritance, and function definitions.*
 - `test_case_insensitive_extension` (line 507) `def test_case_insensitive_extension(self)`
 
 #### `test_parsers_new.py`
-**Path:** [`tests/test_parsers_new.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_parsers_new.py)
+**Path:** [`tests/test_parsers_new.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_parsers_new.py)
 **File Doc:** *Contract tests for the 6 new language parsers.  Validates that Ruby, Swift, Kotlin, Scala, Lua, and Elixir parsers correctly extract symbols, imports, calls, and inheritance edges.*
 
 **Classes:**
@@ -9284,7 +9284,7 @@ declarations with inheritance, and function definitions.*
 - `test_extracts_function_calls` (line 160) `def test_extracts_function_calls(self)`
 
 #### `test_parsers_property.py`
-**Path:** [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_parsers_property.py)
+**Path:** [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_parsers_property.py)
 **File Doc:** *Property-based contract tests for all 19 language parsers.  Uses Hypothesis to generate random, malformed, edge-case, and massive inputs to guarantee parsers fail gracefully without crashing.  Run with: hypothesis profile (e.g. ``pytest --hypothesis-show-statistics``).  These tests are skipped if Hypothesis is not installed.*
 
 **Classes:**
@@ -9321,7 +9321,7 @@ declarations with inheritance, and function definitions.*
 - `builder` (line 65) `def builder()`
 
 #### `test_query.py`
-**Path:** [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_query.py)
+**Path:** [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_query.py)
 
 **Classes:**
 - `TestQueryEngineContract` (line 22) `class TestQueryEngineContract(TestCase)`
@@ -9348,7 +9348,7 @@ declarations with inheritance, and function definitions.*
 - `test_query_returns_file_matches` (line 102) `def test_query_returns_file_matches(self)`
 
 #### `test_ranking.py`
-**Path:** [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_ranking.py)
+**Path:** [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_ranking.py)
 **File Doc:** *Contract tests for the category theory and ranking system.  Tests cover: - EdgeKind enum contract - Morphism weight computation - Category composition and path finding - TypedGraph stochastic matrix construction - Global PageRank invariants (sum=1, convergence, stability) - Personalized PageRank seed sensitivity - HITS authority/hub separation - Composite scoring formula - Seed generation from queries - Noise penalty for hub names - Projection functors and views - Score explanation formatting*
 
 **Classes:**
@@ -9428,7 +9428,7 @@ declarations with inheritance, and function definitions.*
 - `test_ranker_from_real_data` (line 637) `def test_ranker_from_real_data(self)`
 
 #### `test_readme_injector.py`
-**Path:** [`tests/test_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_readme_injector.py)
+**Path:** [`tests/test_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_readme_injector.py)
 **File Doc:** *Contract tests for README injection into documented projects.  SDD + TDD + BDD: Each test validates a specific behavioral contract of the ReadmeInjector for injecting/deleting knowledge base links.*
 
 **Classes:**
@@ -9462,7 +9462,7 @@ declarations with inheritance, and function definitions.*
 - `test_custom_kb_filename_works` (line 160) `def test_custom_kb_filename_works(self)`
 
 #### `test_refactorizer.py`
-**Path:** [`tests/test_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_refactorizer.py)
+**Path:** [`tests/test_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_refactorizer.py)
 **File Doc:** *Contract tests for the MonolithRefactorizer.  Validates monolithic file detection, refactoring plan generation, symbol grouping, target file suggestion, and script generation.*
 
 **Classes:**
@@ -9487,7 +9487,7 @@ declarations with inheritance, and function definitions.*
 - `test_analyze_respects_max_files_limit` (line 173) `def test_analyze_respects_max_files_limit(self)`
 
 #### `test_resolver.py`
-**Path:** [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_resolver.py)
+**Path:** [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_resolver.py)
 **File Doc:** *Contract tests for the ImportResolver.  Validates that import strings from various languages are correctly resolved to project file paths, handles edge cases like relative imports, dotted modules, and extensionless imports.*
 
 **Classes:**
@@ -9517,7 +9517,7 @@ declarations with inheritance, and function definitions.*
 - `test_returns_none_for_ambiguous_suffix_match` (line 156) `def test_returns_none_for_ambiguous_suffix_match(self)`
 
 #### `test_rule_gen.py`
-**Path:** [`tests/test_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_rule_gen.py)
+**Path:** [`tests/test_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_rule_gen.py)
 
 **Classes:**
 - `TestRuleGeneratorContract` (line 12) `class TestRuleGeneratorContract(TestCase)` - *Contract: RuleGenerator detects patterns and suggests rules.*
@@ -9534,7 +9534,7 @@ declarations with inheritance, and function definitions.*
 - `test_rule_id_increments` (line 90) `def test_rule_id_increments(self)`
 
 #### `test_sarif.py`
-**Path:** [`tests/test_sarif.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_sarif.py)
+**Path:** [`tests/test_sarif.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_sarif.py)
 
 **Classes:**
 - `TestSarifExporterContract` (line 11) `class TestSarifExporterContract(TestCase)` - *Contract: SarifExporter produces valid SARIF v2.1.0 JSON.*
@@ -9551,7 +9551,7 @@ declarations with inheritance, and function definitions.*
 - `test_empty_findings_produces_valid_sarif` (line 97) `def test_empty_findings_produces_valid_sarif(self)`
 
 #### `test_scanner.py`
-**Path:** [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_scanner.py)
+**Path:** [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_scanner.py)
 
 **Classes:**
 - `TestScannerContract` (line 11) `class TestScannerContract(TestCase)`
@@ -9579,7 +9579,7 @@ declarations with inheritance, and function definitions.*
 - `test_gitignore_glob_conversion` (line 171) `def test_gitignore_glob_conversion(self)`
 
 #### `test_security.py`
-**Path:** [`tests/test_security.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_security.py)
+**Path:** [`tests/test_security.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_security.py)
 **File Doc:** *Contract tests for the static security analysis module.  Tests cover the SecurityFinding data model, per-language rule detection, severity threshold filtering, path validation, and end-to-end scanning of dangerous patterns across all supported languages.*
 
 **Classes:**
@@ -9655,7 +9655,7 @@ declarations with inheritance, and function definitions.*
 - `test_empty_cwe_falls_back` (line 413) `def test_empty_cwe_falls_back(self)`
 
 #### `test_taint.py`
-**Path:** [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_taint.py)
+**Path:** [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_taint.py)
 
 **Classes:**
 - `TestTaintAnalyzerContract` (line 10) `class TestTaintAnalyzerContract(TestCase)` - *Contract: TaintAnalyzer discovers taint propagation paths.*
@@ -9672,7 +9672,7 @@ declarations with inheritance, and function definitions.*
 - `test_max_depth_limits_propagation` (line 77) `def test_max_depth_limits_propagation(self)`
 
 #### `test_taint_bdd.py`
-**Path:** [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_taint_bdd.py)
+**Path:** [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_taint_bdd.py)
 **File Doc:** *BDD-style contract tests for taint propagation analysis.  Uses pytest-bdd scenarios to verify multi-step taint propagation workflows: discovering dangerous imports, propagating through the import graph, and generating complete TaintPath results.  These tests are skipped if pytest-bdd is not installed.*
 
 **Functions:**
@@ -9704,7 +9704,7 @@ declarations with inheritance, and function definitions.*
 - `_check_js_source` (line 192) `def _check_js_source(_taint_result)`
 
 #### `test_uml.py`
-**Path:** [`tests/test_uml.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_uml.py)
+**Path:** [`tests/test_uml.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_uml.py)
 **File Doc:** *Contract tests for UML class diagram generation and language code generation.  SDD + TDD + BDD: Each test method validates a specific behavioral contract of the UmlGenerator and its per-language code generators.*
 
 **Classes:**
@@ -9761,7 +9761,7 @@ declarations with inheritance, and function definitions.*
 - `test_generate_ruby_produces_valid_code` (line 480) `def test_generate_ruby_produces_valid_code(self)`
 
 #### `test_video.py`
-**Path:** [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_video.py)
+**Path:** [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_video.py)
 **File Doc:** *Contract tests for the cinematic overview video renderer.*
 
 **Classes:**
@@ -9785,7 +9785,7 @@ declarations with inheritance, and function definitions.*
 - `test_video_disabled_skips_without_render` (line 146) `def test_video_disabled_skips_without_render(self)`
 
 #### `test_wiki.py`
-**Path:** [`tests/test_wiki.py`](https://github.com/grisuno/ReadMenator/blob/6bee3de9ebe16da16752af92a173d3c5dbcd3972/tests/test_wiki.py)
+**Path:** [`tests/test_wiki.py`](https://github.com/grisuno/ReadMenator/blob/af9f4048b6ec7addb6a2430b5031e23e4c148992/tests/test_wiki.py)
 
 **Classes:**
 - `TestWikiConfigContract` (line 49) `class TestWikiConfigContract(TestCase)`
