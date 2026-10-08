@@ -1,4 +1,5 @@
 Agent-API.md
+Agent-API_p2.md
 Agent-ARCHITECTURE.md
 Agent-CONCEPTS.md
 Agent-GOTCHAS.md
@@ -16,6 +17,7 @@ Agent-SYMBOLS.md
 Agent-SYMBOLS_p2.md
 Agent-SYMBOLS_p3.md
 Agent-SYMBOLS_p4.md
+Agent-SYMBOLS_p5.md
 Home.md
 Knowledge-Base.md
 REPORT.md
@@ -26,11 +28,11 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_readmenator_security.md
+community_0_readmenator_pipeline.md
 community_1_readmenator_parsers.md
-community_2_readmenator_pipeline.md
-community_3_readmenator_diagrams.md
-community_4_readmenator_agent_output.md
+community_2_readmenator_diagrams.md
+community_3_readmenator_agent_output.md
+community_4_readmenator_agent_injector.md
 community_5_orphans.md
 concepts.md
 queries.md

@@ -1,6 +1,118 @@
 # Subsystem: tests (page 3 of 3)
 Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 
+## tests/test_ranking.py
+- Doc: Contract tests for the category theory and ranking system.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestEdgeKind` (class, line 60) `class TestEdgeKind`
+  - `TestMorphism` (class, line 84) `class TestMorphism`
+  - `TestCategory` (class, line 104) `class TestCategory`
+  - `TestTypedGraph` (class, line 183) `class TestTypedGraph`
+  - `_make_test_graph` (method, line 238) `def _make_test_graph()`
+  - `TestGlobalPageRank` (class, line 247) `class TestGlobalPageRank`
+  - `TestPersonalizedPageRank` (class, line 288) `class TestPersonalizedPageRank`
+  - `TestHITS` (class, line 325) `class TestHITS`
+  - `TestSeedGeneration` (class, line 350) `class TestSeedGeneration`
+  - `TestCompositeRanker` (class, line 403) `class TestCompositeRanker`
+  - `TestProjections` (class, line 490) `class TestProjections`
+  - `TestExplain` (class, line 539) `class TestExplain`
+  - `TestIntegration` (class, line 587) `class TestIntegration`
+  - `test_all_edge_kinds_have_weights` (method, line 61) `def test_all_edge_kinds_have_weights(self)`
+  - `test_infer_edge_kind_maps_correctly` (method, line 66) `def test_infer_edge_kind_maps_correctly(self)`
+  - `test_infer_edge_kind_falls_back` (method, line 71) `def test_infer_edge_kind_falls_back(self)`
+  - `test_edge_kind_is_str_enum` (method, line 75) `def test_edge_kind_is_str_enum(self)`
+  - `test_weight_is_edge_weight_times_confidence` (method, line 85) `def test_weight_is_edge_weight_times_confidence(self)`
+  - `test_weight_default_confidence` (method, line 90) `def test_weight_default_confidence(self)`
+  - `test_morphism_is_frozen` (method, line 94) `def test_morphism_is_frozen(self)`
+  - `test_empty_category` (method, line 105) `def test_empty_category(self)`
+  - `test_add_object_and_morphism` (method, line 110) `def test_add_object_and_morphism(self)`
+  - `test_outgoing_and_incoming` (method, line 118) `def test_outgoing_and_incoming(self)`
+  - `test_compose_same_kind` (method, line 130) `def test_compose_same_kind(self)`
+  - `test_compose_imports_then_defines` (method, line 140) `def test_compose_imports_then_defines(self)`
+  - `test_compose_incompatible_returns_none` (method, line 148) `def test_compose_incompatible_returns_none(self)`
+  - `test_compose_mismatched_target_source` (method, line 155) `def test_compose_mismatched_target_source(self)`
+  - `test_paths_finds_composition_chains` (method, line 162) `def test_paths_finds_composition_chains(self)`
+  - `test_paths_empty_when_no_route` (method, line 171) `def test_paths_empty_when_no_route(self)`
+  - `test_empty_graph` (method, line 184) `def test_empty_graph(self)`
+  - `test_stochastic_row_normalizes_to_one` (method, line 190) `def test_stochastic_row_normalizes_to_one(self)`
+  - `test_stochastic_row_empty_for_dangling` (method, line 199) `def test_stochastic_row_empty_for_dangling(self)`
+  - `test_transition_weight_aggregates_parallel_edges` (method, line 205) `def test_transition_weight_aggregates_parallel_edges(self)`
+  - `test_build_category_from_edges` (method, line 214) `def test_build_category_from_edges(self)`
+  - `test_build_category_from_edges_filters_by_node_ids` (method, line 225) `def test_build_category_from_edges_filters_by_node_ids(self)`
+  - `test_scores_sum_to_one` (method, line 248) `def test_scores_sum_to_one(self)`
+  - `test_all_nodes_have_positive_score` (method, line 254) `def test_all_nodes_have_positive_score(self)`
+  - `test_converges_within_max_iter` (method, line 260) `def test_converges_within_max_iter(self)`
+  - `test_stable_across_calls` (method, line 266) `def test_stable_across_calls(self)`
+  - `test_dangling_node_handled` (method, line 273) `def test_dangling_node_handled(self)`
+  - `test_empty_graph` (method, line 284) `def test_empty_graph(self)`
+  - `test_seed_node_gets_highest_score` (method, line 289) `def test_seed_node_gets_highest_score(self)`
+  - `test_scores_sum_to_one` (method, line 296) `def test_scores_sum_to_one(self)`
+  - `test_different_seeds_produce_different_rankings` (method, line 303) `def test_different_seeds_produce_different_rankings(self)`
+  - `test_empty_seeds_uses_uniform` (method, line 310) `def test_empty_seeds_uses_uniform(self)`
+  - `test_multi_seed` (method, line 317) `def test_multi_seed(self)`
+  - `test_authorities_and_hubs_have_positive_scores` (method, line 326) `def test_authorities_and_hubs_have_positive_scores(self)`
+  - `test_authorities_l2_normalized` (method, line 333) `def test_authorities_l2_normalized(self)`
+  - `test_hubs_l2_normalized` (method, line 339) `def test_hubs_l2_normalized(self)`
+  - `test_build_seeds_from_query_matches_node_id` (method, line 351) `def test_build_seeds_from_query_matches_node_id(self)`
+  - `test_build_seeds_from_query_matches_symbol` (method, line 363) `def test_build_seeds_from_query_matches_symbol(self)`
+  - `test_build_seeds_from_query_no_match_returns_empty` (method, line 374) `def test_build_seeds_from_query_no_match_returns_empty(self)`
+  - `test_build_seeds_for_context` (method, line 383) `def test_build_seeds_for_context(self)`
+  - `test_build_seeds_for_context_no_match` (method, line 392) `def test_build_seeds_for_context_no_match(self)`
+  - `test_rank_returns_sorted_results` (method, line 404) `def test_rank_returns_sorted_results(self)`
+  - `test_rank_items_have_all_score_fields` (method, line 421) `def test_rank_items_have_all_score_fields(self)`
+  - `test_noise_penalty_applied` (method, line 447) `def test_noise_penalty_applied(self)`
+  - `test_top_n` (method, line 466) `def test_top_n(self)`
+  - `test_explain_returns_none_for_missing` (method, line 479) `def test_explain_returns_none_for_missing(self)`
+  - `test_identity_projection_passes_all` (method, line 491) `def test_identity_projection_passes_all(self)`
+  - `test_doc_projection_filters_undocumented` (method, line 498) `def test_doc_projection_filters_undocumented(self)`
+  - `test_doc_projection_filters_morphism_kind` (method, line 506) `def test_doc_projection_filters_morphism_kind(self)`
+  - `test_apply_view_architecture` (method, line 512) `def test_apply_view_architecture(self)`
+  - `test_apply_view_reverse` (method, line 521) `def test_apply_view_reverse(self)`
+  - `test_apply_view_empty` (method, line 528) `def test_apply_view_empty(self)`
+  - `test_explain_rank_found` (method, line 540) `def test_explain_rank_found(self)`
+  - `test_explain_rank_not_found` (method, line 559) `def test_explain_rank_not_found(self)`
+  - `test_rank_summary_format` (method, line 565) `def test_rank_summary_format(self)`
+  - `test_category_from_real_edges` (method, line 588) `def test_category_from_real_edges(self)`
+  - `test_pagerank_on_real_category` (method, line 613) `def test_pagerank_on_real_category(self)`
+  - `test_ppr_favors_seed` (method, line 625) `def test_ppr_favors_seed(self)`
+  - `test_ranker_from_real_data` (method, line 637) `def test_ranker_from_real_data(self)`
+- Depends on: [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_category.py), [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explain.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py), [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_projections.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_rank.py)
+
+## tests/test_readme_injector.py
+- Doc: Contract tests for README injection into documented projects.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestReadmeInjectorInjectBehavior` (class, line 16) `class TestReadmeInjectorInjectBehavior(TestCase)`
+  - `TestReadmeInjectorRemoveBehavior` (class, line 72) `class TestReadmeInjectorRemoveBehavior(TestCase)`
+  - `TestReadmeInjectorFindReadme` (class, line 105) `class TestReadmeInjectorFindReadme(TestCase)`
+  - `TestReadmeInjectorEdgeCases` (class, line 140) `class TestReadmeInjectorEdgeCases(TestCase)`
+  - `setUp` (method, line 19) `def setUp(self)`
+  - `tearDown` (method, line 24) `def tearDown(self)`
+  - `test_inject_into_markdown_readme_adds_kb_link` (method, line 28) `def test_inject_into_markdown_readme_adds_kb_link(self)`
+  - `test_inject_into_rst_readme_adds_kb_link` (method, line 39) `def test_inject_into_rst_readme_adds_kb_link(self)`
+  - `test_inject_is_idempotent_does_not_duplicate` (method, line 48) `def test_inject_is_idempotent_does_not_duplicate(self)`
+  - `test_inject_no_readme_file_returns_false` (method, line 59) `def test_inject_no_readme_file_returns_false(self)`
+  - `test_inject_preserves_existing_content` (method, line 63) `def test_inject_preserves_existing_content(self)`
+  - `setUp` (method, line 75) `def setUp(self)`
+  - `tearDown` (method, line 80) `def tearDown(self)`
+  - `test_remove_strips_injected_section` (method, line 84) `def test_remove_strips_injected_section(self)`
+  - `test_remove_without_injection_returns_false` (method, line 94) `def test_remove_without_injection_returns_false(self)`
+  - `test_remove_no_readme_returns_false` (method, line 100) `def test_remove_no_readme_returns_false(self)`
+  - `setUp` (method, line 108) `def setUp(self)`
+  - `tearDown` (method, line 112) `def tearDown(self)`
+  - `test_finds_readme_md` (method, line 116) `def test_finds_readme_md(self)`
+  - `test_finds_readme_rst` (method, line 122) `def test_finds_readme_rst(self)`
+  - `test_prefers_readme_md_over_rst` (method, line 128) `def test_prefers_readme_md_over_rst(self)`
+  - `test_returns_none_when_no_readme` (method, line 135) `def test_returns_none_when_no_readme(self)`
+  - `setUp` (method, line 143) `def setUp(self)`
+  - `tearDown` (method, line 148) `def tearDown(self)`
+  - `test_inject_into_empty_readme` (method, line 152) `def test_inject_into_empty_readme(self)`
+  - `test_custom_kb_filename_works` (method, line 160) `def test_custom_kb_filename_works(self)`
+- Depends on: [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_readme_injector.py)
+
 ## tests/test_refactorizer.py
 - Doc: Contract tests for the MonolithRefactorizer.
 - Layer: testing

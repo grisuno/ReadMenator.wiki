@@ -5,11 +5,11 @@
 
 **Wiki**
 
-- [community_0_readmenator_security](community_0_readmenator_security)
+- [community_0_readmenator_pipeline](community_0_readmenator_pipeline)
 - [community_1_readmenator_parsers](community_1_readmenator_parsers)
-- [community_2_readmenator_pipeline](community_2_readmenator_pipeline)
-- [community_3_readmenator_diagrams](community_3_readmenator_diagrams)
-- [community_4_readmenator_agent_output](community_4_readmenator_agent_output)
+- [community_2_readmenator_diagrams](community_2_readmenator_diagrams)
+- [community_3_readmenator_agent_output](community_3_readmenator_agent_output)
+- [community_4_readmenator_agent_injector](community_4_readmenator_agent_injector)
 - [community_5_orphans](community_5_orphans)
 - [concepts](concepts)
 - [queries](queries)
@@ -18,6 +18,7 @@
 **Agent Docs**
 
 - [API](Agent-API)
+- [API_p2](Agent-API_p2)
 - [ARCHITECTURE](Agent-ARCHITECTURE)
 - [CONCEPTS](Agent-CONCEPTS)
 - [GOTCHAS](Agent-GOTCHAS)
@@ -35,6 +36,7 @@
 - [SYMBOLS_p2](Agent-SYMBOLS_p2)
 - [SYMBOLS_p3](Agent-SYMBOLS_p3)
 - [SYMBOLS_p4](Agent-SYMBOLS_p4)
+- [SYMBOLS_p5](Agent-SYMBOLS_p5)
 
 **Recipes**
 
