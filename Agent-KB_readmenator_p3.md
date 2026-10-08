@@ -100,12 +100,12 @@ Previous: [KB_readmenator_p2.md](Agent-KB_readmenator_p2)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ScanTextBuilder` (class, line 17) `class ScanTextBuilder`
-  - `__init__` (method, line 20) `def __init__(self, config)`
-  - `build_for_node` (method, line 28) `def build_for_node(self, node, content, imports)`
-  - `build_corpus` (method, line 68) `def build_corpus(self, nodes, content_map, edges)`
+  - `ScanTextBuilder` (class, line 16) `class ScanTextBuilder`
+  - `__init__` (method, line 19) `def __init__(self, config)`
+  - `build_for_node` (method, line 27) `def build_for_node(self, node, content, imports)`
+  - `build_corpus` (method, line 67) `def build_corpus(self, nodes, content_map, edges)`
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py)
-- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_pipeline.py), [`tests/test_cairn_inspired.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_cairn_inspired.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_pipeline.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_interactive_graph.py)
 
 ## readmenator/_security.py
 - Doc: Pattern-based static security analysis for the readmenator knowledge graph.
@@ -329,5 +329,5 @@ Previous: [KB_readmenator_p2.md](Agent-KB_readmenator_p2)
   - `tier` (method, line 42) `def tier(self)`
   - `replace_group` (method, line 270) `def replace_group(match)`
   - `replace_identifier` (method, line 292) `def replace_identifier(match)`
-- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py), [`tests/test_cairn_inspired.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_cairn_inspired.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_interactive_graph.py)
 

@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-10-08 | 116 files | 6 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-08 | 117 files | 6 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 5 layers, dominant utility (66 files) across 6 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 5 layers, dominant utility (67 files) across 6 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Surprising tissue lives between readmenator: _pipeline, readmenator/parsers, readmenator: _diagrams: 10 extracted cross-community imports and 10 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -17,14 +17,14 @@ Open work clusters around documentation (83% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 116 |
-| Symbols | 2058 |
-| Resolved imports | 404 |
-| Languages | py |
+| Files | 117 |
+| Symbols | 2107 |
+| Resolved imports | 406 |
+| Languages | js, py |
 | Communities | 6 |
-| Doc coverage | 83% (96/116 files) |
+| Doc coverage | 83% (97/117 files) |
 | Security findings | 0 |
-| Estimated read cost | ~46594 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~48374 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -39,12 +39,12 @@ readmenator query "<question>" --target ReadMenator
 
 ## Concept Wiki
 
-- [readmenator: _pipeline (37 files, cohesion 0.46)](community_0_readmenator_pipeline)
+- [readmenator: _pipeline (37 files, cohesion 0.45)](community_0_readmenator_pipeline)
 - [readmenator/parsers (28 files, cohesion 0.55)](community_1_readmenator_parsers)
 - [readmenator: _diagrams (27 files, cohesion 0.44)](community_2_readmenator_diagrams)
 - [readmenator: _agent_output (17 files, cohesion 0.36)](community_3_readmenator_agent_output)
 - [readmenator: _agent_injector (5 files, cohesion 0.40)](community_4_readmenator_agent_injector)
-- [orphans (2 files, cohesion 0.00)](community_5_orphans)
+- [orphans (3 files, cohesion 0.00)](community_5_orphans)
 
 ## God Nodes
 
@@ -53,7 +53,7 @@ readmenator query "<question>" --target ReadMenator
 | [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py) | 176.3 |
 | [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py) | 142.1 |
 | [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_pipeline.py) | 70.1 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py) | 64.0 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py) | 64.2 |
 | [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections

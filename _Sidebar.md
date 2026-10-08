@@ -23,6 +23,7 @@
 - [CONCEPTS](Agent-CONCEPTS)
 - [GOTCHAS](Agent-GOTCHAS)
 - [INDEX](Agent-INDEX)
+- [KB_misc](Agent-KB_misc)
 - [KB_parsers](Agent-KB_parsers)
 - [KB_readmenator](Agent-KB_readmenator)
 - [KB_readmenator_p2](Agent-KB_readmenator_p2)

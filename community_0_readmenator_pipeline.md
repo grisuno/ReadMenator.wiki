@@ -1,10 +1,10 @@
 # readmenator: _pipeline
 
-*Community 0 | 37 files | cohesion 0.46*
+*Community 0 | 37 files | cohesion 0.45*
 
 ## Definition
 
-This community groups 37 file(s) rooted at `readmenator` with dominant language py (cohesion 0.46). Central symbols: `AnalyticsBuilder`, `AnalyzerFactory`, `CodePropertyGraph`, `ConceptExtractor`, `Config`, `DataflowAnalyzer`, `DeadCodeStripper`, `DeepAnalysisRunner`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Ports the CAIRN explorer analytics queries (attribution funnel, distributions, scatter, rule.
+This community groups 37 file(s) rooted at `readmenator` with dominant language py (cohesion 0.45). Central symbols: `AnalyticsBuilder`, `AnalyzerFactory`, `CodePropertyGraph`, `ConceptExtractor`, `Config`, `DataflowAnalyzer`, `DeadCodeStripper`, `DeepAnalysisRunner`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule y.
 
 ## Files
 
@@ -21,13 +21,12 @@ This community groups 37 file(s) rooted at `readmenator` with dominant language 
 | [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) | py | utility | 31 | yes |
 | [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_embed.py) | py | utility | 11 | yes |
 | [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_exclusions.py) | py | utility | 11 | yes |
-| [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explorer.py) | py | utility | 12 | yes |
+| [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explorer.py) | py | utility | 13 | yes |
 
 ### `tests` (16 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_cairn_inspired.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_cairn_inspired.py) | py | testing | 34 | yes |
 | [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_concepts.py) | py | testing | 8 | no |
 | [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_config.py) | py | testing | 6 | no |
 | [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_cpg.py) | py | testing | 11 | no |
@@ -36,6 +35,7 @@ This community groups 37 file(s) rooted at `readmenator` with dominant language 
 | [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_documentation.py) | py | testing | 29 | no |
 | [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_exporter.py) | py | testing | 15 | yes |
 | [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_hotspots.py) | py | testing | 11 | no |
+| [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_interactive_graph.py) | py | testing | 40 | yes |
 | [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_layer_rules.py) | py | testing | 13 | no |
 
 *... and 17 more files in this community.*
@@ -77,7 +77,7 @@ This community groups 37 file(s) rooted at `readmenator` with dominant language 
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 79
-- Cross-boundary resolved imports (EXTRACTED): 105
+- Cross-boundary resolved imports (EXTRACTED): 107
 
 ## Connections
 
@@ -91,14 +91,14 @@ This community groups 37 file(s) rooted at `readmenator` with dominant language 
 
 - [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) via `subprocess` (0 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_mermaid.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_uml.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_cpg.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_analytics.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_rank.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_forcegraph.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_rank.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_analytics.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_mermaid.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_uml.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_category.py) via `subprocess` (2 hops)
 - [taint high] [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_gh_wiki.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py) via `subprocess` (1 hops)
 
@@ -107,7 +107,7 @@ This community groups 37 file(s) rooted at `readmenator` with dominant language 
 - Why do 10 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/tests/test_concepts.py))? What purpose do they serve?
 - Is the dangerous import `subprocess` in [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py) still required, or can it be isolated?
 - What would break if the most connected file in readmenator: _pipeline changed?
-- Should readmenator: _pipeline be split, given cohesion 0.46?
+- Should readmenator: _pipeline be split, given cohesion 0.45?
 
 ## Sources
 

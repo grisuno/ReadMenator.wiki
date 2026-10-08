@@ -1,63 +1,6 @@
 # Subsystem: tests (page 2 of 3)
 Previous: [KB_tests.md](Agent-KB_tests)
 
-## tests/test_documentation.py
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestDocumentationGeneratorContract` (class, line 17) `class TestDocumentationGeneratorContract(TestCase)`
-  - `setUp` (method, line 18) `def setUp(self)`
-  - `test_contains_header` (method, line 22) `def test_contains_header(self)`
-  - `test_contains_metadata_line` (method, line 26) `def test_contains_metadata_line(self)`
-  - `test_contains_mermaid_block` (method, line 32) `def test_contains_mermaid_block(self)`
-  - `test_contains_architecture_reference` (method, line 37) `def test_contains_architecture_reference(self)`
-  - `test_contains_cpg_block` (method, line 41) `def test_contains_cpg_block(self)`
-  - `test_contains_statistics_dashboard` (method, line 46) `def test_contains_statistics_dashboard(self)`
-  - `test_groups_files_by_language` (method, line 51) `def test_groups_files_by_language(self)`
-  - `test_lists_symbols_under_file` (method, line 70) `def test_lists_symbols_under_file(self)`
-  - `test_class_symbol_is_pluralized_correctly` (method, line 83) `def test_class_symbol_is_pluralized_correctly(self)`
-  - `test_function_pluralization` (method, line 97) `def test_function_pluralization(self)`
-  - `test_method_pluralization` (method, line 109) `def test_method_pluralization(self)`
-  - `test_shows_no_symbols_for_empty_files` (method, line 121) `def test_shows_no_symbols_for_empty_files(self)`
-  - `test_includes_file_path` (method, line 132) `def test_includes_file_path(self)`
-  - `test_docstring_in_output` (method, line 143) `def test_docstring_in_output(self)`
-  - `test_truncation_note_when_limited` (method, line 155) `def test_truncation_note_when_limited(self)`
-  - `test_taint_propagation_section_present` (method, line 165) `def test_taint_propagation_section_present(self)`
-  - `test_hotspot_section_present` (method, line 185) `def test_hotspot_section_present(self)`
-  - `test_no_taint_section_when_empty` (method, line 203) `def test_no_taint_section_when_empty(self)`
-  - `test_no_hotspot_section_when_empty` (method, line 207) `def test_no_hotspot_section_when_empty(self)`
-  - `test_cpg_block_disabled_via_config` (method, line 211) `def test_cpg_block_disabled_via_config(self)`
-  - `test_architectural_layers_section` (method, line 217) `def test_architectural_layers_section(self)`
-  - `test_security_findings_section` (method, line 229) `def test_security_findings_section(self)`
-  - `test_context_budget_zero_returns_full_content` (method, line 252) `def test_context_budget_zero_returns_full_content(self)`
-  - `test_context_budget_returns_compact_summary` (method, line 260) `def test_context_budget_returns_compact_summary(self)`
-  - `test_context_budget_prioritizes_god_nodes` (method, line 268) `def test_context_budget_prioritizes_god_nodes(self)`
-  - `test_context_budget_truncates_at_limit` (method, line 285) `def test_context_budget_truncates_at_limit(self)`
-  - `test_context_budget_includes_security_findings` (method, line 293) `def test_context_budget_includes_security_findings(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_documentation.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py)
-
-## tests/test_exporter.py
-- Doc: Contract tests for the GraphExporter.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestGraphExporterContract` (class, line 23) `class TestGraphExporterContract(TestCase)`
-  - `setUp` (method, line 26) `def setUp(self)`
-  - `_make_node` (method, line 30) `def _make_node(self, nid, label, lang, symbols)`
-  - `_make_sym` (method, line 42) `def _make_sym(self, name, kind, line)`
-  - `test_to_json_produces_valid_json` (method, line 47) `def test_to_json_produces_valid_json(self)`
-  - `test_to_json_includes_symbol_data` (method, line 56) `def test_to_json_includes_symbol_data(self)`
-  - `test_to_json_includes_metadata` (method, line 65) `def test_to_json_includes_metadata(self)`
-  - `test_to_json_includes_analysis_metadata` (method, line 76) `def test_to_json_includes_analysis_metadata(self)`
-  - `test_to_html_produces_standalone_page` (method, line 101) `def test_to_html_produces_standalone_page(self)`
-  - `test_to_html_includes_node_data` (method, line 109) `def test_to_html_includes_node_data(self)`
-  - `test_to_html_includes_community_legend_when_analysis` (method, line 116) `def test_to_html_includes_community_legend_when_analysis(self)`
-  - `test_to_svg_produces_svg_string` (method, line 138) `def test_to_svg_produces_svg_string(self)`
-  - `test_to_svg_render_truncation_for_large_graph` (method, line 145) `def test_to_svg_render_truncation_for_large_graph(self)`
-  - `test_to_svg_includes_readmenator_title` (method, line 154) `def test_to_svg_includes_readmenator_title(self)`
-  - `test_to_json_handles_resolved_edges` (method, line 160) `def test_to_json_handles_resolved_edges(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_exporter.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py)
-
 ## tests/test_gh_wiki.py
 - Doc: Contract tests for the GitHub wiki publisher (no network: git/gh calls are faked).
 - Layer: testing
@@ -121,6 +64,53 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_privacy_mode_works` (method, line 105) `def test_privacy_mode_works(self)`
   - `test_export_sarif_produces_file` (method, line 114) `def test_export_sarif_produces_file(self)`
 - Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py)
+
+## tests/test_interactive_graph.py
+- Doc: Contract tests for the interactive explorer modules.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_node` (function, line 36) `def _node(nid, symbols)`
+  - `TestForceGraphContract` (class, line 48) `class TestForceGraphContract(TestCase)`
+  - `TestScanTextContract` (class, line 129) `class TestScanTextContract(TestCase)`
+  - `self_nodes` (method, line 149) `def self_nodes()`
+  - `TestYaraLiteContract` (class, line 154) `class TestYaraLiteContract(TestCase)`
+  - `TestProvenanceContract` (class, line 207) `class TestProvenanceContract(TestCase)`
+  - `TestExclusionsContract` (class, line 230) `class TestExclusionsContract(TestCase)`
+  - `TestAnalyticsContract` (class, line 250) `class TestAnalyticsContract(TestCase)`
+  - `TestExplorerContract` (class, line 271) `class TestExplorerContract(TestCase)`
+  - `TestEmbedContract` (class, line 286) `class TestEmbedContract(TestCase)`
+  - `TestRebuildContract` (class, line 313) `class TestRebuildContract(TestCase)`
+  - `TestGalleryCardContract` (class, line 365) `class TestGalleryCardContract(TestCase)`
+  - `setUp` (method, line 51) `def setUp(self)`
+  - `test_family_color_is_deterministic` (method, line 57) `def test_family_color_is_deterministic(self)`
+  - `test_node_value_dampens_large_files` (method, line 62) `def test_node_value_dampens_large_files(self)`
+  - `test_build_payload_has_heterogeneous_nodes` (method, line 70) `def test_build_payload_has_heterogeneous_nodes(self)`
+  - `test_build_payload_maps_communities` (method, line 78) `def test_build_payload_maps_communities(self)`
+  - `test_render_produces_standalone_html` (method, line 90) `def test_render_produces_standalone_html(self)`
+  - `test_render_uses_supported_cdn_fallback` (method, line 102) `def test_render_uses_supported_cdn_fallback(self)`
+  - `test_write_copies_vendor_engine` (method, line 108) `def test_write_copies_vendor_engine(self)`
+  - `test_exporter_delegates_to_forcegraph` (method, line 123) `def test_exporter_delegates_to_forcegraph(self)`
+  - `test_build_for_node_includes_sections` (method, line 132) `def test_build_for_node_includes_sections(self)`
+  - `test_build_corpus_maps_every_node` (method, line 142) `def test_build_corpus_maps_every_node(self)`
+  - `test_parse_reports_tiers` (method, line 180) `def test_parse_reports_tiers(self)`
+  - `test_run_matches_any_of_them` (method, line 186) `def test_run_matches_any_of_them(self)`
+  - `test_run_requires_cooccurrence` (method, line 192) `def test_run_requires_cooccurrence(self)`
+  - `test_validate_counts_rules` (method, line 199) `def test_validate_counts_rules(self)`
+  - `test_audit_flags_snippetless_findings` (method, line 210) `def test_audit_flags_snippetless_findings(self)`
+  - `test_summary_counts_classes` (method, line 222) `def test_summary_counts_classes(self)`
+  - `test_parse_and_match_glob` (method, line 233) `def test_parse_and_match_glob(self)`
+  - `test_filter_findings_removes_excluded` (method, line 239) `def test_filter_findings_removes_excluded(self)`
+  - `test_build_has_all_sections` (method, line 253) `def test_build_has_all_sections(self)`
+  - `test_build_state_serves_apis` (method, line 274) `def test_build_state_serves_apis(self)`
+  - `test_near_jaccard_prefers_shared_terms` (method, line 289) `def test_near_jaccard_prefers_shared_terms(self)`
+  - `test_cluster_groups_similar_files` (method, line 300) `def test_cluster_groups_similar_files(self)`
+  - `_run_app` (method, line 316) `def _run_app(self, tmp)`
+  - `test_run_writes_forcegraph_html` (method, line 331) `def test_run_writes_forcegraph_html(self)`
+  - `test_run_skips_forcegraph_when_disabled` (method, line 343) `def test_run_skips_forcegraph_when_disabled(self)`
+  - `test_publish_appends_extra_card` (method, line 368) `def test_publish_appends_extra_card(self)`
+  - `test_export_diagrams_writes_forcegraph_and_card` (method, line 395) `def test_export_diagrams_writes_forcegraph_and_card(self)`
+- Depends on: [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_analytics.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py), [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_embed.py), [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_exclusions.py), [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explorer.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_exporter.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_forcegraph.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py), [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_provenance.py), [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_scantext.py), [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_yaralite.py)
 
 ## tests/test_layer_rules.py
 - Doc: TestLayerRuleEngineContract: Contract: LayerRuleEngine detects architectural layer violations.
@@ -422,6 +412,85 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_query_returns_matching_symbols` (method, line 98) `def test_query_returns_matching_symbols(self)`
   - `test_query_returns_file_matches` (method, line 102) `def test_query_returns_file_matches(self)`
 - Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py), [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_query.py)
+
+## tests/test_ranking.py
+- Doc: Contract tests for the category theory and ranking system.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `TestEdgeKind` (class, line 60) `class TestEdgeKind`
+  - `TestMorphism` (class, line 84) `class TestMorphism`
+  - `TestCategory` (class, line 104) `class TestCategory`
+  - `TestTypedGraph` (class, line 183) `class TestTypedGraph`
+  - `_make_test_graph` (method, line 238) `def _make_test_graph()`
+  - `TestGlobalPageRank` (class, line 247) `class TestGlobalPageRank`
+  - `TestPersonalizedPageRank` (class, line 288) `class TestPersonalizedPageRank`
+  - `TestHITS` (class, line 325) `class TestHITS`
+  - `TestSeedGeneration` (class, line 350) `class TestSeedGeneration`
+  - `TestCompositeRanker` (class, line 403) `class TestCompositeRanker`
+  - `TestProjections` (class, line 490) `class TestProjections`
+  - `TestExplain` (class, line 539) `class TestExplain`
+  - `TestIntegration` (class, line 587) `class TestIntegration`
+  - `test_all_edge_kinds_have_weights` (method, line 61) `def test_all_edge_kinds_have_weights(self)`
+  - `test_infer_edge_kind_maps_correctly` (method, line 66) `def test_infer_edge_kind_maps_correctly(self)`
+  - `test_infer_edge_kind_falls_back` (method, line 71) `def test_infer_edge_kind_falls_back(self)`
+  - `test_edge_kind_is_str_enum` (method, line 75) `def test_edge_kind_is_str_enum(self)`
+  - `test_weight_is_edge_weight_times_confidence` (method, line 85) `def test_weight_is_edge_weight_times_confidence(self)`
+  - `test_weight_default_confidence` (method, line 90) `def test_weight_default_confidence(self)`
+  - `test_morphism_is_frozen` (method, line 94) `def test_morphism_is_frozen(self)`
+  - `test_empty_category` (method, line 105) `def test_empty_category(self)`
+  - `test_add_object_and_morphism` (method, line 110) `def test_add_object_and_morphism(self)`
+  - `test_outgoing_and_incoming` (method, line 118) `def test_outgoing_and_incoming(self)`
+  - `test_compose_same_kind` (method, line 130) `def test_compose_same_kind(self)`
+  - `test_compose_imports_then_defines` (method, line 140) `def test_compose_imports_then_defines(self)`
+  - `test_compose_incompatible_returns_none` (method, line 148) `def test_compose_incompatible_returns_none(self)`
+  - `test_compose_mismatched_target_source` (method, line 155) `def test_compose_mismatched_target_source(self)`
+  - `test_paths_finds_composition_chains` (method, line 162) `def test_paths_finds_composition_chains(self)`
+  - `test_paths_empty_when_no_route` (method, line 171) `def test_paths_empty_when_no_route(self)`
+  - `test_empty_graph` (method, line 184) `def test_empty_graph(self)`
+  - `test_stochastic_row_normalizes_to_one` (method, line 190) `def test_stochastic_row_normalizes_to_one(self)`
+  - `test_stochastic_row_empty_for_dangling` (method, line 199) `def test_stochastic_row_empty_for_dangling(self)`
+  - `test_transition_weight_aggregates_parallel_edges` (method, line 205) `def test_transition_weight_aggregates_parallel_edges(self)`
+  - `test_build_category_from_edges` (method, line 214) `def test_build_category_from_edges(self)`
+  - `test_build_category_from_edges_filters_by_node_ids` (method, line 225) `def test_build_category_from_edges_filters_by_node_ids(self)`
+  - `test_scores_sum_to_one` (method, line 248) `def test_scores_sum_to_one(self)`
+  - `test_all_nodes_have_positive_score` (method, line 254) `def test_all_nodes_have_positive_score(self)`
+  - `test_converges_within_max_iter` (method, line 260) `def test_converges_within_max_iter(self)`
+  - `test_stable_across_calls` (method, line 266) `def test_stable_across_calls(self)`
+  - `test_dangling_node_handled` (method, line 273) `def test_dangling_node_handled(self)`
+  - `test_empty_graph` (method, line 284) `def test_empty_graph(self)`
+  - `test_seed_node_gets_highest_score` (method, line 289) `def test_seed_node_gets_highest_score(self)`
+  - `test_scores_sum_to_one` (method, line 296) `def test_scores_sum_to_one(self)`
+  - `test_different_seeds_produce_different_rankings` (method, line 303) `def test_different_seeds_produce_different_rankings(self)`
+  - `test_empty_seeds_uses_uniform` (method, line 310) `def test_empty_seeds_uses_uniform(self)`
+  - `test_multi_seed` (method, line 317) `def test_multi_seed(self)`
+  - `test_authorities_and_hubs_have_positive_scores` (method, line 326) `def test_authorities_and_hubs_have_positive_scores(self)`
+  - `test_authorities_l2_normalized` (method, line 333) `def test_authorities_l2_normalized(self)`
+  - `test_hubs_l2_normalized` (method, line 339) `def test_hubs_l2_normalized(self)`
+  - `test_build_seeds_from_query_matches_node_id` (method, line 351) `def test_build_seeds_from_query_matches_node_id(self)`
+  - `test_build_seeds_from_query_matches_symbol` (method, line 363) `def test_build_seeds_from_query_matches_symbol(self)`
+  - `test_build_seeds_from_query_no_match_returns_empty` (method, line 374) `def test_build_seeds_from_query_no_match_returns_empty(self)`
+  - `test_build_seeds_for_context` (method, line 383) `def test_build_seeds_for_context(self)`
+  - `test_build_seeds_for_context_no_match` (method, line 392) `def test_build_seeds_for_context_no_match(self)`
+  - `test_rank_returns_sorted_results` (method, line 404) `def test_rank_returns_sorted_results(self)`
+  - `test_rank_items_have_all_score_fields` (method, line 421) `def test_rank_items_have_all_score_fields(self)`
+  - `test_noise_penalty_applied` (method, line 447) `def test_noise_penalty_applied(self)`
+  - `test_top_n` (method, line 466) `def test_top_n(self)`
+  - `test_explain_returns_none_for_missing` (method, line 479) `def test_explain_returns_none_for_missing(self)`
+  - `test_identity_projection_passes_all` (method, line 491) `def test_identity_projection_passes_all(self)`
+  - `test_doc_projection_filters_undocumented` (method, line 498) `def test_doc_projection_filters_undocumented(self)`
+  - `test_doc_projection_filters_morphism_kind` (method, line 506) `def test_doc_projection_filters_morphism_kind(self)`
+  - `test_apply_view_architecture` (method, line 512) `def test_apply_view_architecture(self)`
+  - `test_apply_view_reverse` (method, line 521) `def test_apply_view_reverse(self)`
+  - `test_apply_view_empty` (method, line 528) `def test_apply_view_empty(self)`
+  - `test_explain_rank_found` (method, line 540) `def test_explain_rank_found(self)`
+  - `test_explain_rank_not_found` (method, line 559) `def test_explain_rank_not_found(self)`
+  - `test_rank_summary_format` (method, line 565) `def test_rank_summary_format(self)`
+  - `test_category_from_real_edges` (method, line 588) `def test_category_from_real_edges(self)`
+  - `test_pagerank_on_real_category` (method, line 613) `def test_pagerank_on_real_category(self)`
+  - `test_ppr_favors_seed` (method, line 625) `def test_ppr_favors_seed(self)`
+  - `test_ranker_from_real_data` (method, line 637) `def test_ranker_from_real_data(self)`
+- Depends on: [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_category.py), [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explain.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_models.py), [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_projections.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_rank.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

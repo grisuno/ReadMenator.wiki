@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 27 file(s) rooted at `readmenator` with dominant language py (cohesion 0.44). Central symbols: `ArchitectureLinter`, `Backdrop`, `Category`, `CinematicVideoRenderer`, `CompositeRanker`, `CursorRulesGenerator`, `DirectoryWatcher`, `DocProjection`. Core file: [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py) (89 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
+This community groups 27 file(s) rooted at `readmenator` with dominant language py (cohesion 0.44). Central symbols: `ArchitectureLinter`, `Backdrop`, `Category`, `CinematicVideoRenderer`, `CompositeRanker`, `CursorRulesGenerator`, `DirectoryWatcher`, `DocProjection`. Core file: [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py) (90 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
 
 ## Files
 
@@ -14,10 +14,10 @@ This community groups 27 file(s) rooted at `readmenator` with dominant language 
 |------|----------|-------|---------|-----|
 | [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/__init__.py) | py | utility | 0 | yes |
 | [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/__main__.py) | py | utility | 3 | yes |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py) | py | utility | 60 | yes |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_app.py) | py | utility | 62 | yes |
 | [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_category.py) | py | utility | 26 | yes |
 | [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_cursorrules_generator.py) | py | utility | 8 | yes |
-| [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py) | py | utility | 89 | yes |
+| [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_diagrams.py) | py | utility | 90 | yes |
 | [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_explain.py) | py | utility | 3 | yes |
 | [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_gh_wiki.py) | py | utility | 18 | yes |
 | [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/1e0fd0b09c71d3b2bb14bc7fa7336096e4ba1a13/readmenator/_layers.py) | py | utility | 7 | yes |
@@ -82,7 +82,7 @@ This community groups 27 file(s) rooted at `readmenator` with dominant language 
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 48
-- Cross-boundary resolved imports (EXTRACTED): 61
+- Cross-boundary resolved imports (EXTRACTED): 63
 
 ## Connections
 
