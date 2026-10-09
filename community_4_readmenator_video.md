@@ -75,8 +75,8 @@ This community groups 13 file(s) rooted at `readmenator` with dominant language 
 
 - [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_diagrams.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_category.py) via `subprocess` (2 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_documentation.py) -> [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_rank.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_documentation.py) -> [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_graphlayout.py) via `subprocess` (2 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_documentation.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_category.py) via `subprocess` (2 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_documentation.py) -> [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/readmenator/_graphlayout.py) via `subprocess` (2 hops)
 
 ## Open Questions
 

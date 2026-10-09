@@ -90,7 +90,7 @@ Declared:
 - Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:703`](https://github.com/grisuno/ReadMenator/blob/b3f9b9da0bd304ac724876e9d2875e90fb286494/CLAUDE.md#L703))
 
 Measured baseline:
-- py: 123 files, 2270 symbols; docstrings on 46% of symbols; functions snake_case (96%); types PascalCase (100%); median file 174 lines, max 3934.
+- py: 123 files, 2270 symbols; docstrings on 46% of symbols; functions snake_case (96%); types PascalCase (100%); median file 174 lines, max 3946.
 - js: 1 files, 35 symbols; docstrings on 100% of symbols; functions snake_case (80%); types PascalCase (40%); median file 5 lines, max 5.
 - Tests: 44 files under tests; follow the existing naming (e.g. `test_agent_friendliness.py`).
 
