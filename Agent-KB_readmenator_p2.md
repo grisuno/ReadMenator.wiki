@@ -1,6 +1,105 @@
 # Subsystem: readmenator (page 2 of 4)
 Previous: [KB_readmenator.md](Agent-KB_readmenator)
 
+## readmenator/_diagrams.py
+- Doc: Self-contained interactive system maps for the knowledge graph.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `_escape_markup` (function, line 31) `def _escape_markup(value)`
+  - `_json_payload` (function, line 43) `def _json_payload(payload)`
+  - `_fill_template` (function, line 55) `def _fill_template(template, values)`
+  - `_role_color` (function, line 74) `def _role_color(role, config)`
+  - `MapNode` (class, line 88) `class MapNode`
+  - `MapEdge` (class, line 121) `class MapEdge`
+  - `MapView` (class, line 138) `class MapView`
+  - `SystemMap` (class, line 155) `class SystemMap`
+  - `MapDiagnostic` (class, line 176) `class MapDiagnostic`
+  - `MapReceipt` (class, line 193) `class MapReceipt`
+  - `MapDelta` (class, line 210) `class MapDelta`
+  - `SystemMapValidator` (class, line 230) `class SystemMapValidator`
+  - `SystemMapBuilder` (class, line 454) `class SystemMapBuilder`
+  - `InteractiveMapRenderer` (class, line 1520) `class InteractiveMapRenderer`
+  - `VisNetworkRenderer` (class, line 2226) `class VisNetworkRenderer`
+  - `DocsSitePublisher` (class, line 3200) `class DocsSitePublisher`
+  - `__init__` (method, line 233) `def __init__(self, config)`
+  - `_effective_canvas` (method, line 241) `def _effective_canvas(self, system_map)`
+  - `validate` (method, line 262) `def validate(self, system_map)`
+  - `__init__` (method, line 483) `def __init__(self, config)`
+  - `supported_kinds` (method, line 492) `def supported_kinds(self)`
+  - `_is_full` (method, line 500) `def _is_full(self, full)`
+  - `build` (method, line 513) `def build(self, nodes, edges, resolved_edges, layers, findings, analysis, kind, full)`
+  - `_annotate_communities` (method, line 555) `def _annotate_communities(system_map, analysis)`
+  - `build_all` (method, line 572) `def build_all(self, nodes, edges, resolved_edges, layers, findings, analysis, full)`
+  - `compare` (method, line 603) `def compare(self, base, head)`
+  - `_title_for` (method, line 642) `def _title_for(self, kind)`
+  - `_role_for` (method, line 656) `def _role_for(self, group, sensitive)`
+  - `_sensitive_files` (method, line 673) `def _sensitive_files(self, findings)`
+  - `_ranked_file_ids` (method, line 690) `def _ranked_file_ids(self, nodes, links, analysis)`
+  - `_select_primary` (method, line 725) `def _select_primary(self, nodes, links, analysis, full)`
+  - `_internal_links` (method, line 751) `def _internal_links(self, edges, selected, full)`
+  - `_symbol_records` (method, line 774) `def _symbol_records(self, node)`
+  - `_short_label` (method, line 796) `def _short_label(self, value)`
+  - `_layout_columns` (method, line 811) `def _layout_columns(self, items, kind, full)`
+  - `_lanes_that_fit` (method, line 859) `def _lanes_that_fit(self, lanes)`
+  - `_fitted_gap` (method, line 876) `def _fitted_gap(self, count, item, gap, total, margin)`
+  - `_lane_capacity` (method, line 900) `def _lane_capacity(self)`
+  - `_cap_lane_scope` (method, line 914) `def _cap_lane_scope(self, ranked, layer_of)`
+  - `_layout_sequence` (method, line 938) `def _layout_sequence(self, ordered, full)`
+  - `_sequence_capacity` (method, line 975) `def _sequence_capacity(self)`
+  - `_place` (method, line 989) `def _place(self, ranked, layer_of, kind, full)`
+  - `_canvas_for` (method, line 1009) `def _canvas_for(self, positions, full)`
+  - `_meta_for` (method, line 1027) `def _meta_for(self, kind, placed, links, total, positions, full)`
+  - `_make_views` (method, line 1050) `def _make_views(self, kind, primary, links)`
+  - `_build_architecture` (method, line 1122) `def _build_architecture(self, nodes, links, layers, findings, analysis, full)`
+  - `_build_workflow` (method, line 1182) `def _build_workflow(self, nodes, links, layers, findings, full)`
+  - `_build_sequence` (method, line 1262) `def _build_sequence(self, nodes, links, layers, analysis, full)`
+  - `_build_dataflow` (method, line 1344) `def _build_dataflow(self, nodes, links, layers, findings, full)`
+  - `_build_lifecycle` (method, line 1427) `def _build_lifecycle(self, nodes, links, layers, findings, full)`
+  - `__init__` (method, line 1523) `def __init__(self, config)`
+  - `_canvas_size` (method, line 1531) `def _canvas_size(self, system_map)`
+  - `render` (method, line 1552) `def render(self, system_map)`
+  - `write` (method, line 1643) `def write(self, system_map, output_path)`
+  - `_safe_json` (method, line 1662) `def _safe_json(self, payload)`
+  - `_escape` (method, line 1673) `def _escape(self, value)`
+  - `_role_color` (method, line 1684) `def _role_color(self, role)`
+  - `_edge_path` (method, line 1695) `def _edge_path(self, x1, y1, x2, y2)`
+  - `_nodes_svg` (method, line 1731) `def _nodes_svg(self, system_map)`
+  - `_edges_svg` (method, line 1779) `def _edges_svg(self, system_map)`
+  - `_template` (method, line 1826) `def _template(self)`
+  - `__init__` (method, line 2234) `def __init__(self, config)`
+  - `render` (method, line 2242) `def render(self, system_map)`
+  - `_community_legend` (method, line 2344) `def _community_legend(self, system_map)`
+  - `write` (method, line 2364) `def write(self, system_map, output_path)`
+  - `_tooltip` (method, line 2381) `def _tooltip(self, node)`
+  - `_template` (method, line 2412) `def _template(self)`
+  - `__init__` (method, line 3217) `def __init__(self, config)`
+  - `description_for` (method, line 3227) `def description_for(self, kind)`
+  - `publish` (method, line 3241) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries, extra_cards)`
+  - `collect_doc_sources` (method, line 3335) `def collect_doc_sources(self, project_root)`
+  - `publish_assets` (method, line 3361) `def publish_assets(self, project_root, output_dir)`
+  - `_render_poster` (method, line 3430) `def _render_poster(self, video, site_root)`
+  - `_doc_title` (method, line 3468) `def _doc_title(text)`
+  - `_doc_preview` (method, line 3477) `def _doc_preview(self, text)`
+  - `_prune_stale_docs` (method, line 3513) `def _prune_stale_docs(docs_root, keep)`
+  - `render_llms_txt` (method, line 3530) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
+  - `render_index` (method, line 3609) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries, poster_rel, extra_cards)`
+  - `_stat_tiles` (method, line 3680) `def _stat_tiles(self, stats)`
+  - `_start_here` (method, line 3700) `def _start_here(self, entries, video_rel)`
+  - `_video_section` (method, line 3740) `def _video_section(self, video_rel, poster_rel)`
+  - `_doc_group` (method, line 3767) `def _doc_group(self, name)`
+  - `_docs_section` (method, line 3779) `def _docs_section(self, doc_entries)`
+  - `_href_prefix` (method, line 3861) `def _href_prefix(self)`
+  - `_glyph` (method, line 3891) `def _glyph(self, kind)`
+  - `_card` (method, line 3909) `def _card(self, kind, system_map, href_prefix)`
+  - `_extra_card` (method, line 3950) `def _extra_card(self, entry)`
+  - `_stats_line` (method, line 3981) `def _stats_line(self, stats)`
+  - `_escape` (method, line 3995) `def _escape(self, value)`
+  - `order` (method, line 3581) `def order(entry)`
+  - `doc_order` (method, line 3805) `def doc_order(base)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__init__.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_agent_friendliness.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_diagrams.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_interactive_graph.py)
+
 ## readmenator/_documentation.py
 - Doc: KNOWLEDGE_BASE.md generator: the human-facing architecture reference.
 - Layer: utility
@@ -341,137 +440,16 @@ Previous: [KB_readmenator.md](Agent-KB_readmenator)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `ArchitectureLinter` (class, line 18) `class ArchitectureLinter`
-  - `__init__` (method, line 31) `def __init__(self, config)`
-  - `lint` (method, line 34) `def lint(self, nodes, edges, resolved_edges, layers, content_map)`
-  - `_check_file_length` (method, line 65) `def _check_file_length(self, nodes, content_map)`
-  - `_check_cross_layer_violations` (method, line 96) `def _check_cross_layer_violations(self, nodes, edges, resolved_edges, layers)`
-  - `_check_circular_dependencies` (method, line 127) `def _check_circular_dependencies(self, nodes, resolved_edges)`
-  - `_dfs` (method, line 146) `def _dfs(current)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layers.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
+  - `ArchitectureLinter` (class, line 21) `class ArchitectureLinter`
+  - `__init__` (method, line 34) `def __init__(self, config)`
+  - `lint` (method, line 37) `def lint(self, nodes, edges, resolved_edges, layers, content_map)`
+  - `_check_file_length` (method, line 72) `def _check_file_length(self, nodes, content_map)`
+  - `_check_cross_layer_violations` (method, line 103) `def _check_cross_layer_violations(self, nodes, edges, resolved_edges, layers)`
+  - `_check_circular_dependencies` (method, line 134) `def _check_circular_dependencies(self, nodes, resolved_edges)`
+  - `_check_unresolved_calls` (method, line 195) `def _check_unresolved_calls(self, nodes, edges, resolved_edges, content_map)`
+  - `_dfs` (method, line 153) `def _dfs(current)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layers.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_symindex.py)
 - Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`tests/test_linter.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_linter.py)
-
-## readmenator/_mcp_server.py
-- Doc: MCP (Model Context Protocol) stdio server for ReadMenator.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `MCPError` (class, line 58) `class MCPError(Exception)`
-  - `MCPRequest` (class, line 71) `class MCPRequest`
-  - `MCPTool` (class, line 92) `class MCPTool`
-  - `MCPResource` (class, line 119) `class MCPResource`
-  - `MCPServer` (class, line 146) `class MCPServer`
-  - `main` (method, line 1074) `def main()`
-  - `__init__` (method, line 59) `def __init__(self, code, message, data)`
-  - `__init__` (method, line 72) `def __init__(self, msg)`
-  - `is_notification` (method, line 79) `def is_notification(self)`
-  - `response` (method, line 82) `def response(self, result)`
-  - `error` (method, line 85) `def error(self, code, message, data)`
-  - `__init__` (method, line 93) `def __init__(self, name, description, handler, input_schema)`
-  - `definition` (method, line 108) `def definition(self)`
-  - `call` (method, line 115) `def call(self, arguments)`
-  - `__init__` (method, line 120) `def __init__(self, uri, name, description, mime_type, handler)`
-  - `definition` (method, line 134) `def definition(self)`
-  - `read` (method, line 142) `def read(self)`
-  - `__init__` (method, line 147) `def __init__(self, app, target_dir)`
-  - `register_tool` (method, line 155) `def register_tool(self, tool)`
-  - `register_resource` (method, line 158) `def register_resource(self, resource)`
-  - `_ensure_kb` (method, line 161) `def _ensure_kb(self)`
-  - `_handle_initialize` (method, line 173) `def _handle_initialize(self, req)`
-  - `_handle_list_tools` (method, line 187) `def _handle_list_tools(self, req)`
-  - `_handle_call_tool` (method, line 192) `def _handle_call_tool(self, req)`
-  - `_handle_list_resources` (method, line 214) `def _handle_list_resources(self, req)`
-  - `_handle_read_resource` (method, line 219) `def _handle_read_resource(self, req)`
-  - `dispatch` (method, line 241) `def dispatch(self, req)`
-  - `run` (method, line 261) `def run(self)`
-  - `_register_all` (method, line 285) `def _register_all(self)`
-  - `_scan` (method, line 590) `def _scan(self)`
-  - `_scan_deep` (method, line 596) `def _scan_deep(self)`
-  - `_tool_summary` (method, line 604) `def _tool_summary(self)`
-  - `_tool_query` (method, line 642) `def _tool_query(self, text)`
-  - `_tool_explain` (method, line 647) `def _tool_explain(self, name)`
-  - `_tool_path` (method, line 659) `def _tool_path(self, symbol_a, symbol_b)`
-  - `_tool_findings` (method, line 670) `def _tool_findings(self, min_severity)`
-  - `_tool_security_summary` (method, line 700) `def _tool_security_summary(self)`
-  - `_tool_taint` (method, line 705) `def _tool_taint(self)`
-  - `_tool_hotspots` (method, line 726) `def _tool_hotspots(self, top_n)`
-  - `_tool_cycles` (method, line 742) `def _tool_cycles(self)`
-  - `_tool_communities` (method, line 753) `def _tool_communities(self)`
-  - `_tool_layers` (method, line 768) `def _tool_layers(self)`
-  - `_tool_layer_violations` (method, line 786) `def _tool_layer_violations(self)`
-  - `_tool_rebuild` (method, line 802) `def _tool_rebuild(self)`
-  - `_tool_update` (method, line 812) `def _tool_update(self)`
-  - `_tool_export_json` (method, line 820) `def _tool_export_json(self)`
-  - `_tool_concepts` (method, line 824) `def _tool_concepts(self)`
-  - `_tool_analytics` (method, line 850) `def _tool_analytics(self)`
-  - `_tool_near` (method, line 870) `def _tool_near(self, query, top_k)`
-  - `_tool_provenance` (method, line 887) `def _tool_provenance(self)`
-  - `_tool_forcegraph` (method, line 900) `def _tool_forcegraph(self)`
-  - `_tool_memory` (method, line 914) `def _tool_memory(self)`
-  - `_tool_remember` (method, line 918) `def _tool_remember(self, note, kind)`
-  - `_tool_graphrag` (method, line 925) `def _tool_graphrag(self, query, mode, budget_tokens)`
-  - `_resource_summary` (method, line 936) `def _resource_summary(self)`
-  - `_resource_graph` (method, line 953) `def _resource_graph(self)`
-  - `_resource_findings` (method, line 972) `def _resource_findings(self)`
-  - `_resource_analysis` (method, line 988) `def _resource_analysis(self)`
-  - `_resource_kb` (method, line 1018) `def _resource_kb(self)`
-  - `_resource_concepts` (method, line 1022) `def _resource_concepts(self)`
-  - `_resource_forcegraph` (method, line 1049) `def _resource_forcegraph(self)`
-  - `_resource_graphrag` (method, line 1055) `def _resource_graphrag(self)`
-  - `_resource_analytics` (method, line 1063) `def _resource_analytics(self)`
-  - `_get_query_engine` (method, line 1069) `def _get_query_engine(self, nodes, edges, resolved)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layers.py), [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_query.py)
-- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__init__.py), [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__main__.py), [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_mcp_server.py)
-
-## readmenator/_memory.py
-- Doc: Persistent project memory for agents, generated with zero tokens.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `DeclaredRule` (class, line 53) `class DeclaredRule`
-  - `MemoryNote` (class, line 70) `class MemoryNote`
-  - `sanitize_note` (method, line 84) `def sanitize_note(text, max_chars)`
-  - `ProjectMemory` (class, line 102) `class ProjectMemory`
-  - `__init__` (method, line 105) `def __init__(self, config)`
-  - `path` (method, line 113) `def path(self, project_root)`
-  - `read` (method, line 117) `def read(self, project_root)`
-  - `notes` (method, line 124) `def notes(self, project_root)`
-  - `_notes_block` (method, line 141) `def _notes_block(text)`
-  - `remember` (method, line 149) `def remember(self, project_root, note, kind, today)`
-  - `_skeleton` (method, line 182) `def _skeleton(self)`
-  - `_log_section` (method, line 190) `def _log_section(self, block)`
-  - `_splice` (method, line 201) `def _splice(self, document, block)`
-  - `_write` (method, line 209) `def _write(self, project_root, text)`
-  - `write` (method, line 218) `def write(self, project_root, generated)`
-  - `build` (method, line 231) `def build(self, project_root, nodes, analysis, analysis_v2, findings, concept_graph, content_map)`
-  - `extract_rules` (method, line 291) `def extract_rules(self, project_root)`
-  - `_categorise` (method, line 360) `def _categorise(heading, keywords)`
-  - `_purpose_section` (method, line 368) `def _purpose_section(self, root, nodes, analysis, concept_graph)`
-  - `_readme_lead` (method, line 400) `def _readme_lead(self, root)`
-  - `detect_commands` (method, line 419) `def detect_commands(self, root, nodes)`
-  - `_safe_read` (method, line 473) `def _safe_read(self, path)`
-  - `_is_test` (method, line 483) `def _is_test(file_id)`
-  - `_workflow_section` (method, line 492) `def _workflow_section(self, root, nodes)`
-  - `_declared_section` (method, line 512) `def _declared_section(title, rules, category, measured)`
-  - `_style_baselines` (method, line 524) `def _style_baselines(self, nodes, content_map)`
-  - `_deliverable_baselines` (method, line 559) `def _deliverable_baselines(self, root, nodes, findings, analysis_v2)`
-  - `_risk_section` (method, line 579) `def _risk_section(self, analysis, analysis_v2)`
-  - `_pct` (method, line 601) `def _pct(part, whole)`
-  - `_count_severe` (method, line 606) `def _count_severe(findings)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py)
-- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py), [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_memory.py)
-
-## readmenator/_mermaid.py
-- Doc: Mermaid graph renderer with intelligent pruning.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `MermaidRenderer` (class, line 17) `class MermaidRenderer`
-  - `__init__` (method, line 26) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, function_style, external_style...`
-  - `_sanitize_id` (method, line 45) `def _sanitize_id(node_id)`
-  - `render` (method, line 56) `def render(self, nodes, edges, resolved_edges, analysis)`
-- Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
-- Imported by: [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_documentation.py), [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_mermaid.py)
 
 
 Next: [KB_readmenator_p3.md](Agent-KB_readmenator_p3)

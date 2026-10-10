@@ -14,6 +14,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`readmenator/_bundlegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_bundlegraph_page.py) -> __future__
 - [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py) -> __future__, hashlib, json, os, pathlib, typing
 - [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_category.py) -> __future__, dataclasses, enum, typing
+- [`readmenator/_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_codeboarding.py) -> __future__, datetime, json, pathlib, re, typing
 - [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_concepts.py) -> __future__, collections, logging, re, typing
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) -> __future__, dataclasses, typing
 - [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cpg.py) -> __future__, hashlib, json, typing
@@ -41,6 +42,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_memory.py) -> __future__, dataclasses, datetime, json, pathlib, re, typing
 - [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_mermaid.py) -> __future__, re, typing
 - [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py) -> __future__, dataclasses, typing
+- [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_ollama.py) -> __future__, json, re, typing, urllib.request
 - [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py) -> __future__, typing
 - [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_projections.py) -> __future__, typing
 - [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_provenance.py) -> __future__, dataclasses, typing
@@ -57,6 +59,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_security.py) -> __future__, dataclasses, pathlib, re, typing
 - [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_skill_installer.py) -> __future__, logging, pathlib, typing
 - [`readmenator/_sourceview.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_sourceview.py) -> __future__, dataclasses, typing
+- [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_symindex.py) -> __future__, ast, dataclasses, hashlib, re, typing
 - [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_taint.py) -> __future__, collections, typing
 - [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py) -> __future__, collections, enum, typing
 - [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_video.py) -> PIL, __future__, colorsys, dataclasses, hashlib, math, multiprocessing, networkx, os, pathlib, shutil, subprocess, typing
@@ -91,6 +94,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_analyzer.py) -> __future__, unittest
 - [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_bundlegraph.py) -> __future__, json, math, pathlib, re, tempfile, unittest
 - [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_cache.py) -> __future__, os, pathlib, shutil, tempfile, unittest
+- [`tests/test_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_codeboarding.py) -> __future__, json, pathlib, tempfile, unittest
 - [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_concepts.py) -> unittest
 - [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_config.py) -> dataclasses, unittest
 - [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_cpg.py) -> __future__, json, unittest
@@ -112,6 +116,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_memory.py) -> __future__, dataclasses, pathlib, tempfile, unittest
 - [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_mermaid.py) -> unittest
 - [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_models.py) -> unittest
+- [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_ollama.py) -> __future__, unittest
 - [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) -> unittest, warnings
 - [`tests/test_parsers_new.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers_new.py) -> __future__, unittest
 - [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers_property.py) -> __future__, hypothesis, pathlib, sys, typing, unittest
@@ -125,6 +130,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_scanner.py) -> os, pathlib, re, shutil, tempfile, unittest
 - [`tests/test_security.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_security.py) -> __future__, os, pathlib, tempfile, unittest
 - [`tests/test_sourceview.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_sourceview.py) -> __future__, re, unittest
+- [`tests/test_symindex.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py) -> __future__, unittest
 - [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_taint.py) -> __future__, unittest
 - [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_taint_bdd.py) -> __future__, pathlib, pytest_bdd, tempfile, typing, unittest
 - [`tests/test_uml.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py) -> __future__, unittest

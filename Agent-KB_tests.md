@@ -250,6 +250,28 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_has_changed_since_last_analysis_returns_true_when_file_changed` (method, line 147) `def test_has_changed_since_last_analysis_returns_true_when_file_changed(self)`
 - Depends on: [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py)
 
+## tests/test_codeboarding.py
+- Doc: Contract tests for the CodeBoarding-faithful diagram exporter.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_node` (function, line 15) `def _node(nid)`
+  - `_fixture` (function, line 23) `def _fixture()`
+  - `TestCodeboardingSchemaContract` (class, line 44) `class TestCodeboardingSchemaContract(TestCase)`
+  - `TestCodeboardingRenderContract` (class, line 92) `class TestCodeboardingRenderContract(TestCase)`
+  - `setUp` (method, line 47) `def setUp(self)`
+  - `test_top_level_keys_match_codeboarding` (method, line 55) `def test_top_level_keys_match_codeboarding(self)`
+  - `test_components_carry_entities_and_file_methods` (method, line 65) `def test_components_carry_entities_and_file_methods(self)`
+  - `test_relations_link_components_with_call_sites` (method, line 76) `def test_relations_link_components_with_call_sites(self)`
+  - `test_methods_index_keys_use_pipe_separator` (method, line 87) `def test_methods_index_keys_use_pipe_separator(self)`
+  - `setUp` (method, line 95) `def setUp(self)`
+  - `test_mermaid_matches_codeboarding_style` (method, line 103) `def test_mermaid_matches_codeboarding_style(self)`
+  - `test_sanitize_mirrors_codeboarding` (method, line 112) `def test_sanitize_mirrors_codeboarding(self)`
+  - `test_overview_lists_related_entities` (method, line 116) `def test_overview_lists_related_entities(self)`
+  - `test_write_emits_analysis_and_pages` (method, line 122) `def test_write_emits_analysis_and_pages(self)`
+  - `test_empty_project_yields_empty_diagram` (method, line 131) `def test_empty_project_yields_empty_diagram(self)`
+- Depends on: [`readmenator/_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_codeboarding.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
+
 ## tests/test_concepts.py
 - Doc: test_concept_nouns_map_to_file_sets: Noun tokens become concepts mapping to file sets.
 - Layer: testing

@@ -1,14 +1,14 @@
 # readmenator: _agent_output
 
-*Community 0 | 38 files | cohesion 0.40*
+*Community 0 | 36 files | cohesion 0.37*
 
 ## Definition
 
-This community groups 38 file(s) rooted at `readmenator` with dominant language py (cohesion 0.40). Central symbols: `AgentOutputGenerator`, `Config`, `DataflowAnalyzer`, `DeadCodeStripper`, `DeclaredRule`, `FileCache`, `GraphAnalyzer`, `HotspotAnalyzer`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) (87 symbols). Documented purpose: Agent-friendly output generator for ReadMenator.  Generates grep-optimized, flat-markdown files in a dedicated output directory.  File names for per-subsystem f.
+This community groups 36 file(s) rooted at `readmenator` with dominant language py (cohesion 0.37). Central symbols: `AgentOutputGenerator`, `Config`, `DataflowAnalyzer`, `DeadCodeStripper`, `DeclaredRule`, `FileCache`, `GraphAnalyzer`, `HotspotAnalyzer`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) (87 symbols). Documented purpose: Agent-friendly output generator for ReadMenator.  Generates grep-optimized, flat-markdown files in a dedicated output directory.  File names for per-subsystem f.
 
 ## Files
 
-### `readmenator` (19 files)
+### `readmenator` (18 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -23,7 +23,7 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 | [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layer_rules.py) | py | business_logic | 4 | yes |
 | [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_memory.py) | py | utility | 30 | yes |
 
-### `tests` (19 files)
+### `tests` (18 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -38,7 +38,7 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 | [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_memory.py) | py | testing | 17 | yes |
 | [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) | py | testing | 87 | no |
 
-*... and 18 more files in this community.*
+*... and 16 more files in this community.*
 
 
 ## Key Symbols
@@ -76,15 +76,15 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 80
-- Cross-boundary resolved imports (EXTRACTED): 113
+- Internal resolved imports (EXTRACTED): 77
+- Cross-boundary resolved imports (EXTRACTED): 117
 
 ## Connections
 
-- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_config.py.
+- [EXTRACTED] depends_on community 4 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_config.py.
+- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__main__.py imports readmenator/_config.py.
 - [EXTRACTED] depends_on community 0 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_models.py.
 - [EXTRACTED] depends_on community 2 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/_analytics.py imports readmenator/_config.py.
-- [EXTRACTED] depends_on community 4 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/_graphrag.py imports readmenator/_analyzer.py.
 - [EXTRACTED] depends_on community 5 <-> 0 (strength 0.9): Extracted import edge crosses communities: tests/test_agent_output.py imports readmenator/_agent_output.py.
 - [INFERRED] bridges community 5 <-> 0 (strength 0.5): Inferred cross-community bridge: tests/test_agent_injector.py reaches tests/test_resolver.py in 5 hops.
 - [INFERRED] shares_context community 0 <-> 6 (strength 0.5): Inferred shared context (language py) with no import path between community 0 (readmenator: _agent_output) and community 6 (orphans).
@@ -100,7 +100,7 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 
 - Why do 9 file(s) lack file-level docs (e.g. [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_config.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _agent_output changed?
-- Should readmenator: _agent_output be split, given cohesion 0.40?
+- Should readmenator: _agent_output be split, given cohesion 0.37?
 
 ## Sources
 
@@ -115,7 +115,6 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 - [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layer_rules.py)
 - [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_memory.py)
 - [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py)
-- [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_refactorizer.py)
 - [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py)
 - [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_rule_gen.py)
 - [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_scanner.py)
@@ -124,4 +123,5 @@ This community groups 38 file(s) rooted at `readmenator` with dominant language 
 - [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_taint.py)
 - [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_wiki.py)
 - [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_agent_friendliness.py)
-- *... and 18 more*
+- [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_analyzer.py)
+- *... and 16 more*

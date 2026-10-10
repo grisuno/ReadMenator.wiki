@@ -395,98 +395,16 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_pluralize_unknown_appends_s` (method, line 62) `def test_pluralize_unknown_appends_s(self)`
 - Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
 
-## tests/test_parsers.py
+## tests/test_ollama.py
+- Doc: Contract tests for the local Ollama client.
 - Layer: testing
 - Language: py
 - Symbols:
-  - `TestCParserContract` (class, line 22) `class TestCParserContract(TestCase)`
-  - `TestPythonParserContract` (class, line 88) `class TestPythonParserContract(TestCase)`
-  - `TestGoParserContract` (class, line 157) `class TestGoParserContract(TestCase)`
-  - `TestRustParserContract` (class, line 200) `class TestRustParserContract(TestCase)`
-  - `TestJavaScriptParserContract` (class, line 238) `class TestJavaScriptParserContract(TestCase)`
-  - `TestJavaParserContract` (class, line 277) `class TestJavaParserContract(TestCase)`
-  - `TestCSharpParserContract` (class, line 309) `class TestCSharpParserContract(TestCase)`
-  - `TestShellParserContract` (class, line 342) `class TestShellParserContract(TestCase)`
-  - `TestPHPParserContract` (class, line 361) `class TestPHPParserContract(TestCase)`
-  - `TestDartParserContract` (class, line 387) `class TestDartParserContract(TestCase)`
-  - `TestGDScriptParserContract` (class, line 412) `class TestGDScriptParserContract(TestCase)`
-  - `TestNimParserContract` (class, line 430) `class TestNimParserContract(TestCase)`
-  - `TestAssemblyParserContract` (class, line 456) `class TestAssemblyParserContract(TestCase)`
-  - `TestParserFactoryContract` (class, line 483) `class TestParserFactoryContract(TestCase)`
-  - `setUp` (method, line 23) `def setUp(self)`
-  - `test_extracts_function` (method, line 26) `def test_extracts_function(self)`
-  - `test_extracts_struct` (method, line 33) `def test_extracts_struct(self)`
-  - `test_extracts_include` (method, line 40) `def test_extracts_include(self)`
-  - `test_extracts_define` (method, line 47) `def test_extracts_define(self)`
-  - `test_skips_reserved_words` (method, line 54) `def test_skips_reserved_words(self)`
-  - `test_function_line_points_at_definition` (method, line 64) `def test_function_line_points_at_definition(self)`
-  - `test_calls_are_not_prototypes` (method, line 71) `def test_calls_are_not_prototypes(self)`
-  - `test_class_with_inheritance` (method, line 80) `def test_class_with_inheritance(self)`
-  - `setUp` (method, line 89) `def setUp(self)`
-  - `test_extracts_function` (method, line 92) `def test_extracts_function(self)`
-  - `test_extracts_class` (method, line 99) `def test_extracts_class(self)`
-  - `test_extracts_imports` (method, line 106) `def test_extracts_imports(self)`
-  - `test_extracts_async_function` (method, line 114) `def test_extracts_async_function(self)`
-  - `test_handles_syntax_error_gracefully` (method, line 121) `def test_handles_syntax_error_gracefully(self)`
-  - `test_suppresses_syntax_warnings` (method, line 127) `def test_suppresses_syntax_warnings(self)`
-  - `test_extracts_signature_with_params` (method, line 139) `def test_extracts_signature_with_params(self)`
-  - `test_extracts_class_with_bases` (method, line 147) `def test_extracts_class_with_bases(self)`
-  - `setUp` (method, line 158) `def setUp(self)`
-  - `test_extracts_function` (method, line 161) `def test_extracts_function(self)`
-  - `test_extracts_method_receiver` (method, line 168) `def test_extracts_method_receiver(self)`
-  - `test_extracts_import_block` (method, line 175) `def test_extracts_import_block(self)`
-  - `test_extracts_single_import` (method, line 182) `def test_extracts_single_import(self)`
-  - `test_extracts_struct_and_interface` (method, line 188) `def test_extracts_struct_and_interface(self)`
-  - `setUp` (method, line 201) `def setUp(self)`
-  - `test_extracts_function` (method, line 204) `def test_extracts_function(self)`
-  - `test_extracts_pub_function` (method, line 211) `def test_extracts_pub_function(self)`
-  - `test_extracts_struct_and_trait_and_enum` (method, line 218) `def test_extracts_struct_and_trait_and_enum(self)`
-  - `test_extracts_use` (method, line 231) `def test_extracts_use(self)`
-  - `setUp` (method, line 239) `def setUp(self)`
-  - `test_extracts_function` (method, line 242) `def test_extracts_function(self)`
-  - `test_extracts_arrow_function` (method, line 249) `def test_extracts_arrow_function(self)`
-  - `test_extracts_class` (method, line 256) `def test_extracts_class(self)`
-  - `test_extracts_import_and_require` (method, line 263) `def test_extracts_import_and_require(self)`
-  - `test_skips_reserved_words` (method, line 270) `def test_skips_reserved_words(self)`
-  - `setUp` (method, line 278) `def setUp(self)`
-  - `test_extracts_class` (method, line 281) `def test_extracts_class(self)`
-  - `test_extracts_method` (method, line 288) `def test_extracts_method(self)`
-  - `test_extracts_import` (method, line 295) `def test_extracts_import(self)`
-  - `test_abstract_class` (method, line 301) `def test_abstract_class(self)`
-  - `setUp` (method, line 310) `def setUp(self)`
-  - `test_extracts_class` (method, line 313) `def test_extracts_class(self)`
-  - `test_extracts_method` (method, line 320) `def test_extracts_method(self)`
-  - `test_extracts_using` (method, line 327) `def test_extracts_using(self)`
-  - `test_record_and_interface` (method, line 333) `def test_record_and_interface(self)`
-  - `setUp` (method, line 343) `def setUp(self)`
-  - `test_extracts_function_with_parentheses` (method, line 346) `def test_extracts_function_with_parentheses(self)`
-  - `test_extracts_function_keyword` (method, line 353) `def test_extracts_function_keyword(self)`
-  - `setUp` (method, line 362) `def setUp(self)`
-  - `test_extracts_function` (method, line 365) `def test_extracts_function(self)`
-  - `test_extracts_class` (method, line 372) `def test_extracts_class(self)`
-  - `test_extracts_use_and_require` (method, line 379) `def test_extracts_use_and_require(self)`
-  - `setUp` (method, line 388) `def setUp(self)`
-  - `test_extracts_class` (method, line 391) `def test_extracts_class(self)`
-  - `test_extracts_function` (method, line 398) `def test_extracts_function(self)`
-  - `test_extracts_import` (method, line 405) `def test_extracts_import(self)`
-  - `setUp` (method, line 413) `def setUp(self)`
-  - `test_extracts_function` (method, line 416) `def test_extracts_function(self)`
-  - `test_extracts_extends` (method, line 423) `def test_extracts_extends(self)`
-  - `setUp` (method, line 431) `def setUp(self)`
-  - `test_extracts_proc` (method, line 434) `def test_extracts_proc(self)`
-  - `test_extracts_type` (method, line 441) `def test_extracts_type(self)`
-  - `test_extracts_import` (method, line 448) `def test_extracts_import(self)`
-  - `setUp` (method, line 457) `def setUp(self)`
-  - `test_extracts_label` (method, line 460) `def test_extracts_label(self)`
-  - `test_extracts_multiple_labels` (method, line 467) `def test_extracts_multiple_labels(self)`
-  - `test_extracts_includes` (method, line 475) `def test_extracts_includes(self)`
-  - `setUp` (method, line 484) `def setUp(self)`
-  - `test_returns_c_parser_for_c_extensions` (method, line 487) `def test_returns_c_parser_for_c_extensions(self)`
-  - `test_returns_python_parser_for_py` (method, line 493) `def test_returns_python_parser_for_py(self)`
-  - `test_returns_none_for_unknown_extension` (method, line 498) `def test_returns_none_for_unknown_extension(self)`
-  - `test_returns_rust_parser_for_rs` (method, line 502) `def test_returns_rust_parser_for_rs(self)`
-  - `test_case_insensitive_extension` (method, line 507) `def test_case_insensitive_extension(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/parsers/__init__.py)
+  - `TestOllamaContract` (class, line 11) `class TestOllamaContract(TestCase)`
+  - `test_disabled_client_returns_empty` (method, line 14) `def test_disabled_client_returns_empty(self)`
+  - `test_unreachable_daemon_returns_empty` (method, line 20) `def test_unreachable_daemon_returns_empty(self)`
+  - `test_strip_thinking_removes_reasoning_blocks` (method, line 30) `def test_strip_thinking_removes_reasoning_blocks(self)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_ollama.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

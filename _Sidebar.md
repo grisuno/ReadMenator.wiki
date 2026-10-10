@@ -43,6 +43,7 @@
 - [SYMBOLS_p3](Agent-SYMBOLS_p3)
 - [SYMBOLS_p4](Agent-SYMBOLS_p4)
 - [SYMBOLS_p5](Agent-SYMBOLS_p5)
+- [SYMBOLS_p6](Agent-SYMBOLS_p6)
 
 **Recipes**
 
