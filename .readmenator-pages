@@ -15,6 +15,7 @@ Agent-KB_root.md
 Agent-KB_tests.md
 Agent-KB_tests_p2.md
 Agent-KB_tests_p3.md
+Agent-KB_tests_p4.md
 Agent-MEMORY.md
 Agent-SECURITY.md
 Agent-SYMBOLS.md
@@ -34,9 +35,9 @@ _Footer.md
 _Sidebar.md
 community_0_readmenator_agent_output.md
 community_1_readmenator_parsers.md
-community_2_readmenator_diagrams.md
-community_3_readmenator_pipeline.md
-community_4_readmenator_video.md
+community_2_readmenator_pipeline.md
+community_3_readmenator_diagrams.md
+community_4_readmenator_graphrag.md
 community_5_readmenator_agent_injector.md
 community_6_orphans.md
 concepts.md
