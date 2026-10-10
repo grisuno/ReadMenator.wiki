@@ -55,7 +55,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_generate_swift_protocol_produces_valid_code` (method, line 469) `def test_generate_swift_protocol_produces_valid_code(self)`
   - `test_generate_dart_produces_valid_code` (method, line 474) `def test_generate_dart_produces_valid_code(self)`
   - `test_generate_ruby_produces_valid_code` (method, line 480) `def test_generate_ruby_produces_valid_code(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_models.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_uml.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py)
 
 ## tests/test_video.py
 - Doc: Contract tests for the cinematic overview video renderer.
@@ -80,7 +80,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_video_short_label_truncates` (method, line 200) `def test_video_short_label_truncates(self)`
   - `test_video_dependencies_returns_bool` (method, line 205) `def test_video_dependencies_returns_bool(self)`
   - `test_video_disabled_skips_without_render` (method, line 208) `def test_video_disabled_skips_without_render(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_models.py), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_video.py)
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_video.py)
 
 ## tests/test_wiki.py
 - Layer: testing
@@ -116,5 +116,5 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_duplicate_symbol_scope_detected` (method, line 365) `def test_duplicate_symbol_scope_detected(self)`
   - `test_no_duplicate_link_for_disjoint_scopes` (method, line 388) `def test_no_duplicate_link_for_disjoint_scopes(self)`
   - `test_garbage_purpose_filtered` (method, line 408) `def test_garbage_purpose_filtered(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_models.py), [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/a820748424ac53ff3ccff72ae99e444f63b286b7/readmenator/_wiki.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_wiki.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_wiki.py)
 
