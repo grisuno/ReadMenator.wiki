@@ -7,9 +7,9 @@
 
 ## Vault Overview
 
-The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 6 layers, dominant utility (76 files) across 6 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 6 layers, dominant utility (75 files) across 6 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Surprising tissue lives between readmenator: _agent_output, readmenator/parsers, readmenator: _pipeline: 10 extracted cross-community imports and 10 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between readmenator: _graphrag, readmenator/parsers, readmenator: _diagrams: 10 extracted cross-community imports and 10 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (85% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -18,13 +18,13 @@ Open work clusters around documentation (85% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 136 |
-| Symbols | 2535 |
-| Resolved imports | 491 |
+| Symbols | 2542 |
+| Resolved imports | 492 |
 | Languages | js, py |
 | Communities | 6 |
 | Doc coverage | 85% (116/136 files) |
 | Security findings | 0 |
-| Estimated read cost | ~65375 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~65668 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -39,11 +39,11 @@ readmenator query "<question>" --target ReadMenator
 
 ## Concept Wiki
 
-- [readmenator: _agent_output (36 files, cohesion 0.37)](community_0_readmenator_agent_output)
-- [readmenator/parsers (28 files, cohesion 0.52)](community_1_readmenator_parsers)
-- [readmenator: _pipeline (25 files, cohesion 0.37)](community_2_readmenator_pipeline)
-- [readmenator: _diagrams (22 files, cohesion 0.33)](community_3_readmenator_diagrams)
-- [readmenator: _graphrag (22 files, cohesion 0.36)](community_4_readmenator_graphrag)
+- [readmenator: _graphrag (40 files, cohesion 0.41)](community_0_readmenator_graphrag)
+- [readmenator/parsers (32 files, cohesion 0.53)](community_1_readmenator_parsers)
+- [readmenator: _diagrams (31 files, cohesion 0.42)](community_2_readmenator_diagrams)
+- [readmenator: _pipeline (25 files, cohesion 0.37)](community_3_readmenator_pipeline)
+- [readmenator: _agent_injector (5 files, cohesion 0.40)](community_4_readmenator_agent_injector)
 - [orphans (3 files, cohesion 0.00)](community_5_orphans)
 
 ## God Nodes
@@ -58,16 +58,16 @@ readmenator query "<question>" --target ReadMenator
 
 ## Strongest Connections
 
-- 4 -> 3: depends_on (strength 0.9, EXTRACTED)
-- 4 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 4 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 4 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 3 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 1: depends_on (strength 0.9, EXTRACTED)
 - 2 -> 0: depends_on (strength 0.9, EXTRACTED)
 - 2 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 3 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 2 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 2 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 3 -> 0: depends_on (strength 0.9, EXTRACTED)
 - 3 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 3 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 4 -> 1: depends_on (strength 0.9, EXTRACTED)
 
 ## Navigation Tips
 

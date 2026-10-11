@@ -3,6 +3,13 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `TestDartParserContract` | class | [`tests/test_parsers.py:387`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L387) | `class TestDartParserContract(TestCase)` |
+| `TestGDScriptParserContract` | class | [`tests/test_parsers.py:412`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L412) | `class TestGDScriptParserContract(TestCase)` |
+| `TestGoParserContract` | class | [`tests/test_parsers.py:157`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L157) | `class TestGoParserContract(TestCase)` |
+| `TestJavaParserContract` | class | [`tests/test_parsers.py:277`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L277) | `class TestJavaParserContract(TestCase)` |
+| `TestJavaScriptParserContract` | class | [`tests/test_parsers.py:238`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L238) | `class TestJavaScriptParserContract(TestCase)` |
+| `TestNimParserContract` | class | [`tests/test_parsers.py:430`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L430) | `class TestNimParserContract(TestCase)` |
+| `TestPHPParserContract` | class | [`tests/test_parsers.py:361`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L361) | `class TestPHPParserContract(TestCase)` |
 | `TestParserFactoryContract` | class | [`tests/test_parsers.py:483`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L483) | `class TestParserFactoryContract(TestCase)` |
 | `TestPythonParserContract` | class | [`tests/test_parsers.py:88`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L88) | `class TestPythonParserContract(TestCase)` |
 | `TestRustParserContract` | class | [`tests/test_parsers.py:200`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py#L200) | `class TestRustParserContract(TestCase)` |
@@ -428,7 +435,7 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `setUp` | method | [`tests/test_symindex.py:23`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L23) | `def setUp(self)` |
 | `test_build_assigns_spans` | method | [`tests/test_symindex.py:33`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L33) | `def test_build_assigns_spans(self)` |
 | `test_edge_fallback_without_content` | method | [`tests/test_symindex.py:81`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L81) | `def test_edge_fallback_without_content(self)` |
-| `test_methods_index_matches_codeboarding_keys` | method | [`tests/test_symindex.py:71`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L71) | `def test_methods_index_matches_codeboarding_keys(self)` |
+| `test_methods_index_matches_pipe_keys` | method | [`tests/test_symindex.py:71`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L71) | `def test_methods_index_matches_pipe_keys(self)` |
 | `test_python_call_sites_carry_lines` | method | [`tests/test_symindex.py:40`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L40) | `def test_python_call_sites_carry_lines(self)` |
 | `test_resolve_follows_imports` | method | [`tests/test_symindex.py:54`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L54) | `def test_resolve_follows_imports(self)` |
 | `test_resolve_prefers_same_file` | method | [`tests/test_symindex.py:46`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_symindex.py#L46) | `def test_resolve_prefers_same_file(self)` |
@@ -489,12 +496,5 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `setUp` | method | [`tests/test_uml.py:390`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L390) | `def setUp(self)` |
 | `setUp` | method | [`tests/test_uml.py:430`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L430) | `def setUp(self)` |
 | `test_generate_cpp_produces_valid_code` | method | [`tests/test_uml.py:188`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L188) | `def test_generate_cpp_produces_valid_code(self)` |
-| `test_generate_cpp_unknown_language_returns_error_message` | method | [`tests/test_uml.py:223`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L223) | `def test_generate_cpp_unknown_language_returns_error_message(self)` |
-| `test_generate_cpp_with_empty_classes` | method | [`tests/test_uml.py:208`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L208) | `def test_generate_cpp_with_empty_classes(self)` |
-| `test_generate_csharp_produces_valid_code` | method | [`tests/test_uml.py:288`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L288) | `def test_generate_csharp_produces_valid_code(self)` |
-| `test_generate_dart_produces_valid_code` | method | [`tests/test_uml.py:474`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L474) | `def test_generate_dart_produces_valid_code(self)` |
-| `test_generate_go_interface_produces_valid_code` | method | [`tests/test_uml.py:330`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L330) | `def test_generate_go_interface_produces_valid_code(self)` |
-| `test_generate_go_struct_produces_valid_code` | method | [`tests/test_uml.py:313`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L313) | `def test_generate_go_struct_produces_valid_code(self)` |
-| `test_generate_java_class_produces_valid_code` | method | [`tests/test_uml.py:246`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L246) | `def test_generate_java_class_produces_valid_code(self)` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

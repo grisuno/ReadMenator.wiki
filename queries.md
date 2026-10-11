@@ -16,7 +16,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: How are the 36 files in 'readmenator: _agent_output' related to each other?
+### Q: How are the 40 files in 'readmenator: _graphrag' related to each other?
 
 - Status: unanswered
 

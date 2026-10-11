@@ -3,6 +3,13 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_generate_cpp_unknown_language_returns_error_message` | method | [`tests/test_uml.py:223`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L223) | `def test_generate_cpp_unknown_language_returns_error_message(self)` |
+| `test_generate_cpp_with_empty_classes` | method | [`tests/test_uml.py:208`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L208) | `def test_generate_cpp_with_empty_classes(self)` |
+| `test_generate_csharp_produces_valid_code` | method | [`tests/test_uml.py:288`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L288) | `def test_generate_csharp_produces_valid_code(self)` |
+| `test_generate_dart_produces_valid_code` | method | [`tests/test_uml.py:474`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L474) | `def test_generate_dart_produces_valid_code(self)` |
+| `test_generate_go_interface_produces_valid_code` | method | [`tests/test_uml.py:330`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L330) | `def test_generate_go_interface_produces_valid_code(self)` |
+| `test_generate_go_struct_produces_valid_code` | method | [`tests/test_uml.py:313`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L313) | `def test_generate_go_struct_produces_valid_code(self)` |
+| `test_generate_java_class_produces_valid_code` | method | [`tests/test_uml.py:246`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L246) | `def test_generate_java_class_produces_valid_code(self)` |
 | `test_generate_java_interface_produces_interface` | method | [`tests/test_uml.py:265`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L265) | `def test_generate_java_interface_produces_interface(self)` |
 | `test_generate_kotlin_produces_valid_code` | method | [`tests/test_uml.py:446`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L446) | `def test_generate_kotlin_produces_valid_code(self)` |
 | `test_generate_php_class_produces_valid_code` | method | [`tests/test_uml.py:394`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_uml.py#L394) | `def test_generate_php_class_produces_valid_code(self)` |

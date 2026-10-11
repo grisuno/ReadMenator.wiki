@@ -14,7 +14,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`readmenator/_bundlegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_bundlegraph_page.py) -> __future__
 - [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py) -> __future__, hashlib, json, os, pathlib, typing
 - [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_category.py) -> __future__, dataclasses, enum, typing
-- [`readmenator/_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_codeboarding.py) -> __future__, datetime, html, json, pathlib, re, typing
+- [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_components.py) -> __future__, datetime, html, json, math, pathlib, re, typing
 - [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_concepts.py) -> __future__, collections, logging, re, typing
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) -> __future__, dataclasses, typing
 - [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cpg.py) -> __future__, hashlib, json, typing
@@ -94,7 +94,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_analyzer.py) -> __future__, unittest
 - [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_bundlegraph.py) -> __future__, json, math, pathlib, re, tempfile, unittest
 - [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_cache.py) -> __future__, os, pathlib, shutil, tempfile, unittest
-- [`tests/test_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_codeboarding.py) -> __future__, json, pathlib, shutil, subprocess, tempfile, unittest
+- [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_components.py) -> __future__, json, pathlib, shutil, subprocess, tempfile, unittest
 - [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_concepts.py) -> unittest
 - [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_config.py) -> dataclasses, unittest
 - [`tests/test_cpg.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_cpg.py) -> __future__, json, unittest

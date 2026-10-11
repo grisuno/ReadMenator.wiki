@@ -7,12 +7,12 @@ Generated from 136 files at commit `82e48da8855c`. Read this first, then [`readm
 ## 1. Purpose and domain
 
 - What it is: A token-free, offline, production-grade polyglot codebase knowledge graph & architectural analyzer. ([`README.md:6`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/README.md#L6))
-- Domain vocabulary (term, files): `readmenator` (89), `file` (78), `graph` (64), `node` (61), `files` (57), `symbols` (56), `imports` (54), `edges` (51), `nodes` (51), `symbol` (50), `build` (48), `import` (48), `set` (46), `all` (45), `project` (44)
-- Subsystem `readmenator: _agent_output`: 36 files, core [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_agent_output.py): Agent-friendly output generator for ReadMenator.
-- Subsystem `readmenator/parsers`: 28 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py): Data model types for the readmenator knowledge graph.
+- Domain vocabulary (term, files): `readmenator` (89), `file` (78), `graph` (64), `node` (61), `files` (57), `symbols` (57), `imports` (54), `edges` (51), `nodes` (51), `symbol` (51), `build` (48), `import` (48), `set` (46), `all` (45), `project` (44)
+- Subsystem `readmenator: _graphrag`: 40 files, core [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphrag.py): Zero-token GraphRAG index and retrieval for AI agents.
+- Subsystem `readmenator/parsers`: 32 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py): Data model types for the readmenator knowledge graph.
+- Subsystem `readmenator: _diagrams`: 31 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
 - Subsystem `readmenator: _pipeline`: 25 files, core [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py): AnalyzerFactory (lazy component construction) and DeepAnalysisRunner.
-- Subsystem `readmenator: _diagrams`: 22 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
-- Subsystem `readmenator: _graphrag`: 22 files, core [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphrag.py): Zero-token GraphRAG index and retrieval for AI agents.
+- Subsystem `readmenator: _agent_injector`: 5 files, core [`readmenator/_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_agent_injector.py): Injects KNOWLEDGE_BASE.md references into AI agent instruction files.
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -78,7 +78,7 @@ Declared:
 
 Measured baseline:
 - Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator-agent/SECURITY.md)); do not add new ones.
-- Dependency cycles: 0; layer violations: 0 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator-agent/GOTCHAS.md)).
+- Dependency cycles: 0; layer violations: 1 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator-agent/GOTCHAS.md)).
 
 ## 4. Style norms
 
@@ -89,7 +89,7 @@ Declared:
 - Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:764`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/CLAUDE.md#L764))
 
 Measured baseline:
-- py: 135 files, 2500 symbols; docstrings on 51% of symbols; functions snake_case (95%); types PascalCase (100%); median file 180 lines, max 4004.
+- py: 135 files, 2507 symbols; docstrings on 51% of symbols; functions snake_case (95%); types PascalCase (100%); median file 180 lines, max 4004.
 - js: 1 files, 35 symbols; docstrings on 100% of symbols; functions snake_case (80%); types PascalCase (40%); median file 5 lines, max 5.
 - Tests: 49 files under tests; follow the existing naming (e.g. `test_agent_friendliness.py`).
 

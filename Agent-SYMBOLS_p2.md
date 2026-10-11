@@ -3,6 +3,10 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `rewrite` | method | [`readmenator/_gh_wiki.py:129`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gh_wiki.py#L129) | `def rewrite(self, text, rel_path, names, project_root, blob_base)` |
+| `wiki_remote` | method | [`readmenator/_gh_wiki.py:249`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gh_wiki.py#L249) | `def wiki_remote(self, project_root)` |
+| `_git_dir` | function | [`readmenator/_gitmeta.py:38`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L38) | `def _git_dir(root)` |
+| `_packed_ref` | function | [`readmenator/_gitmeta.py:59`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L59) | `def _packed_ref(git_dir, ref)` |
 | `_read_small` | function | [`readmenator/_gitmeta.py:19`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L19) | `def _read_small(path)` |
 | `read_git_head` | function | [`readmenator/_gitmeta.py:84`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L84) | `def read_git_head(project_root)` |
 | `BundleLayout` | class | [`readmenator/_graphlayout.py:278`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L278) | `class BundleLayout` |
@@ -240,7 +244,7 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `analyzer` | method | [`readmenator/_pipeline.py:131`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L131) | `def analyzer(self)` |
 | `build_typed_graph` | method | [`readmenator/_pipeline.py:400`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L400) | `def build_typed_graph(self, nodes, edges, resolved_edges)` |
 | `bundlegraph` | method | [`readmenator/_pipeline.py:303`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L303) | `def bundlegraph(self)` |
-| `codeboarding` | method | [`readmenator/_pipeline.py:387`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L387) | `def codeboarding(self)` |
+| `components` | method | [`readmenator/_pipeline.py:387`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L387) | `def components(self)` |
 | `concepts` | method | [`readmenator/_pipeline.py:289`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L289) | `def concepts(self)` |
 | `cpg` | method | [`readmenator/_pipeline.py:186`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L186) | `def cpg(self)` |
 | `dataflow` | method | [`readmenator/_pipeline.py:155`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py#L155) | `def dataflow(self)` |
@@ -492,9 +496,5 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `_extract_params` | method | [`readmenator/_uml.py:592`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L592) | `def _extract_params(signature)` |
 | `_find_node` | method | [`readmenator/_uml.py:165`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L165) | `def _find_node(nodes, node_id)` |
 | `_generate_cpp` | method | [`readmenator/_uml.py:233`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L233) | `def _generate_cpp(class_symbols, nodes, edges)` |
-| `_generate_csharp` | method | [`readmenator/_uml.py:316`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L316) | `def _generate_csharp(class_symbols, nodes, edges)` |
-| `_generate_dart` | method | [`readmenator/_uml.py:547`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L547) | `def _generate_dart(class_symbols, nodes, edges)` |
-| `_generate_go` | method | [`readmenator/_uml.py:395`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L395) | `def _generate_go(class_symbols, nodes, edges)` |
-| `_generate_java` | method | [`readmenator/_uml.py:274`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L274) | `def _generate_java(class_symbols, nodes, edges)` |
 
 Next: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)

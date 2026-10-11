@@ -250,43 +250,46 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2), [KB_t
   - `test_has_changed_since_last_analysis_returns_true_when_file_changed` (method, line 147) `def test_has_changed_since_last_analysis_returns_true_when_file_changed(self)`
 - Depends on: [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py)
 
-## tests/test_codeboarding.py
-- Doc: Contract tests for the CodeBoarding-faithful diagram exporter.
+## tests/test_components.py
+- Doc: Contract tests for the component diagram exporter.
 - Layer: testing
 - Language: py
 - Symbols:
   - `_node` (function, line 17) `def _node(nid)`
   - `_fixture` (function, line 25) `def _fixture()`
-  - `TestCodeboardingSchemaContract` (class, line 46) `class TestCodeboardingSchemaContract(TestCase)`
-  - `TestCodeboardingRenderContract` (class, line 94) `class TestCodeboardingRenderContract(TestCase)`
-  - `TestCodeboardingPageContract` (class, line 140) `class TestCodeboardingPageContract(TestCase)`
-  - `TestCodeboardingGalleryContract` (class, line 214) `class TestCodeboardingGalleryContract(TestCase)`
+  - `TestComponentSchemaContract` (class, line 46) `class TestComponentSchemaContract(TestCase)`
+  - `TestComponentRenderContract` (class, line 94) `class TestComponentRenderContract(TestCase)`
+  - `TestComponentPageContract` (class, line 140) `class TestComponentPageContract(TestCase)`
+  - `TestComponentGalleryContract` (class, line 238) `class TestComponentGalleryContract(TestCase)`
   - `setUp` (method, line 49) `def setUp(self)`
-  - `test_top_level_keys_match_codeboarding` (method, line 57) `def test_top_level_keys_match_codeboarding(self)`
+  - `test_top_level_keys_match_schema` (method, line 57) `def test_top_level_keys_match_schema(self)`
   - `test_components_carry_entities_and_file_methods` (method, line 67) `def test_components_carry_entities_and_file_methods(self)`
   - `test_relations_link_components_with_call_sites` (method, line 78) `def test_relations_link_components_with_call_sites(self)`
   - `test_methods_index_keys_use_pipe_separator` (method, line 89) `def test_methods_index_keys_use_pipe_separator(self)`
   - `setUp` (method, line 97) `def setUp(self)`
-  - `test_mermaid_matches_codeboarding_style` (method, line 105) `def test_mermaid_matches_codeboarding_style(self)`
-  - `test_sanitize_mirrors_codeboarding` (method, line 114) `def test_sanitize_mirrors_codeboarding(self)`
+  - `test_mermaid_matches_layered_style` (method, line 105) `def test_mermaid_matches_layered_style(self)`
+  - `test_sanitize_for_mermaid_ids` (method, line 114) `def test_sanitize_for_mermaid_ids(self)`
   - `test_overview_lists_related_entities` (method, line 118) `def test_overview_lists_related_entities(self)`
   - `test_write_emits_analysis_and_pages` (method, line 124) `def test_write_emits_analysis_and_pages(self)`
   - `test_empty_project_yields_empty_diagram` (method, line 133) `def test_empty_project_yields_empty_diagram(self)`
   - `setUp` (method, line 143) `def setUp(self)`
   - `test_page_draws_nodes_edges_and_links` (method, line 152) `def test_page_draws_nodes_edges_and_links(self)`
-  - `test_page_has_no_network_requests` (method, line 162) `def test_page_has_no_network_requests(self)`
-  - `test_page_escapes_untrusted_text` (method, line 170) `def test_page_escapes_untrusted_text(self)`
-  - `test_thumbnail_is_safe_svg` (method, line 180) `def test_thumbnail_is_safe_svg(self)`
-  - `test_write_emits_index_page` (method, line 189) `def test_write_emits_index_page(self)`
-  - `test_page_script_is_valid_javascript` (method, line 199) `def test_page_script_is_valid_javascript(self)`
-  - `_project` (method, line 217) `def _project(self, tmp)`
-  - `_config` (method, line 222) `def _config(self)`
-  - `test_export_diagrams_links_codeboarding_card` (method, line 227) `def test_export_diagrams_links_codeboarding_card(self)`
-  - `test_export_pages_links_codeboarding_relatively` (method, line 240) `def test_export_pages_links_codeboarding_relatively(self)`
-  - `test_card_skipped_when_disabled` (method, line 255) `def test_card_skipped_when_disabled(self)`
-  - `test_docs_collect_codeboarding_overview` (method, line 266) `def test_docs_collect_codeboarding_overview(self)`
-  - `test_nested_relations_roll_up` (method, line 278) `def test_nested_relations_roll_up(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`readmenator/_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_codeboarding.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
+  - `test_page_nodes_explain_themselves` (method, line 162) `def test_page_nodes_explain_themselves(self)`
+  - `test_relations_section_lists_call_evidence` (method, line 171) `def test_relations_section_lists_call_evidence(self)`
+  - `test_build_records_layers_hub_and_counts` (method, line 177) `def test_build_records_layers_hub_and_counts(self)`
+  - `test_page_has_no_network_requests` (method, line 186) `def test_page_has_no_network_requests(self)`
+  - `test_page_escapes_untrusted_text` (method, line 194) `def test_page_escapes_untrusted_text(self)`
+  - `test_thumbnail_is_safe_svg` (method, line 204) `def test_thumbnail_is_safe_svg(self)`
+  - `test_write_emits_index_page` (method, line 213) `def test_write_emits_index_page(self)`
+  - `test_page_script_is_valid_javascript` (method, line 223) `def test_page_script_is_valid_javascript(self)`
+  - `_project` (method, line 241) `def _project(self, tmp)`
+  - `_config` (method, line 246) `def _config(self)`
+  - `test_export_diagrams_links_components_card` (method, line 251) `def test_export_diagrams_links_components_card(self)`
+  - `test_export_pages_links_components_relatively` (method, line 264) `def test_export_pages_links_components_relatively(self)`
+  - `test_card_skipped_when_disabled` (method, line 279) `def test_card_skipped_when_disabled(self)`
+  - `test_docs_collect_components_overview` (method, line 290) `def test_docs_collect_components_overview(self)`
+  - `test_nested_relations_roll_up` (method, line 302) `def test_nested_relations_roll_up(self)`
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py), [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_components.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py)
 
 ## tests/test_concepts.py
 - Doc: test_concept_nouns_map_to_file_sets: Noun tokens become concepts mapping to file sets.

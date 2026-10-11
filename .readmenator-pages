@@ -34,11 +34,11 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_readmenator_agent_output.md
+community_0_readmenator_graphrag.md
 community_1_readmenator_parsers.md
-community_2_readmenator_pipeline.md
-community_3_readmenator_diagrams.md
-community_4_readmenator_graphrag.md
+community_2_readmenator_diagrams.md
+community_3_readmenator_pipeline.md
+community_4_readmenator_agent_injector.md
 community_5_orphans.md
 concepts.md
 queries.md

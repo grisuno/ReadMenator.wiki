@@ -37,7 +37,7 @@ Previous: [KB_tests_p3.md](Agent-KB_tests_p3)
   - `test_resolve_prefers_same_file` (method, line 46) `def test_resolve_prefers_same_file(self)`
   - `test_resolve_follows_imports` (method, line 54) `def test_resolve_follows_imports(self)`
   - `test_unresolved_and_builtin_tiers` (method, line 62) `def test_unresolved_and_builtin_tiers(self)`
-  - `test_methods_index_matches_codeboarding_keys` (method, line 71) `def test_methods_index_matches_codeboarding_keys(self)`
+  - `test_methods_index_matches_pipe_keys` (method, line 71) `def test_methods_index_matches_pipe_keys(self)`
   - `test_edge_fallback_without_content` (method, line 81) `def test_edge_fallback_without_content(self)`
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_symindex.py)
 
