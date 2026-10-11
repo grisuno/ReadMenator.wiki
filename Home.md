@@ -18,13 +18,13 @@ Open work clusters around documentation (85% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 136 |
-| Symbols | 2545 |
-| Resolved imports | 492 |
+| Symbols | 2551 |
+| Resolved imports | 494 |
 | Languages | js, py |
 | Communities | 6 |
 | Doc coverage | 85% (116/136 files) |
 | Security findings | 0 |
-| Estimated read cost | ~65937 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~66576 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -50,11 +50,11 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/2e555ed9a6f369cc4cce878eecfd460ba3b6a778/readmenator/_models.py) | 196.3 |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/2e555ed9a6f369cc4cce878eecfd460ba3b6a778/readmenator/_config.py) | 172.1 |
-| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/2e555ed9a6f369cc4cce878eecfd460ba3b6a778/readmenator/_pipeline.py) | 87.0 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/2e555ed9a6f369cc4cce878eecfd460ba3b6a778/readmenator/_app.py) | 73.5 |
-| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/2e555ed9a6f369cc4cce878eecfd460ba3b6a778/readmenator/parsers/__init__.py) | 48.2 |
+| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea8c0cbfd79a2dc8c6de758e1ca0ededebd5f198/readmenator/_models.py) | 196.3 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/ea8c0cbfd79a2dc8c6de758e1ca0ededebd5f198/readmenator/_config.py) | 172.1 |
+| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/ea8c0cbfd79a2dc8c6de758e1ca0ededebd5f198/readmenator/_pipeline.py) | 87.0 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/ea8c0cbfd79a2dc8c6de758e1ca0ededebd5f198/readmenator/_app.py) | 73.5 |
+| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/ea8c0cbfd79a2dc8c6de758e1ca0ededebd5f198/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections
 
