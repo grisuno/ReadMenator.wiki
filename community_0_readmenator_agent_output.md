@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 36 file(s) rooted at `readmenator` with dominant language py (cohesion 0.37). Central symbols: `AgentOutputGenerator`, `Config`, `DataflowAnalyzer`, `DeadCodeStripper`, `DeclaredRule`, `FileCache`, `GraphAnalyzer`, `HotspotAnalyzer`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) (87 symbols). Documented purpose: Agent-friendly output generator for ReadMenator.  Generates grep-optimized, flat-markdown files in a dedicated output directory.  File names for per-subsystem f.
+This community groups 36 file(s) rooted at `readmenator` with dominant language py (cohesion 0.37). Central symbols: `AgentOutputGenerator`, `Config`, `DataflowAnalyzer`, `DeclaredRule`, `FileCache`, `GraphAnalyzer`, `HotspotAnalyzer`, `ImportResolver`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) (87 symbols). Documented purpose: Agent-friendly output generator for ReadMenator.  Generates grep-optimized, flat-markdown files in a dedicated output directory.  File names for per-subsystem f.
 
 ## Files
 
@@ -17,11 +17,11 @@ This community groups 36 file(s) rooted at `readmenator` with dominant language 
 | [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py) | py | infrastructure | 14 | yes |
 | [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) | py | infrastructure | 1 | yes |
 | [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_dataflow.py) | py | data_access | 21 | yes |
-| [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_dead_code.py) | py | utility | 5 | yes |
 | [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py) | py | utility | 4 | yes |
 | [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_hotspots.py) | py | utility | 7 | yes |
 | [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layer_rules.py) | py | business_logic | 4 | yes |
 | [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_memory.py) | py | utility | 30 | yes |
+| [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py) | py | utility | 7 | yes |
 
 ### `tests` (18 files)
 
@@ -32,11 +32,11 @@ This community groups 36 file(s) rooted at `readmenator` with dominant language 
 | [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_cache.py) | py | testing | 22 | yes |
 | [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_config.py) | py | testing | 6 | no |
 | [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_dataflow.py) | py | testing | 47 | no |
-| [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_dead_code.py) | py | testing | 15 | yes |
 | [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_hotspots.py) | py | testing | 11 | no |
 | [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_layer_rules.py) | py | testing | 13 | no |
 | [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_memory.py) | py | testing | 17 | yes |
 | [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers.py) | py | testing | 87 | no |
+| [`tests/test_parsers_new.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_parsers_new.py) | py | testing | 36 | yes |
 
 *... and 16 more files in this community.*
 
@@ -77,7 +77,7 @@ This community groups 36 file(s) rooted at `readmenator` with dominant language 
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 77
-- Cross-boundary resolved imports (EXTRACTED): 117
+- Cross-boundary resolved imports (EXTRACTED): 120
 
 ## Connections
 
@@ -85,16 +85,15 @@ This community groups 36 file(s) rooted at `readmenator` with dominant language 
 - [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__main__.py imports readmenator/_config.py.
 - [EXTRACTED] depends_on community 0 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_models.py.
 - [EXTRACTED] depends_on community 2 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/_analytics.py imports readmenator/_config.py.
-- [EXTRACTED] depends_on community 5 <-> 0 (strength 0.9): Extracted import edge crosses communities: tests/test_agent_output.py imports readmenator/_agent_output.py.
-- [INFERRED] bridges community 5 <-> 0 (strength 0.5): Inferred cross-community bridge: tests/test_agent_injector.py reaches tests/test_resolver.py in 5 hops.
-- [INFERRED] shares_context community 0 <-> 6 (strength 0.5): Inferred shared context (language py) with no import path between community 0 (readmenator: _agent_output) and community 6 (orphans).
+- [INFERRED] bridges community 4 <-> 0 (strength 0.5): Inferred cross-community bridge: tests/test_agent_injector.py reaches tests/test_resolver.py in 5 hops.
+- [INFERRED] shares_context community 0 <-> 5 (strength 0.5): Inferred shared context (language py) with no import path between community 0 (readmenator: _agent_output) and community 5 (orphans).
 
 ## Risks
 
 - [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_documentation.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_documentation.py) -> [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py) via `subprocess` (2 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_documentation.py) -> [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py) via `subprocess` (2 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_documentation.py) -> [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py) via `subprocess` (2 hops)
 
 ## Open Questions
 
@@ -109,12 +108,12 @@ This community groups 36 file(s) rooted at `readmenator` with dominant language 
 - [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py)
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py)
 - [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_dataflow.py)
-- [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_dead_code.py)
 - [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py)
 - [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_hotspots.py)
 - [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layer_rules.py)
 - [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_memory.py)
 - [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py)
+- [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_refactorizer.py)
 - [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py)
 - [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_rule_gen.py)
 - [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_scanner.py)

@@ -7,7 +7,7 @@ These files have the most connections. Changes here have high blast radius.
 - [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py) (score: 196.30, imported by 96 files)
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) (score: 172.10, imported by 86 files)
 - [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py) (score: 87.00, imported by 1 files)
-- [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py) (score: 71.40, imported by 11 files)
+- [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py) (score: 73.50, imported by 12 files)
 - [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/parsers/__init__.py) (score: 48.20, imported by 3 files)
 - [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/parsers/_base.py) (score: 44.60, imported by 20 files)
 - [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_forcegraph.py) (score: 34.20, imported by 8 files)
@@ -19,20 +19,20 @@ Editing these files can break the listed number of dependents. Run their tests a
 - [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_category.py) -- 9 direct, 100 total dependents
 - [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py) -- 50 direct, 96 total dependents
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py) -- 50 direct, 86 total dependents
-- [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/parsers/_base.py) -- 20 direct, 40 total dependents
+- [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/parsers/_base.py) -- 20 direct, 41 total dependents
 - [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py) -- 7 direct, 32 total dependents
 - [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_rank.py) -- 11 direct, 32 total dependents
-- [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py) -- 7 direct, 29 total dependents
-- [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py) -- 4 direct, 24 total dependents
-- [`readmenator/_forcegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_forcegraph_page.py) -- 1 direct, 22 total dependents
-- [`readmenator/_sourceview.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_sourceview.py) -- 4 direct, 22 total dependents
+- [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py) -- 7 direct, 30 total dependents
+- [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py) -- 4 direct, 25 total dependents
+- [`readmenator/_forcegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_forcegraph_page.py) -- 1 direct, 23 total dependents
+- [`readmenator/_sourceview.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_sourceview.py) -- 4 direct, 23 total dependents
 
 ## Hotspots (complexity + centrality)
 
 - [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_vendor/force-graph.min.js) -- complexity: 0.4, centrality: 1.0, combined: 0.8
 - [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py) -- complexity: 1.0, centrality: 0.0, combined: 0.4
-- [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_video.py) -- complexity: 0.8, centrality: 0.0, combined: 0.3
 - [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_app.py) -- complexity: 0.8, centrality: 0.0, combined: 0.3
+- [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_video.py) -- complexity: 0.8, centrality: 0.0, combined: 0.3
 - [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_mcp_server.py) -- complexity: 0.7, centrality: 0.0, combined: 0.3
 - [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py) -- complexity: 0.5, centrality: 0.0, combined: 0.2
 - [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphrag.py) -- complexity: 0.6, centrality: 0.0, combined: 0.2

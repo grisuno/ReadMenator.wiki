@@ -133,82 +133,83 @@ Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-K
 - Layer: utility
 - Language: py
 - Symbols:
-  - `readmenatorApplication` (class, line 49) `class readmenatorApplication`
-  - `__init__` (method, line 50) `def __init__(self, config)`
-  - `_scan` (method, line 59) `def _scan(self, target_dir)`
-  - `_scan_with_content` (method, line 67) `def _scan_with_content(self, target_dir)`
-  - `_resolve_imports` (method, line 77) `def _resolve_imports(self, nodes, edges, target_dir)`
-  - `run` (method, line 96) `def run(self, target_dir, resolve_imports, run_analysis, run_security, run_v2_analysis)`
-  - `check_freshness` (method, line 244) `def check_freshness(self, target_dir)`
-  - `_maybe_refresh_pages` (method, line 271) `def _maybe_refresh_pages(self, root)`
-  - `_maybe_publish_github_wiki` (method, line 289) `def _maybe_publish_github_wiki(self, root)`
-  - `publish_github_wiki` (method, line 307) `def publish_github_wiki(self, target_dir, dry_run)`
-  - `_write_sidecar_outputs` (method, line 321) `def _write_sidecar_outputs(self, root, findings, analysis_v2)`
-  - `_inject_readme_link` (method, line 347) `def _inject_readme_link(self, root)`
-  - `_inject_agent_files` (method, line 355) `def _inject_agent_files(self, root)`
-  - `generate_uml_code` (method, line 363) `def generate_uml_code(self, target_dir, language, output_path)`
-  - `_log_summary` (method, line 375) `def _log_summary(self, nodes, edges, root, resolved_edges, analysis, layer_summary, analysis_v2, findings)`
-  - `update` (method, line 430) `def update(self, target_dir, run_security)`
-  - `_scan_for_cache` (method, line 535) `def _scan_for_cache(self, root, cache)`
-  - `query` (method, line 553) `def query(self, target_dir, question)`
-  - `explain` (method, line 558) `def explain(self, target_dir, symbol_name)`
-  - `find_path` (method, line 570) `def find_path(self, target_dir, symbol_a, symbol_b)`
-  - `summary` (method, line 583) `def summary(self, target_dir)`
-  - `rank_query` (method, line 588) `def rank_query(self, target_dir, query, top_n)`
-  - `rebuild` (method, line 618) `def rebuild(self, target_dir, run_security)`
-  - `analyze` (method, line 621) `def analyze(self, target_dir)`
-  - `export_json` (method, line 625) `def export_json(self, target_dir, output_path)`
-  - `export_html` (method, line 642) `def export_html(self, target_dir, output_path)`
-  - `export_svg` (method, line 653) `def export_svg(self, target_dir, output_path)`
-  - `export` (method, line 664) `def export(self, target_dir)`
-  - `_forcegraph_dest` (method, line 671) `def _forcegraph_dest(self, target_dir, output_path)`
-  - `_write_forcegraph` (method, line 686) `def _write_forcegraph(self, dest, nodes, edges, resolved, analysis, layers, findings, home_href, content_map)`
-  - `_write_bundlegraph` (method, line 735) `def _write_bundlegraph(self, dest, force_payload, home_href, explorer_href)`
-  - `_explorer_cards` (method, line 768) `def _explorer_cards(self, dest, href, home_href, nodes, edges, resolved, analysis, layers, findings, content_map)`
-  - `export_forcegraph` (method, line 827) `def export_forcegraph(self, target_dir, output_path)`
-  - `export_bundlegraph` (method, line 846) `def export_bundlegraph(self, target_dir, output_path)`
-  - `export_codeboarding` (method, line 872) `def export_codeboarding(self, target_dir, output_dir)`
-  - `explorer_state` (method, line 899) `def explorer_state(self, target_dir)`
-  - `serve_explorer` (method, line 915) `def serve_explorer(self, target_dir, open_browser)`
-  - `analytics` (method, line 928) `def analytics(self, target_dir)`
-  - `scan_texts` (method, line 945) `def scan_texts(self, target_dir)`
-  - `near` (method, line 957) `def near(self, target_dir, query, top_k)`
-  - `audit_provenance` (method, line 971) `def audit_provenance(self, target_dir)`
-  - `validate_yaralite` (method, line 994) `def validate_yaralite(self, target_dir)`
-  - `export_graphml` (method, line 1008) `def export_graphml(self, target_dir, output_path)`
-  - `export_cypher` (method, line 1019) `def export_cypher(self, target_dir, output_path)`
-  - `export_obsidian` (method, line 1035) `def export_obsidian(self, target_dir, output_dir)`
-  - `export_wiki` (method, line 1050) `def export_wiki(self, target_dir, output_dir)`
-  - `lint_wiki` (method, line 1073) `def lint_wiki(self, target_dir)`
-  - `export_diagrams` (method, line 1091) `def export_diagrams(self, target_dir, output_dir, full)`
-  - `_site_stats` (method, line 1135) `def _site_stats(nodes, edges, analysis)`
-  - `_live_renderer` (method, line 1147) `def _live_renderer(self)`
-  - `export_diagram` (method, line 1157) `def export_diagram(self, target_dir, kind, output_path, full)`
-  - `export_pages` (method, line 1196) `def export_pages(self, target_dir, output_dir, full)`
-  - `export_video` (method, line 1240) `def export_video(self, target_dir, output_path)`
-  - `_maybe_export_video` (method, line 1264) `def _maybe_export_video(self, root, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2...`
-  - `_maybe_export_forcegraph` (method, line 1303) `def _maybe_export_forcegraph(self, root, nodes, edges, resolved_edges, analysis, layers, findings, content_map)`
-  - `_maybe_write_graphrag` (method, line 1336) `def _maybe_write_graphrag(self, root, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2...`
-  - `_memory_notes` (method, line 1372) `def _memory_notes(self, root)`
-  - `_maybe_write_memory` (method, line 1378) `def _maybe_write_memory(self, root, nodes, analysis, analysis_v2, findings, content_map)`
-  - `memory` (method, line 1404) `def memory(self, target_dir)`
-  - `remember` (method, line 1427) `def remember(self, target_dir, note, kind)`
-  - `install_skills` (method, line 1441) `def install_skills(self, target_dir, target)`
-  - `build_graphrag` (method, line 1453) `def build_graphrag(self, target_dir)`
-  - `graphrag_search` (method, line 1476) `def graphrag_search(self, target_dir, query, mode, budget_tokens)`
-  - `watch` (method, line 1497) `def watch(self, target_dir)`
-  - `audit` (method, line 1507) `def audit(self, target_dir)`
-  - `audit_deep` (method, line 1514) `def audit_deep(self, target_dir)`
-  - `export_sarif` (method, line 1534) `def export_sarif(self, target_dir, output_path)`
-  - `export_rules` (method, line 1544) `def export_rules(self, target_dir, output_dir)`
-  - `detect_layers` (method, line 1554) `def detect_layers(self, target_dir)`
-  - `lint` (method, line 1564) `def lint(self, target_dir)`
-  - `strip_dead_code` (method, line 1577) `def strip_dead_code(self, target_dir)`
-  - `generate_cursorrules` (method, line 1587) `def generate_cursorrules(self, target_dir)`
-  - `refactor_monolith` (method, line 1602) `def refactor_monolith(self, target_dir)`
-  - `on_change` (method, line 1501) `def on_change()`
+  - `readmenatorApplication` (class, line 50) `class readmenatorApplication`
+  - `__init__` (method, line 51) `def __init__(self, config)`
+  - `_scan` (method, line 60) `def _scan(self, target_dir)`
+  - `_scan_with_content` (method, line 68) `def _scan_with_content(self, target_dir)`
+  - `_resolve_imports` (method, line 78) `def _resolve_imports(self, nodes, edges, target_dir)`
+  - `run` (method, line 97) `def run(self, target_dir, resolve_imports, run_analysis, run_security, run_v2_analysis)`
+  - `check_freshness` (method, line 245) `def check_freshness(self, target_dir)`
+  - `_maybe_refresh_pages` (method, line 272) `def _maybe_refresh_pages(self, root)`
+  - `_maybe_publish_github_wiki` (method, line 290) `def _maybe_publish_github_wiki(self, root)`
+  - `publish_github_wiki` (method, line 308) `def publish_github_wiki(self, target_dir, dry_run)`
+  - `_write_sidecar_outputs` (method, line 322) `def _write_sidecar_outputs(self, root, findings, analysis_v2)`
+  - `_inject_readme_link` (method, line 348) `def _inject_readme_link(self, root)`
+  - `_inject_agent_files` (method, line 356) `def _inject_agent_files(self, root)`
+  - `generate_uml_code` (method, line 364) `def generate_uml_code(self, target_dir, language, output_path)`
+  - `_log_summary` (method, line 376) `def _log_summary(self, nodes, edges, root, resolved_edges, analysis, layer_summary, analysis_v2, findings)`
+  - `update` (method, line 431) `def update(self, target_dir, run_security)`
+  - `_scan_for_cache` (method, line 536) `def _scan_for_cache(self, root, cache)`
+  - `query` (method, line 554) `def query(self, target_dir, question)`
+  - `explain` (method, line 559) `def explain(self, target_dir, symbol_name)`
+  - `find_path` (method, line 571) `def find_path(self, target_dir, symbol_a, symbol_b)`
+  - `summary` (method, line 584) `def summary(self, target_dir)`
+  - `rank_query` (method, line 589) `def rank_query(self, target_dir, query, top_n)`
+  - `rebuild` (method, line 619) `def rebuild(self, target_dir, run_security)`
+  - `analyze` (method, line 622) `def analyze(self, target_dir)`
+  - `export_json` (method, line 626) `def export_json(self, target_dir, output_path)`
+  - `export_html` (method, line 643) `def export_html(self, target_dir, output_path)`
+  - `export_svg` (method, line 654) `def export_svg(self, target_dir, output_path)`
+  - `export` (method, line 665) `def export(self, target_dir)`
+  - `_forcegraph_dest` (method, line 672) `def _forcegraph_dest(self, target_dir, output_path)`
+  - `_write_forcegraph` (method, line 687) `def _write_forcegraph(self, dest, nodes, edges, resolved, analysis, layers, findings, home_href, content_map)`
+  - `_write_bundlegraph` (method, line 736) `def _write_bundlegraph(self, dest, force_payload, home_href, explorer_href)`
+  - `_explorer_cards` (method, line 769) `def _explorer_cards(self, dest, href, home_href, nodes, edges, resolved, analysis, layers, findings, content_map...`
+  - `_write_codeboarding_card` (method, line 835) `def _write_codeboarding_card(self, maps_dir, nodes, edges, resolved, analysis, content_map, project_root)`
+  - `export_forcegraph` (method, line 889) `def export_forcegraph(self, target_dir, output_path)`
+  - `export_bundlegraph` (method, line 908) `def export_bundlegraph(self, target_dir, output_path)`
+  - `export_codeboarding` (method, line 934) `def export_codeboarding(self, target_dir, output_dir)`
+  - `explorer_state` (method, line 961) `def explorer_state(self, target_dir)`
+  - `serve_explorer` (method, line 977) `def serve_explorer(self, target_dir, open_browser)`
+  - `analytics` (method, line 990) `def analytics(self, target_dir)`
+  - `scan_texts` (method, line 1007) `def scan_texts(self, target_dir)`
+  - `near` (method, line 1019) `def near(self, target_dir, query, top_k)`
+  - `audit_provenance` (method, line 1033) `def audit_provenance(self, target_dir)`
+  - `validate_yaralite` (method, line 1056) `def validate_yaralite(self, target_dir)`
+  - `export_graphml` (method, line 1070) `def export_graphml(self, target_dir, output_path)`
+  - `export_cypher` (method, line 1081) `def export_cypher(self, target_dir, output_path)`
+  - `export_obsidian` (method, line 1097) `def export_obsidian(self, target_dir, output_dir)`
+  - `export_wiki` (method, line 1112) `def export_wiki(self, target_dir, output_dir)`
+  - `lint_wiki` (method, line 1135) `def lint_wiki(self, target_dir)`
+  - `export_diagrams` (method, line 1153) `def export_diagrams(self, target_dir, output_dir, full)`
+  - `_site_stats` (method, line 1198) `def _site_stats(nodes, edges, analysis)`
+  - `_live_renderer` (method, line 1210) `def _live_renderer(self)`
+  - `export_diagram` (method, line 1220) `def export_diagram(self, target_dir, kind, output_path, full)`
+  - `export_pages` (method, line 1259) `def export_pages(self, target_dir, output_dir, full)`
+  - `export_video` (method, line 1304) `def export_video(self, target_dir, output_path)`
+  - `_maybe_export_video` (method, line 1328) `def _maybe_export_video(self, root, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2...`
+  - `_maybe_export_forcegraph` (method, line 1367) `def _maybe_export_forcegraph(self, root, nodes, edges, resolved_edges, analysis, layers, findings, content_map)`
+  - `_maybe_write_graphrag` (method, line 1400) `def _maybe_write_graphrag(self, root, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2...`
+  - `_memory_notes` (method, line 1436) `def _memory_notes(self, root)`
+  - `_maybe_write_memory` (method, line 1442) `def _maybe_write_memory(self, root, nodes, analysis, analysis_v2, findings, content_map)`
+  - `memory` (method, line 1468) `def memory(self, target_dir)`
+  - `remember` (method, line 1491) `def remember(self, target_dir, note, kind)`
+  - `install_skills` (method, line 1505) `def install_skills(self, target_dir, target)`
+  - `build_graphrag` (method, line 1517) `def build_graphrag(self, target_dir)`
+  - `graphrag_search` (method, line 1540) `def graphrag_search(self, target_dir, query, mode, budget_tokens)`
+  - `watch` (method, line 1561) `def watch(self, target_dir)`
+  - `audit` (method, line 1571) `def audit(self, target_dir)`
+  - `audit_deep` (method, line 1578) `def audit_deep(self, target_dir)`
+  - `export_sarif` (method, line 1598) `def export_sarif(self, target_dir, output_path)`
+  - `export_rules` (method, line 1608) `def export_rules(self, target_dir, output_dir)`
+  - `detect_layers` (method, line 1618) `def detect_layers(self, target_dir)`
+  - `lint` (method, line 1628) `def lint(self, target_dir)`
+  - `strip_dead_code` (method, line 1641) `def strip_dead_code(self, target_dir)`
+  - `generate_cursorrules` (method, line 1651) `def generate_cursorrules(self, target_dir)`
+  - `refactor_monolith` (method, line 1666) `def refactor_monolith(self, target_dir)`
+  - `on_change` (method, line 1565) `def on_change()`
 - Depends on: [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_bundlegraph.py), [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cursorrules_generator.py), [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_dead_code.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_diagrams.py), [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_explorer.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gh_wiki.py), [`readmenator/_gitmeta.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py), [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphrag.py), [`readmenator/_layers.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_layers.py), [`readmenator/_linter.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_linter.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py), [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_query.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_rank.py), [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_refactorizer.py), [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_resolver.py), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_video.py), [`readmenator/_watcher.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_watcher.py), [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_yaralite.py)
-- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__init__.py), [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__main__.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_mcp_server.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_agent_friendliness.py), [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_bundlegraph.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_diagrams.py), [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_gh_wiki.py), [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_integration.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_interactive_graph.py), [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_mcp_server.py), [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_video.py)
+- Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__init__.py), [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__main__.py), [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_mcp_server.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_agent_friendliness.py), [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_bundlegraph.py), [`tests/test_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_codeboarding.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_diagrams.py), [`tests/test_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_gh_wiki.py), [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_integration.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_interactive_graph.py), [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_mcp_server.py), [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_video.py)
 
 ## readmenator/_bundlegraph.py
 - Doc: Edge bundle explorer: circle and sphere hierarchical edge bundling pages.
@@ -292,20 +293,26 @@ Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-K
 - Layer: utility
 - Language: py
 - Symbols:
-  - `sanitize` (function, line 31) `def sanitize(name)`
-  - `CodeboardingBuilder` (class, line 43) `class CodeboardingBuilder`
-  - `__init__` (method, line 46) `def __init__(self, config)`
-  - `build` (method, line 56) `def build(self, nodes, edges, resolved_edges, analysis, project_root, content_map)`
-  - `mermaid_lr` (method, line 139) `def mermaid_lr(self, components, relations, docs_ref)`
-  - `overview_markdown` (method, line 173) `def overview_markdown(self, analysis, docs_ref)`
-  - `component_markdown` (method, line 216) `def component_markdown(self, component)`
-  - `write` (method, line 244) `def write(self, analysis, output_dir)`
-  - `_components_of` (method, line 283) `def _components_of(self, nodes, analysis)`
-  - `_component` (method, line 297) `def _component(self, cid, label, members, by_id, rank, index, calls, depth)`
-  - `_split` (method, line 377) `def _split(self, members)`
-  - `_relations` (method, line 388) `def _relations(self, components, file_of_component, resolved, raw, calls, index)`
-  - `_describe` (method, line 458) `def _describe(self, label, members, member_nodes, top_symbols, outgoing)`
-  - `_root_description` (method, line 483) `def _root_description(self, nodes, components)`
+  - `sanitize` (function, line 40) `def sanitize(name)`
+  - `CodeboardingBuilder` (class, line 52) `class CodeboardingBuilder`
+  - `_rank_layout` (method, line 789) `def _rank_layout(cids, pairs)`
+  - `__init__` (method, line 55) `def __init__(self, config)`
+  - `build` (method, line 65) `def build(self, nodes, edges, resolved_edges, analysis, project_root, content_map)`
+  - `mermaid_lr` (method, line 149) `def mermaid_lr(self, components, relations, docs_ref)`
+  - `overview_markdown` (method, line 183) `def overview_markdown(self, analysis, docs_ref)`
+  - `component_markdown` (method, line 226) `def component_markdown(self, component)`
+  - `write` (method, line 254) `def write(self, analysis, output_dir)`
+  - `_components_of` (method, line 298) `def _components_of(self, nodes, analysis)`
+  - `_component` (method, line 312) `def _component(self, cid, label, members, by_id, rank, index, calls, depth, resolved, raw)`
+  - `_split` (method, line 399) `def _split(self, members)`
+  - `_relations` (method, line 410) `def _relations(self, components, file_of_component, resolved, raw, calls, index)`
+  - `_describe` (method, line 480) `def _describe(self, label, members, member_nodes, top_symbols, outgoing)`
+  - `_root_description` (method, line 505) `def _root_description(self, nodes, components)`
+  - `render_page` (method, line 527) `def render_page(self, analysis, title, home_href)`
+  - `thumbnail_svg` (method, line 588) `def thumbnail_svg(self, components, relations)`
+  - `_meta_chips` (method, line 635) `def _meta_chips(self, analysis)`
+  - `_component_card` (method, line 648) `def _component_card(self, component)`
+  - `_svg_level` (method, line 710) `def _svg_level(self, components, relations, svg_id, anchor_prefix)`
 - Depends on: [`readmenator/_cache.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_cache.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_models.py), [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_ollama.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_purpose.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_rank.py), [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_symindex.py)
 - Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/__init__.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_pipeline.py), [`tests/test_codeboarding.py`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/tests/test_codeboarding.py)
 

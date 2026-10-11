@@ -3,6 +3,13 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `_read_small` | function | [`readmenator/_gitmeta.py:19`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L19) | `def _read_small(path)` |
+| `read_git_head` | function | [`readmenator/_gitmeta.py:84`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_gitmeta.py#L84) | `def read_git_head(project_root)` |
+| `BundleLayout` | class | [`readmenator/_graphlayout.py:278`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L278) | `class BundleLayout` |
+| `ForceAtlas2Settings` | class | [`readmenator/_graphlayout.py:37`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L37) | `class ForceAtlas2Settings` |
+| `SphereBundleLayout` | class | [`readmenator/_graphlayout.py:458`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L458) | `class SphereBundleLayout` |
+| `_bspline` | method | [`readmenator/_graphlayout.py:298`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L298) | `def _bspline(control, samples)` |
+| `_bundle_curves` | method | [`readmenator/_graphlayout.py:321`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L321) | `def _bundle_curves(leaves, member_group, hub, root, edges, beta, samples)` |
 | `_fa2_numpy` | method | [`readmenator/_graphlayout.py:116`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L116) | `def _fa2_numpy(n, pairs, start, cfg)` |
 | `_fa2_python` | method | [`readmenator/_graphlayout.py:163`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L163) | `def _fa2_python(n, pairs, start, cfg)` |
 | `_initial_positions` | method | [`readmenator/_graphlayout.py:63`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_graphlayout.py#L63) | `def _initial_positions(n, seed, dims)` |
@@ -489,12 +496,5 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `_generate_dart` | method | [`readmenator/_uml.py:547`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L547) | `def _generate_dart(class_symbols, nodes, edges)` |
 | `_generate_go` | method | [`readmenator/_uml.py:395`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L395) | `def _generate_go(class_symbols, nodes, edges)` |
 | `_generate_java` | method | [`readmenator/_uml.py:274`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L274) | `def _generate_java(class_symbols, nodes, edges)` |
-| `_generate_kotlin` | method | [`readmenator/_uml.py:476`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L476) | `def _generate_kotlin(class_symbols, nodes, edges)` |
-| `_generate_php` | method | [`readmenator/_uml.py:448`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L448) | `def _generate_php(class_symbols, nodes, edges)` |
-| `_generate_python` | method | [`readmenator/_uml.py:360`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L360) | `def _generate_python(class_symbols, nodes, edges)` |
-| `_generate_ruby` | method | [`readmenator/_uml.py:567`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L567) | `def _generate_ruby(class_symbols, nodes, edges)` |
-| `_generate_rust` | method | [`readmenator/_uml.py:422`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L422) | `def _generate_rust(class_symbols, nodes, edges)` |
-| `_generate_scala` | method | [`readmenator/_uml.py:496`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L496) | `def _generate_scala(class_symbols, nodes, edges)` |
-| `_generate_swift` | method | [`readmenator/_uml.py:518`](https://github.com/grisuno/ReadMenator/blob/82e48da8855ccebd66f41cc647e3efaa34142fe7/readmenator/_uml.py#L518) | `def _generate_swift(class_symbols, nodes, edges)` |
 
 Next: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
