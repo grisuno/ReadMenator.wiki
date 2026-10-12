@@ -26,5 +26,5 @@ Previous: [KB_readmenator_p4.md](Agent-KB_readmenator_p4)
   - `tier` (method, line 42) `def tier(self)`
   - `replace_group` (function, line 270) `def replace_group(match)`
   - `replace_identifier` (function, line 292) `def replace_identifier(match)`
-- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/44291e9c593406b971b1465c44cb012547892f4c/readmenator/_app.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/44291e9c593406b971b1465c44cb012547892f4c/tests/test_interactive_graph.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/ba552ee3474aa10bc72ffede9d703b27dca808af/readmenator/_app.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/ba552ee3474aa10bc72ffede9d703b27dca808af/tests/test_interactive_graph.py)
 

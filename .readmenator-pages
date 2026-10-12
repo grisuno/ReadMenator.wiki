@@ -25,6 +25,7 @@ Agent-SYMBOLS_p3.md
 Agent-SYMBOLS_p4.md
 Agent-SYMBOLS_p5.md
 Agent-SYMBOLS_p6.md
+Agent-SYMBOLS_p7.md
 Home.md
 Knowledge-Base.md
 REPORT.md
@@ -35,12 +36,13 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_readmenator_graphrag.md
+community_0_readmenator_pipeline.md
 community_1_readmenator_parsers.md
 community_2_readmenator_diagrams.md
-community_3_readmenator_pipeline.md
-community_4_readmenator_graphlayout.md
-community_5_readmenator_flowcharts.md
-community_6_orphans.md
+community_3_readmenator_video.md
+community_4_readmenator_flowcharts.md
+community_5_readmenator_security.md
+community_6_readmenator_agent_injector.md
+community_7_orphans.md
 concepts.md
 queries.md

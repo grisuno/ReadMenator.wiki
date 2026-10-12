@@ -5,13 +5,14 @@
 
 **Wiki**
 
-- [community_0_readmenator_graphrag](community_0_readmenator_graphrag)
+- [community_0_readmenator_pipeline](community_0_readmenator_pipeline)
 - [community_1_readmenator_parsers](community_1_readmenator_parsers)
 - [community_2_readmenator_diagrams](community_2_readmenator_diagrams)
-- [community_3_readmenator_pipeline](community_3_readmenator_pipeline)
-- [community_4_readmenator_graphlayout](community_4_readmenator_graphlayout)
-- [community_5_readmenator_flowcharts](community_5_readmenator_flowcharts)
-- [community_6_orphans](community_6_orphans)
+- [community_3_readmenator_video](community_3_readmenator_video)
+- [community_4_readmenator_flowcharts](community_4_readmenator_flowcharts)
+- [community_5_readmenator_security](community_5_readmenator_security)
+- [community_6_readmenator_agent_injector](community_6_readmenator_agent_injector)
+- [community_7_orphans](community_7_orphans)
 - [concepts](concepts)
 - [queries](queries)
 - [REPORT](REPORT)
@@ -45,6 +46,7 @@
 - [SYMBOLS_p4](Agent-SYMBOLS_p4)
 - [SYMBOLS_p5](Agent-SYMBOLS_p5)
 - [SYMBOLS_p6](Agent-SYMBOLS_p6)
+- [SYMBOLS_p7](Agent-SYMBOLS_p7)
 
 **Recipes**
 
