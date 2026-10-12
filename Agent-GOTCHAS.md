@@ -16,7 +16,7 @@ These files have the most connections. Changes here have high blast radius.
 
 Editing these files can break the listed number of dependents. Run their tests after any change.
 
-- [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_category.py) -- 9 direct, 104 total dependents
+- [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_category.py) -- 9 direct, 105 total dependents
 - [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_models.py) -- 50 direct, 101 total dependents
 - [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_config.py) -- 50 direct, 93 total dependents
 - [`readmenator/parsers/_base.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/parsers/_base.py) -- 20 direct, 43 total dependents

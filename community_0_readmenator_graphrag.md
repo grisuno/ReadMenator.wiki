@@ -92,8 +92,6 @@ This community groups 40 file(s) rooted at `readmenator` with dominant language 
 
 - [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_diagrams.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_config.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_documentation.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_config.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_documentation.py) -> [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_resolver.py) via `subprocess` (2 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_documentation.py) -> [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/0d252000c2cf3097bdd728681cffe6616b6725e4/readmenator/_purpose.py) via `subprocess` (2 hops)
 
 ## Open Questions
 
