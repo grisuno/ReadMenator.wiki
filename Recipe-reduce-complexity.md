@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/91d6003d97238b1b19e1eed3a8f0af48a6276906/readmenator/_vendor/force-graph.min.js)
+Target hotspot: [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_vendor/force-graph.min.js)
 (complexity 0.4, centrality 1.0)
 
 1. Read dependents: `grep -n 'readmenator/_vendor/force-graph.min.js' readmenator-agent/ARCHITECTURE*.md`
