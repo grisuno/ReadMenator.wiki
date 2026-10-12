@@ -11,6 +11,7 @@ Agent-KB_readmenator.md
 Agent-KB_readmenator_p2.md
 Agent-KB_readmenator_p3.md
 Agent-KB_readmenator_p4.md
+Agent-KB_readmenator_p5.md
 Agent-KB_root.md
 Agent-KB_tests.md
 Agent-KB_tests_p2.md
@@ -38,8 +39,8 @@ community_0_readmenator_graphrag.md
 community_1_readmenator_parsers.md
 community_2_readmenator_diagrams.md
 community_3_readmenator_pipeline.md
-community_4_readmenator_flowcharts.md
-community_5_readmenator_agent_injector.md
+community_4_readmenator_graphlayout.md
+community_5_readmenator_flowcharts.md
 community_6_orphans.md
 concepts.md
 queries.md
