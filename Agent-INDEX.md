@@ -125,7 +125,7 @@
 | [`tests/test_linter.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_linter.py) | Contract tests for the ArchitectureLinter. | tests | 14 | 0 |
 | [`tests/test_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mcp_server.py) | Contract tests for the MCP server protocol and tool dispatch. | tests | 25 | 0 |
 | [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_memory.py) | Contract tests for project memory, the session log, and agent skills. | tests | 17 | 0 |
-| [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py) | - | tests | 11 | 0 |
+| [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py) | TestMermaidEdgeBudget: Contract: the structural map never exceeds Mermaid's 500-edge render limit. | tests | 13 | 0 |
 | [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_models.py) | - | tests | 11 | 0 |
 | [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ollama.py) | Contract tests for the local Ollama client. | tests | 4 | 0 |
 | [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_parsers.py) | - | tests | 87 | 0 |

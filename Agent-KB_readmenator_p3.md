@@ -237,8 +237,8 @@ Previous: [KB_readmenator_p2.md](Agent-KB_readmenator_p2)
 - Symbols:
   - `MermaidRenderer` (class, line 17) `class MermaidRenderer`
   - `__init__` (method, line 26) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, function_style, external_style...`
-  - `_sanitize_id` (method, line 45) `def _sanitize_id(node_id)`
-  - `render` (method, line 56) `def render(self, nodes, edges, resolved_edges, analysis)`
+  - `_sanitize_id` (method, line 63) `def _sanitize_id(node_id)`
+  - `render` (method, line 74) `def render(self, nodes, edges, resolved_edges, analysis)`
 - Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py)
 - Imported by: [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_documentation.py), [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py)
 

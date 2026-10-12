@@ -7,7 +7,7 @@ Generated from 145 files at commit `ea480890c542`. Read this first, then [`readm
 ## 1. Purpose and domain
 
 - What it is: A token-free, offline, production-grade polyglot codebase knowledge graph & architectural analyzer. ([`README.md:7`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/README.md#L7))
-- Domain vocabulary (term, files): `readmenator` (95), `file` (85), `graph` (70), `node` (65), `files` (62), `symbols` (60), `edges` (57), `imports` (55), `nodes` (54), `symbol` (53), `project` (52), `build` (52), `all` (52), `import` (51), `content` (50)
+- Domain vocabulary (term, files): `readmenator` (95), `file` (86), `graph` (70), `node` (65), `files` (62), `symbols` (61), `edges` (57), `imports` (56), `nodes` (54), `symbol` (53), `project` (52), `build` (52), `all` (52), `import` (51), `content` (50)
 - Subsystem `readmenator: _graphrag`: 40 files, core [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_graphrag.py): Zero-token GraphRAG index and retrieval for AI agents.
 - Subsystem `readmenator/parsers`: 32 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py): Data model types for the readmenator knowledge graph.
 - Subsystem `readmenator: _diagrams`: 31 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
@@ -90,7 +90,7 @@ Declared:
 - Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:822`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/CLAUDE.md#L822))
 
 Measured baseline:
-- py: 144 files, 2819 symbols; docstrings on 54% of symbols; functions snake_case (96%); types PascalCase (100%); median file 201 lines, max 4050.
+- py: 144 files, 2821 symbols; docstrings on 55% of symbols; functions snake_case (96%); types PascalCase (100%); median file 202 lines, max 4050.
 - js: 1 files, 35 symbols; docstrings on 100% of symbols; functions snake_case (80%); types PascalCase (40%); median file 5 lines, max 5.
 - Tests: 52 files under tests; follow the existing naming (e.g. `test_agent_friendliness.py`).
 

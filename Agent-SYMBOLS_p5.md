@@ -277,6 +277,7 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `test_skills_install_is_idempotent` | method | [`tests/test_memory.py:129`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_memory.py#L129) | `def test_skills_install_is_idempotent(self)` |
 | `test_skills_install_on_run_requires_existing_parent` | method | [`tests/test_memory.py:137`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_memory.py#L137) | `def test_skills_install_on_run_requires_existing_parent(self)` |
 | `test_skills_install_on_run_respects_flag` | method | [`tests/test_memory.py:145`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_memory.py#L145) | `def test_skills_install_on_run_respects_flag(self)` |
+| `TestMermaidEdgeBudget` | class | [`tests/test_mermaid.py:92`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L92) | `class TestMermaidEdgeBudget(TestCase)` |
 | `TestMermaidRendererContract` | class | [`tests/test_mermaid.py:7`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L7) | `class TestMermaidRendererContract(TestCase)` |
 | `setUp` | method | [`tests/test_mermaid.py:8`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L8) | `def setUp(self)` |
 | `test_class_symbol_gets_cls_style` | method | [`tests/test_mermaid.py:36`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L36) | `def test_class_symbol_gets_cls_style(self)` |
@@ -284,6 +285,7 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `test_function_symbol_gets_fn_style` | method | [`tests/test_mermaid.py:45`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L45) | `def test_function_symbol_gets_fn_style(self)` |
 | `test_handles_special_characters_in_ids` | method | [`tests/test_mermaid.py:82`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L82) | `def test_handles_special_characters_in_ids(self)` |
 | `test_limits_symbols_to_five_per_node` | method | [`tests/test_mermaid.py:72`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L72) | `def test_limits_symbols_to_five_per_node(self)` |
+| `test_mermaid_edge_budget_truncates` | method | [`tests/test_mermaid.py:95`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L95) | `def test_mermaid_edge_budget_truncates(self)` |
 | `test_renders_graph_header` | method | [`tests/test_mermaid.py:11`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L11) | `def test_renders_graph_header(self)` |
 | `test_renders_module_node` | method | [`tests/test_mermaid.py:19`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L19) | `def test_renders_module_node(self)` |
 | `test_renders_symbol_subnodes` | method | [`tests/test_mermaid.py:27`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py#L27) | `def test_renders_symbol_subnodes(self)` |
@@ -494,7 +496,5 @@ Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 | `test_authorities_l2_normalized` | method | [`tests/test_ranking.py:333`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L333) | `def test_authorities_l2_normalized(self)` |
 | `test_build_category_from_edges` | method | [`tests/test_ranking.py:214`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L214) | `def test_build_category_from_edges(self)` |
 | `test_build_category_from_edges_filters_by_node_ids` | method | [`tests/test_ranking.py:225`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L225) | `def test_build_category_from_edges_filters_by_node_ids(self)` |
-| `test_build_seeds_for_context` | method | [`tests/test_ranking.py:383`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L383) | `def test_build_seeds_for_context(self)` |
-| `test_build_seeds_for_context_no_match` | method | [`tests/test_ranking.py:392`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L392) | `def test_build_seeds_for_context_no_match(self)` |
 
 Next: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)

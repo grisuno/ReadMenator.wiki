@@ -203,35 +203,35 @@ Previous: [KB_readmenator.md](Agent-KB_readmenator)
 - Symbols:
   - `DocumentationGenerator` (class, line 36) `class DocumentationGenerator`
   - `__init__` (method, line 48) `def __init__(self, config)`
-  - `_ranking_version` (method, line 66) `def _ranking_version(self)`
-  - `_get_git_commit` (method, line 84) `def _get_git_commit()`
-  - `generate` (method, line 94) `def generate(self, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2, ranked, content_map)`
-  - `_apply_context_budget` (method, line 212) `def _apply_context_budget(self, content, nodes, edges, resolved_edges, analysis, analysis_v2, findings)`
-  - `_build_toc` (method, line 350) `def _build_toc(self, nodes, analysis, layers, findings, analysis_v2, is_truncated, ranked, extra_sections)`
-  - `_build_layers` (method, line 453) `def _build_layers(self, layers, nodes)`
-  - `_build_dashboard` (method, line 487) `def _build_dashboard(self, nodes, edges, resolved_edges)`
-  - `_build_god_nodes` (method, line 567) `def _build_god_nodes(self, analysis, ranked)`
-  - `_build_community_analysis` (method, line 595) `def _build_community_analysis(self, analysis, nodes)`
-  - `_build_surprising_connections` (method, line 628) `def _build_surprising_connections(self, analysis, nodes)`
-  - `_build_suggested_questions` (method, line 653) `def _build_suggested_questions(self, analysis)`
-  - `_build_forcegraph_section` (method, line 669) `def _build_forcegraph_section(self, nodes, edges, resolved_edges, analysis, layers, findings)`
-  - `_build_analytics_section` (method, line 706) `def _build_analytics_section(self, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2)`
-  - `_build_ranked_context` (method, line 741) `def _build_ranked_context(self, ranked)`
-  - `_build_orphans` (method, line 787) `def _build_orphans(self, nodes, analysis_v2, ranked)`
-  - `_build_query_recipes` (method, line 837) `def _build_query_recipes(self)`
-  - `_build_taint_analysis` (method, line 879) `def _build_taint_analysis(self, analysis_v2)`
-  - `_build_hotspots` (method, line 914) `def _build_hotspots(self, analysis_v2, ranked)`
-  - `_build_dataflow_analysis` (method, line 952) `def _build_dataflow_analysis(self, analysis_v2)`
-  - `_build_concept_graph` (method, line 983) `def _build_concept_graph(self, analysis_v2)`
-  - `_build_dependency_cycles` (method, line 1030) `def _build_dependency_cycles(self, analysis_v2)`
-  - `_build_change_impact` (method, line 1051) `def _build_change_impact(self, analysis_v2)`
-  - `_build_layer_violations` (method, line 1076) `def _build_layer_violations(self, analysis_v2)`
-  - `_build_suggested_rules` (method, line 1104) `def _build_suggested_rules(self, analysis_v2)`
-  - `_build_security_findings` (method, line 1129) `def _build_security_findings(self, findings)`
-  - `_build_mermaid_section` (method, line 1176) `def _build_mermaid_section(self, graph_output, is_truncated)`
-  - `_build_uml_diagram` (method, line 1199) `def _build_uml_diagram(self, nodes, edges)`
-  - `_build_cpg_block` (method, line 1225) `def _build_cpg_block(self, nodes, edges, resolved_edges, analysis)`
-  - `_build_architecture_reference` (method, line 1251) `def _build_architecture_reference(self, nodes, edges)`
+  - `_ranking_version` (method, line 68) `def _ranking_version(self)`
+  - `_get_git_commit` (method, line 86) `def _get_git_commit()`
+  - `generate` (method, line 96) `def generate(self, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2, ranked, content_map)`
+  - `_apply_context_budget` (method, line 214) `def _apply_context_budget(self, content, nodes, edges, resolved_edges, analysis, analysis_v2, findings)`
+  - `_build_toc` (method, line 352) `def _build_toc(self, nodes, analysis, layers, findings, analysis_v2, is_truncated, ranked, extra_sections)`
+  - `_build_layers` (method, line 455) `def _build_layers(self, layers, nodes)`
+  - `_build_dashboard` (method, line 489) `def _build_dashboard(self, nodes, edges, resolved_edges)`
+  - `_build_god_nodes` (method, line 569) `def _build_god_nodes(self, analysis, ranked)`
+  - `_build_community_analysis` (method, line 597) `def _build_community_analysis(self, analysis, nodes)`
+  - `_build_surprising_connections` (method, line 630) `def _build_surprising_connections(self, analysis, nodes)`
+  - `_build_suggested_questions` (method, line 655) `def _build_suggested_questions(self, analysis)`
+  - `_build_forcegraph_section` (method, line 671) `def _build_forcegraph_section(self, nodes, edges, resolved_edges, analysis, layers, findings)`
+  - `_build_analytics_section` (method, line 708) `def _build_analytics_section(self, nodes, edges, resolved_edges, analysis, layers, findings, analysis_v2)`
+  - `_build_ranked_context` (method, line 743) `def _build_ranked_context(self, ranked)`
+  - `_build_orphans` (method, line 789) `def _build_orphans(self, nodes, analysis_v2, ranked)`
+  - `_build_query_recipes` (method, line 839) `def _build_query_recipes(self)`
+  - `_build_taint_analysis` (method, line 881) `def _build_taint_analysis(self, analysis_v2)`
+  - `_build_hotspots` (method, line 916) `def _build_hotspots(self, analysis_v2, ranked)`
+  - `_build_dataflow_analysis` (method, line 954) `def _build_dataflow_analysis(self, analysis_v2)`
+  - `_build_concept_graph` (method, line 985) `def _build_concept_graph(self, analysis_v2)`
+  - `_build_dependency_cycles` (method, line 1032) `def _build_dependency_cycles(self, analysis_v2)`
+  - `_build_change_impact` (method, line 1053) `def _build_change_impact(self, analysis_v2)`
+  - `_build_layer_violations` (method, line 1078) `def _build_layer_violations(self, analysis_v2)`
+  - `_build_suggested_rules` (method, line 1106) `def _build_suggested_rules(self, analysis_v2)`
+  - `_build_security_findings` (method, line 1131) `def _build_security_findings(self, findings)`
+  - `_build_mermaid_section` (method, line 1178) `def _build_mermaid_section(self, graph_output, is_truncated)`
+  - `_build_uml_diagram` (method, line 1201) `def _build_uml_diagram(self, nodes, edges)`
+  - `_build_cpg_block` (method, line 1227) `def _build_cpg_block(self, nodes, edges, resolved_edges, analysis)`
+  - `_build_architecture_reference` (method, line 1253) `def _build_architecture_reference(self, nodes, edges)`
 - Depends on: [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_analytics.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_config.py), [`readmenator/_cpg.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_cpg.py), [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_flowcharts.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_forcegraph.py), [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py), [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_rank.py), [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_uml.py)
 - Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_pipeline.py), [`tests/test_documentation.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_documentation.py), [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_flowcharts.py)
 

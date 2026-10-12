@@ -26,10 +26,12 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_config.py), [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_graphrag.py), [`readmenator/_memory.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_memory.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py), [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_skill_installer.py)
 
 ## tests/test_mermaid.py
+- Doc: TestMermaidEdgeBudget: Contract: the structural map never exceeds Mermaid's 500-edge render limit.
 - Layer: testing
 - Language: py
 - Symbols:
   - `TestMermaidRendererContract` (class, line 7) `class TestMermaidRendererContract(TestCase)`
+  - `TestMermaidEdgeBudget` (class, line 92) `class TestMermaidEdgeBudget(TestCase)`
   - `setUp` (method, line 8) `def setUp(self)`
   - `test_renders_graph_header` (method, line 11) `def test_renders_graph_header(self)`
   - `test_renders_module_node` (method, line 19) `def test_renders_module_node(self)`
@@ -40,6 +42,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_truncation_when_over_limit` (method, line 62) `def test_truncation_when_over_limit(self)`
   - `test_limits_symbols_to_five_per_node` (method, line 72) `def test_limits_symbols_to_five_per_node(self)`
   - `test_handles_special_characters_in_ids` (method, line 82) `def test_handles_special_characters_in_ids(self)`
+  - `test_mermaid_edge_budget_truncates` (method, line 95) `def test_mermaid_edge_budget_truncates(self)`
 - Depends on: [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py)
 
 ## tests/test_models.py

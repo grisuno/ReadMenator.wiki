@@ -3,6 +3,8 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_build_seeds_for_context` | method | [`tests/test_ranking.py:383`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L383) | `def test_build_seeds_for_context(self)` |
+| `test_build_seeds_for_context_no_match` | method | [`tests/test_ranking.py:392`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L392) | `def test_build_seeds_for_context_no_match(self)` |
 | `test_build_seeds_from_query_matches_node_id` | method | [`tests/test_ranking.py:351`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L351) | `def test_build_seeds_from_query_matches_node_id(self)` |
 | `test_build_seeds_from_query_matches_symbol` | method | [`tests/test_ranking.py:363`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L363) | `def test_build_seeds_from_query_matches_symbol(self)` |
 | `test_build_seeds_from_query_no_match_returns_empty` | method | [`tests/test_ranking.py:374`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_ranking.py#L374) | `def test_build_seeds_from_query_no_match_returns_empty(self)` |

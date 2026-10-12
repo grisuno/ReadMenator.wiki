@@ -27,7 +27,7 @@ This community groups 32 file(s) rooted at `readmenator/parsers` with dominant l
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_hotspots.py) | py | testing | 11 | no |
-| [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py) | py | testing | 11 | no |
+| [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py) | py | testing | 13 | no |
 | [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_models.py) | py | testing | 11 | no |
 | [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_parsers_property.py) | py | testing | 27 | yes |
 | [`tests/test_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_rule_gen.py) | py | testing | 10 | no |
@@ -56,9 +56,9 @@ This community groups 32 file(s) rooted at `readmenator/parsers` with dominant l
 - `_record_cycle` (function, [`readmenator/_hotspots.py:125`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_hotspots.py#L125)) `def _record_cycle(start, end)`
 - `analyze_change_impact` (method, [`readmenator/_hotspots.py:155`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_hotspots.py#L155)) `def analyze_change_impact(self, nodes, resolved_edges)` - Compute change impact for every file in the project.
 - `MermaidRenderer` (class, [`readmenator/_mermaid.py:17`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L17)) `class MermaidRenderer` - Renders a knowledge graph to Mermaid JS flowchart syntax.
-- `__init__` (method, [`readmenator/_mermaid.py:26`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L26)) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, f`
-- `_sanitize_id` (method, [`readmenator/_mermaid.py:45`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L45)) `def _sanitize_id(node_id)` - Convert *node_id* to a Mermaid-safe identifier.
-- `render` (method, [`readmenator/_mermaid.py:56`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L56)) `def render(self, nodes, edges, resolved_edges, analysis)` - Produce a Mermaid flowchart string and a truncation flag.
+- `__init__` (method, [`readmenator/_mermaid.py:26`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L26)) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, f` - Initialise rendering budgets and styles.
+- `_sanitize_id` (method, [`readmenator/_mermaid.py:63`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L63)) `def _sanitize_id(node_id)` - Convert *node_id* to a Mermaid-safe identifier.
+- `render` (method, [`readmenator/_mermaid.py:74`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L74)) `def render(self, nodes, edges, resolved_edges, analysis)` - Produce a Mermaid flowchart string and a truncation flag.
 - `Symbol` (class, [`readmenator/_models.py:18`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py#L18)) `class Symbol` - A single code symbol extracted from a source file.
 - `Node` (class, [`readmenator/_models.py:37`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py#L37)) `class Node` - A file node in the knowledge graph, containing its symbols.
 - `Edge` (class, [`readmenator/_models.py:58`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py#L58)) `class Edge` - A directed relationship between two nodes in the knowledge graph.

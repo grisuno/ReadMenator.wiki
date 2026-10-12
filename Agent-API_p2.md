@@ -4,8 +4,8 @@ Previous: [API.md](Agent-API)
 ## readmenator/_mermaid.py
 Depends on: [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_models.py)
 Imported by: [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_documentation.py), [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/tests/test_mermaid.py)
-- `MermaidRenderer.__init__` (method) [`readmenator/_mermaid.py:26`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L26) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, function_style, external_style...`
-- `MermaidRenderer.render` (method) [`readmenator/_mermaid.py:56`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L56) `def render(self, nodes, edges, resolved_edges, analysis)` -- Produce a Mermaid flowchart string and a truncation flag.
+- `MermaidRenderer.__init__` (method) [`readmenator/_mermaid.py:26`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L26) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, function_style, external_style...` -- Initialise rendering budgets and styles.
+- `MermaidRenderer.render` (method) [`readmenator/_mermaid.py:74`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_mermaid.py#L74) `def render(self, nodes, edges, resolved_edges, analysis)` -- Produce a Mermaid flowchart string and a truncation flag.
 
 ## readmenator/_models.py
 Depends on: [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/ea480890c542a1027a1d6a96db023f66bb387ed4/readmenator/_category.py)
