@@ -52,11 +52,11 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_models.py) | 206.3 |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_config.py) | 200.1 |
-| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_pipeline.py) | 93.3 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_app.py) | 92.7 |
-| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/parsers/__init__.py) | 48.2 |
+| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_models.py) | 206.3 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_config.py) | 200.1 |
+| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_pipeline.py) | 93.3 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_app.py) | 92.7 |
+| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections
 
