@@ -1,15 +1,15 @@
 # Second Brain
 
-*Last synthesized: 2026-10-14 | 154 files | 7 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-14 | 154 files | 8 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 6 layers, dominant utility (83 files) across 7 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on `_models.py`, `_config.py`, `_pipeline.py`. Architecturally it is 6 layers, dominant utility (83 files) across 8 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Surprising tissue lives between readmenator: _video, readmenator/parsers, readmenator: _diagrams: 14 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between readmenator: _video, readmenator/parsers, readmenator: _agent_output: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (87% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -18,13 +18,13 @@ Open work clusters around documentation (87% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 154 |
-| Symbols | 3020 |
-| Resolved imports | 606 |
+| Symbols | 3028 |
+| Resolved imports | 611 |
 | Languages | js, py |
-| Communities | 7 |
+| Communities | 8 |
 | Doc coverage | 87% (134/154 files) |
 | Security findings | 0 |
-| Estimated read cost | ~83764 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~83897 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -39,13 +39,14 @@ readmenator query "<question>" --target ReadMenator
 
 ## Concept Wiki
 
-- [readmenator: _video (47 files, cohesion 0.43)](community_0_readmenator_video)
-- [readmenator/parsers (41 files, cohesion 0.54)](community_1_readmenator_parsers)
-- [readmenator: _diagrams (24 files, cohesion 0.39)](community_2_readmenator_diagrams)
-- [readmenator: _pipeline (18 files, cohesion 0.25)](community_3_readmenator_pipeline)
-- [readmenator: _flowcharts (12 files, cohesion 0.44)](community_4_readmenator_flowcharts)
-- [readmenator: _graphrag (9 files, cohesion 0.35)](community_5_readmenator_graphrag)
-- [orphans (3 files, cohesion 0.00)](community_6_orphans)
+- [readmenator: _video (35 files, cohesion 0.30)](community_0_readmenator_video)
+- [readmenator/parsers (35 files, cohesion 0.52)](community_1_readmenator_parsers)
+- [readmenator: _agent_output (19 files, cohesion 0.33)](community_2_readmenator_agent_output)
+- [readmenator: _graphrag (18 files, cohesion 0.32)](community_3_readmenator_graphrag)
+- [readmenator: _pipeline (17 files, cohesion 0.26)](community_4_readmenator_pipeline)
+- [readmenator: _diagrams (15 files, cohesion 0.39)](community_5_readmenator_diagrams)
+- [readmenator: _flowcharts (12 files, cohesion 0.44)](community_6_readmenator_flowcharts)
+- [orphans (3 files, cohesion 0.00)](community_7_orphans)
 
 ## God Nodes
 
@@ -59,14 +60,14 @@ readmenator query "<question>" --target ReadMenator
 
 ## Strongest Connections
 
-- 2 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 2 -> 5: depends_on (strength 0.9, EXTRACTED)
-- 2 -> 4: depends_on (strength 0.9, EXTRACTED)
-- 2 -> 3: depends_on (strength 0.9, EXTRACTED)
-- 2 -> 1: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 1: depends_on (strength 0.9, EXTRACTED)
 - 3 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 3 -> 5: depends_on (strength 0.9, EXTRACTED)
+- 3 -> 6: depends_on (strength 0.9, EXTRACTED)
 - 3 -> 1: depends_on (strength 0.9, EXTRACTED)
+- 3 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 5: depends_on (strength 0.9, EXTRACTED)
+- 2 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 2 -> 1: depends_on (strength 0.9, EXTRACTED)
 - 4 -> 0: depends_on (strength 0.9, EXTRACTED)
 - 4 -> 1: depends_on (strength 0.9, EXTRACTED)
 

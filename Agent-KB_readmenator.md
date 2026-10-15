@@ -366,7 +366,7 @@ Pages: [KB_readmenator.md](Agent-KB_readmenator), [KB_readmenator_p2.md](Agent-K
 - Doc: HTML page template for the edge bundle explorer.
 - Layer: presentation
 - Language: py
-- Imported by: [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph.py)
+- Imported by: [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph.py), [`tests/test_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_project_config.py)
 
 ## readmenator/_cache.py
 - Doc: File-content hash cache for incremental scanning and analysis caching.

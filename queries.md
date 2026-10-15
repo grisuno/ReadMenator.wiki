@@ -16,7 +16,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: How are the 47 files in 'readmenator: _video' related to each other?
+### Q: How are the 35 files in 'readmenator: _video' related to each other?
 
 - Status: unanswered
 

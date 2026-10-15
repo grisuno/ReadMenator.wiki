@@ -3,6 +3,14 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_generate_php_class_produces_valid_code` | method | [`tests/test_uml.py:394`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L394) | `def test_generate_php_class_produces_valid_code(self)` |
+| `test_generate_php_interface_produces_valid_code` | method | [`tests/test_uml.py:411`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L411) | `def test_generate_php_interface_produces_valid_code(self)` |
+| `test_generate_ruby_produces_valid_code` | method | [`tests/test_uml.py:480`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L480) | `def test_generate_ruby_produces_valid_code(self)` |
+| `test_generate_rust_struct_produces_valid_code` | method | [`tests/test_uml.py:354`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L354) | `def test_generate_rust_struct_produces_valid_code(self)` |
+| `test_generate_rust_trait_produces_valid_code` | method | [`tests/test_uml.py:370`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L370) | `def test_generate_rust_trait_produces_valid_code(self)` |
+| `test_generate_scala_produces_valid_code` | method | [`tests/test_uml.py:452`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L452) | `def test_generate_scala_produces_valid_code(self)` |
+| `test_generate_scala_trait_produces_valid_code` | method | [`tests/test_uml.py:458`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L458) | `def test_generate_scala_trait_produces_valid_code(self)` |
+| `test_generate_swift_produces_valid_code` | method | [`tests/test_uml.py:463`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L463) | `def test_generate_swift_produces_valid_code(self)` |
 | `test_generate_swift_protocol_produces_valid_code` | method | [`tests/test_uml.py:469`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L469) | `def test_generate_swift_protocol_produces_valid_code(self)` |
 | `test_render_empty_nodes_returns_empty_string` | method | [`tests/test_uml.py:23`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L23) | `def test_render_empty_nodes_returns_empty_string(self)` |
 | `test_render_multiple_classes_from_different_files` | method | [`tests/test_uml.py:62`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_uml.py#L62) | `def test_render_multiple_classes_from_different_files(self)` |

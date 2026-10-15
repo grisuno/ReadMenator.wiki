@@ -1,10 +1,10 @@
 # readmenator/parsers
 
-*Community 1 | 41 files | cohesion 0.54*
+*Community 1 | 35 files | cohesion 0.52*
 
 ## Definition
 
-This community groups 41 file(s) rooted at `readmenator/parsers` with dominant language py (cohesion 0.54). Central symbols: `AnalysisResult`, `AnalysisResultV2`, `AssemblyParser`, `CParser`, `CSharpParser`, `ChangeImpact`, `CommunityResult`, `ConceptGraph`. Core file: [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_dataflow.py) (47 symbols). Documented purpose: Procedural intra-function dataflow analysis for readmenator.  Detects classic logic bug classes without tokens, types, or control-flow graphs: use of uninitiali.
+This community groups 35 file(s) rooted at `readmenator/parsers` with dominant language py (cohesion 0.52). Central symbols: `AnalysisResult`, `AnalysisResultV2`, `AssemblyParser`, `CParser`, `CSharpParser`, `ChangeImpact`, `CommunityResult`, `ConceptGraph`. Core file: [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_parsers_property.py) (27 symbols). Documented purpose: Mermaid graph renderer with intelligent pruning.  Converts the internal Node/Edge graph into a Mermaid flowchart (string) suitable for embedding in Markdown. Ha.
 
 ## Files
 
@@ -20,77 +20,78 @@ This community groups 41 file(s) rooted at `readmenator/parsers` with dominant l
 | [`readmenator/parsers/_dart.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_dart.py) | py | utility | 2 | yes |
 | [`readmenator/parsers/_elixir.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_elixir.py) | py | utility | 2 | yes |
 
-### `tests` (11 files)
+### `tests` (8 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_dataflow.py) | py | testing | 47 | no |
-| [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_hotspots.py) | py | testing | 11 | no |
-| [`tests/test_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_layer_rules.py) | py | testing | 13 | no |
 | [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_mermaid.py) | py | testing | 13 | no |
 | [`tests/test_models.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_models.py) | py | testing | 11 | no |
 | [`tests/test_parsers_property.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_parsers_property.py) | py | testing | 27 | yes |
 | [`tests/test_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_rule_gen.py) | py | testing | 10 | no |
+| [`tests/test_sarif.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_sarif.py) | py | testing | 10 | no |
+| [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_scanner.py) | py | testing | 21 | no |
+| [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_taint.py) | py | testing | 10 | no |
 
-### `readmenator` (9 files)
+### `readmenator` (6 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py) | py | data_access | 21 | yes |
-| [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py) | py | utility | 7 | yes |
-| [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_layer_rules.py) | py | business_logic | 4 | yes |
 | [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py) | py | utility | 4 | yes |
 | [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py) | py | business_logic | 23 | yes |
 | [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_rule_gen.py) | py | business_logic | 9 | yes |
+| [`readmenator/_sarif.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_sarif.py) | py | utility | 5 | yes |
+| [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_scanner.py) | py | utility | 14 | yes |
+| [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_taint.py) | py | utility | 6 | yes |
 
-*... and 21 more files in this community.*
+*... and 15 more files in this community.*
 
 
 ## Key Symbols
 
-- `_strip_noise` (function, [`readmenator/_dataflow.py:96`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L96)) `def _strip_noise(line)` - Remove comments and string contents that confuse identifier scans.
-- `_strip_block_comments` (function, [`readmenator/_dataflow.py:107`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L107)) `def _strip_block_comments(content)` - Blank block comments while preserving newlines and line numbers.
-- `_blank` (function, [`readmenator/_dataflow.py:110`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L110)) `def _blank(match)`
-- `_strip_sizeof` (function, [`readmenator/_dataflow.py:116`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L116)) `def _strip_sizeof(line)` - Blank sizeof operands, which never evaluate their argument at runtime.
-- `DataflowAnalyzer` (class, [`readmenator/_dataflow.py:122`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L122)) `class DataflowAnalyzer` - Regex-based intra-function dataflow checker over scanned content.
-- `__init__` (method, [`readmenator/_dataflow.py:125`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L125)) `def __init__(self, config)` - Store configuration for enable flag and issue caps.
-- `analyze` (method, [`readmenator/_dataflow.py:129`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L129)) `def analyze(self, nodes, content_map)` - Check every function body span and return capped issues.
-- `_brace_depths` (method, [`readmenator/_dataflow.py:153`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L153)) `def _brace_depths(lines)` - Return the brace depth before each line of noise-stripped code.
-- `_function_spans` (method, [`readmenator/_dataflow.py:164`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L164)) `def _function_spans(self, node, total_lines, depths)` - Return (name, start_idx, end_idx) spans for function symbols.
-- `_analyze_function` (method, [`readmenator/_dataflow.py:191`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L191)) `def _analyze_function(self, file_id, func, lines, start, end)` - Run def-use checks over one function body span.
-- `_scan_reads` (method, [`readmenator/_dataflow.py:403`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L403)) `def _scan_reads(text, lineno, reads, assigned, declared_names)` - Record identifier reads and address-takes inside an expression.
-- `_scan_inline_aliases` (method, [`readmenator/_dataflow.py:427`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L427)) `def _scan_inline_aliases(line, lineno, arrays, derived_alias, deriv_reads)` - Discover pointer-from-array aliases in mid-line statements.
-- `_scan_out_params` (method, [`readmenator/_dataflow.py:450`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L450)) `def _scan_out_params(line, lineno, assigned)` - Treat known filler/scan call arguments as assignments.
-- `_scan_array_args` (method, [`readmenator/_dataflow.py:461`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L461)) `def _scan_array_args(line, lineno, arrays, assigned)` - Treat arrays passed to non-readonly calls as assignments.
-- `_params_of` (method, [`readmenator/_dataflow.py:474`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L474)) `def _params_of(signature_line)` - Extract parameter names from a function signature line.
-- `_track_call_continuation` (method, [`readmenator/_dataflow.py:494`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L494)) `def _track_call_continuation(line, call_open, paren_balance)` - Track whether the next line continues an unclosed call.
-- `_mentions_param` (method, [`readmenator/_dataflow.py:513`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L513)) `def _mentions_param(text, params)` - Return True when an expression mentions a function parameter.
-- `_is_member` (method, [`readmenator/_dataflow.py:521`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L521)) `def _is_member(line, pos)` - Return True when the identifier at pos is a struct member access.
-- `_member_base` (method, [`readmenator/_dataflow.py:527`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L527)) `def _member_base(line, pos)` - Return the base identifier of a member access chain.
-- `_is_prototype` (method, [`readmenator/_dataflow.py:535`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L535)) `def _is_prototype(line)` - Return True for declaration lines that are actually prototypes.
-- `_null_checked` (method, [`readmenator/_dataflow.py:540`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py#L540)) `def _null_checked(body_text, name)` - Return True when body contains a NULL/boolean check for name.
-- `HotspotAnalyzer` (class, [`readmenator/_hotspots.py:22`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L22)) `class HotspotAnalyzer` - Hotspot detection, cycle analysis, and change impact analysis.
-- `__init__` (method, [`readmenator/_hotspots.py:31`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L31)) `def __init__(self, config)`
-- `analyze_hotspots` (method, [`readmenator/_hotspots.py:34`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L34)) `def analyze_hotspots(self, nodes, edges, resolved_edges)` - Rank files by combined complexity and centrality scores.
-- `detect_cycles` (method, [`readmenator/_hotspots.py:90`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L90)) `def detect_cycles(self, nodes, resolved_edges)` - Detect cycles in the resolved import graph using DFS.
-- `_dfs_visit` (function, [`readmenator/_hotspots.py:114`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L114)) `def _dfs_visit(current)`
-- `_record_cycle` (function, [`readmenator/_hotspots.py:125`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L125)) `def _record_cycle(start, end)`
-- `analyze_change_impact` (method, [`readmenator/_hotspots.py:155`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py#L155)) `def analyze_change_impact(self, nodes, resolved_edges)` - Compute change impact for every file in the project.
-- `LayerRuleEngine` (class, [`readmenator/_layer_rules.py:11`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_layer_rules.py#L11)) `class LayerRuleEngine` - Architectural layer violation detection engine.
-- `__init__` (method, [`readmenator/_layer_rules.py:36`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_layer_rules.py#L36)) `def __init__(self, config)`
+- `MermaidRenderer` (class, [`readmenator/_mermaid.py:17`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py#L17)) `class MermaidRenderer` - Renders a knowledge graph to Mermaid JS flowchart syntax.
+- `__init__` (method, [`readmenator/_mermaid.py:26`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py#L26)) `def __init__(self, max_nodes, max_symbols_per_file, module_style, class_style, f` - Initialise rendering budgets and styles.
+- `_sanitize_id` (method, [`readmenator/_mermaid.py:75`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py#L75)) `def _sanitize_id(node_id)` - Convert *node_id* to a Mermaid-safe identifier.
+- `render` (method, [`readmenator/_mermaid.py:86`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py#L86)) `def render(self, nodes, edges, resolved_edges, analysis)` - Produce a Mermaid flowchart string and a truncation flag.
+- `Symbol` (class, [`readmenator/_models.py:18`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L18)) `class Symbol` - A single code symbol extracted from a source file.
+- `Node` (class, [`readmenator/_models.py:37`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L37)) `class Node` - A file node in the knowledge graph, containing its symbols.
+- `Edge` (class, [`readmenator/_models.py:58`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L58)) `class Edge` - A directed relationship between two nodes in the knowledge graph.
+- `SecurityFinding` (class, [`readmenator/_models.py:77`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L77)) `class SecurityFinding` - A security-relevant pattern detected in a source file.
+- `pluralize_symbol_kind` (function, [`readmenator/_models.py:101`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L101)) `def pluralize_symbol_kind(kind, plural_map)` - Return the plural form of *kind* according to *plural_map*.
+- `CommunityResult` (class, [`readmenator/_models.py:111`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L111)) `class CommunityResult` - Result of community detection on the import graph.
+- `AnalysisResult` (class, [`readmenator/_models.py:130`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L130)) `class AnalysisResult` - Complete graph analysis output.
+- `TaintPath` (class, [`readmenator/_models.py:151`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L151)) `class TaintPath` - A taint propagation path from source to sink through the import graph.
+- `TaintAnalysisResult` (class, [`readmenator/_models.py:172`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L172)) `class TaintAnalysisResult` - Complete taint propagation analysis output.
+- `DependencyCycle` (class, [`readmenator/_models.py:187`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L187)) `class DependencyCycle` - A cycle detected in the resolved import graph.
+- `ChangeImpact` (class, [`readmenator/_models.py:200`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L200)) `class ChangeImpact` - Change impact analysis for a single file.
+- `HotspotResult` (class, [`readmenator/_models.py:217`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L217)) `class HotspotResult` - A hotspot file combining complexity and centrality metrics.
+- `SuggestedRule` (class, [`readmenator/_models.py:238`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L238)) `class SuggestedRule` - A suggested linting/security rule derived from code patterns.
+- `LayerViolation` (class, [`readmenator/_models.py:263`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L263)) `class LayerViolation` - A detected architectural layer violation.
+- `AnalysisResultV2` (class, [`readmenator/_models.py:284`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L284)) `class AnalysisResultV2` - Extended analysis result combining all new analysis modules.
+- `DataflowIssue` (class, [`readmenator/_models.py:309`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L309)) `class DataflowIssue` - A procedural intra-function dataflow finding.
+- `LinterViolation` (class, [`readmenator/_models.py:332`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L332)) `class LinterViolation` - A violation detected by the architecture linter.
+- `DeadCodeReport` (class, [`readmenator/_models.py:349`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L349)) `class DeadCodeReport` - A dead code symbol identified by the stripper.
+- `RefactoringAction` (class, [`readmenator/_models.py:366`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L366)) `class RefactoringAction` - A single refactoring action within a plan.
+- `RefactoringPlan` (class, [`readmenator/_models.py:387`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L387)) `class RefactoringPlan` - A complete refactoring plan for a monolithic file.
+- `ConceptNode` (class, [`readmenator/_models.py:404`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L404)) `class ConceptNode` - A semantic noun node in the concept graph.
+- `ConceptRelation` (class, [`readmenator/_models.py:421`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L421)) `class ConceptRelation` - A verb edge between two concept noun nodes.
+- `ConceptGraph` (class, [`readmenator/_models.py:442`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py#L442)) `class ConceptGraph` - Deterministic semantic layer over the structural graph.
+- `RuleGenerator` (class, [`readmenator/_rule_gen.py:14`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_rule_gen.py#L14)) `class RuleGenerator` - Generates suggested linting and security rules from code patterns.
+- `__init__` (method, [`readmenator/_rule_gen.py:90`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_rule_gen.py#L90)) `def __init__(self, config)`
+- `generate` (method, [`readmenator/_rule_gen.py:94`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_rule_gen.py#L94)) `def generate(self, nodes, content_map)` - Generate suggested rules by scanning code patterns.
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 109
-- Cross-boundary resolved imports (EXTRACTED): 103
+- Internal resolved imports (EXTRACTED): 98
+- Cross-boundary resolved imports (EXTRACTED): 102
 
 ## Connections
 
-- [EXTRACTED] depends_on community 2 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_models.py.
-- [EXTRACTED] depends_on community 0 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_models.py.
-- [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_analytics.py imports readmenator/_models.py.
-- [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_apidocs.py imports readmenator/_models.py.
-- [EXTRACTED] depends_on community 5 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_graphrag.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 2 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_analytics.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 6 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_apidocs.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 0 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_app.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 5 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_diagrams.py imports readmenator/_models.py.
 
 ## Risks
 
@@ -100,15 +101,12 @@ This community groups 41 file(s) rooted at `readmenator/parsers` with dominant l
 
 ## Open Questions
 
-- Why do 9 file(s) lack file-level docs (e.g. [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_dataflow.py))? What purpose do they serve?
+- Why do 6 file(s) lack file-level docs (e.g. [`tests/test_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_mermaid.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator/parsers changed?
-- Should readmenator/parsers be split, given cohesion 0.54?
+- Should readmenator/parsers be split, given cohesion 0.52?
 
 ## Sources
 
-- [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_dataflow.py)
-- [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_hotspots.py)
-- [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_layer_rules.py)
 - [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_mermaid.py)
 - [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py)
 - [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_rule_gen.py)
@@ -126,4 +124,7 @@ This community groups 41 file(s) rooted at `readmenator/parsers` with dominant l
 - [`readmenator/parsers/_go.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_go.py)
 - [`readmenator/parsers/_java.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_java.py)
 - [`readmenator/parsers/_javascript.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_javascript.py)
-- *... and 21 more*
+- [`readmenator/parsers/_kotlin.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_kotlin.py)
+- [`readmenator/parsers/_lua.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_lua.py)
+- [`readmenator/parsers/_nim.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/parsers/_nim.py)
+- *... and 15 more*

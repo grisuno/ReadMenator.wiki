@@ -302,6 +302,7 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
 - Language: py
 - Symbols:
   - `TestProjectConfigContract` (class, line 25) `class TestProjectConfigContract(TestCase)`
+  - `TestViewerModalBehavior` (class, line 280) `class TestViewerModalBehavior(TestCase)`
   - `test_template_parses_back_to_defaults` (method, line 26) `def test_template_parses_back_to_defaults(self)`
   - `test_toml_map_covers_deliverables` (method, line 36) `def test_toml_map_covers_deliverables(self)`
   - `test_ensure_creates_but_never_overwrites` (method, line 45) `def test_ensure_creates_but_never_overwrites(self)`
@@ -326,7 +327,14 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_readme_injector_rst_underline_matches_heading` (method, line 234) `def test_readme_injector_rst_underline_matches_heading(self)`
   - `test_agent_injector_message_overrides` (method, line 246) `def test_agent_injector_message_overrides(self)`
   - `test_folder_readme_notice_override` (method, line 265) `def test_folder_readme_notice_override(self)`
-- Depends on: [`readmenator/_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_agent_injector.py), [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_diagrams.py), [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowpage.py), [`readmenator/_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_folder_readme.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph.py), [`readmenator/_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_project_config.py), [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_readme_injector.py), [`readmenator/_viewer_ui.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_viewer_ui.py)
+  - `test_gallery_config_button_matches_theme_style` (method, line 281) `def test_gallery_config_button_matches_theme_style(self)`
+  - `test_modal_applies_only_dirty_keys_with_honest_status` (method, line 286) `def test_modal_applies_only_dirty_keys_with_honest_status(self)`
+  - `test_modal_reset_asks_for_confirmation` (method, line 293) `def test_modal_reset_asks_for_confirmation(self)`
+  - `test_forcegraph_hook_maps_modal_keys_and_busts_ink_cache` (method, line 298) `def test_forcegraph_hook_maps_modal_keys_and_busts_ink_cache(self)`
+  - `test_bundlegraph_hook_rebuilds_labels_and_busts_ink` (method, line 311) `def test_bundlegraph_hook_rebuilds_labels_and_busts_ink(self)`
+  - `test_flows_hook_uses_global_draw` (method, line 317) `def test_flows_hook_uses_global_draw(self)`
+  - `test_toml_viewer_keys_reach_embedded_settings` (method, line 323) `def test_toml_viewer_keys_reach_embedded_settings(self)`
+- Depends on: [`readmenator/_agent_injector.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_agent_injector.py), [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph.py), [`readmenator/_bundlegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph_page.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_diagrams.py), [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowpage.py), [`readmenator/_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_folder_readme.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph.py), [`readmenator/_forcegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph_page.py), [`readmenator/_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_project_config.py), [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_readme_injector.py), [`readmenator/_viewer_ui.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_viewer_ui.py)
 
 ## tests/test_query.py
 - Layer: testing
@@ -465,30 +473,6 @@ Previous: [KB_tests_p2.md](Agent-KB_tests_p2)
   - `test_inject_lists_all_artifacts` (method, line 168) `def test_inject_lists_all_artifacts(self)`
   - `test_inject_repairs_partial_anchor` (method, line 181) `def test_inject_repairs_partial_anchor(self)`
 - Depends on: [`readmenator/_readme_injector.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_readme_injector.py)
-
-## tests/test_refactorizer.py
-- Doc: Contract tests for the MonolithRefactorizer.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestMonolithRefactorizerContract` (class, line 18) `class TestMonolithRefactorizerContract(TestCase)`
-  - `setUp` (method, line 21) `def setUp(self)`
-  - `_make_symbol` (method, line 25) `def _make_symbol(self, name, kind, line)`
-  - `_make_node` (method, line 28) `def _make_node(self, nid, symbols)`
-  - `_make_edge` (method, line 37) `def _make_edge(self, src, tgt)`
-  - `test_analyze_empty_graph_returns_empty` (method, line 40) `def test_analyze_empty_graph_returns_empty(self)`
-  - `test_analyze_ignores_small_files` (method, line 44) `def test_analyze_ignores_small_files(self)`
-  - `test_analyze_detects_large_file` (method, line 50) `def test_analyze_detects_large_file(self)`
-  - `test_analyze_generates_extract_class_for_multiple_classes` (method, line 59) `def test_analyze_generates_extract_class_for_multiple_classes(self)`
-  - `test_analyze_generates_extract_function_for_multiple_functions` (method, line 74) `def test_analyze_generates_extract_function_for_multiple_functions(self)`
-  - `test_analyze_splits_file_with_many_symbols` (method, line 89) `def test_analyze_splits_file_with_many_symbols(self)`
-  - `test_analyze_estimates_impact_from_resolved_edges` (method, line 97) `def test_analyze_estimates_impact_from_resolved_edges(self)`
-  - `test_generate_script_contains_shebang` (method, line 109) `def test_generate_script_contains_shebang(self)`
-  - `test_generate_script_contains_set_e` (method, line 129) `def test_generate_script_contains_set_e(self)`
-  - `test_generate_script_contains_sed_commands` (method, line 140) `def test_generate_script_contains_sed_commands(self)`
-  - `test_analyze_sorted_by_line_count` (method, line 160) `def test_analyze_sorted_by_line_count(self)`
-  - `test_analyze_respects_max_files_limit` (method, line 173) `def test_analyze_respects_max_files_limit(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py), [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_refactorizer.py)
 
 
 Next: [KB_tests_p4.md](Agent-KB_tests_p4)

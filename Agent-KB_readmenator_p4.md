@@ -481,13 +481,13 @@ Previous: [KB_readmenator_p3.md](Agent-KB_readmenator_p3)
 - Layer: presentation
 - Language: py
 - Symbols:
-  - `viewer_json` (function, line 252) `def viewer_json(config)`
-  - `branding_style` (function, line 298) `def branding_style(config)`
-  - `home_anchor` (function, line 313) `def home_anchor(config)`
-  - `project_links` (function, line 336) `def project_links(config)`
-  - `modal_html` (function, line 360) `def modal_html()`
-  - `modal_script` (function, line 383) `def modal_script(config)`
-  - `config_button` (function, line 399) `def config_button(button_id, extra_class)`
+  - `viewer_json` (function, line 272) `def viewer_json(config)`
+  - `branding_style` (function, line 318) `def branding_style(config)`
+  - `home_anchor` (function, line 333) `def home_anchor(config)`
+  - `project_links` (function, line 356) `def project_links(config)`
+  - `modal_html` (function, line 380) `def modal_html()`
+  - `modal_script` (function, line 403) `def modal_script(config)`
+  - `config_button_markup` (function, line 419) `def config_button_markup()`
 - Depends on: [`readmenator/_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_project_config.py)
 - Imported by: [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_bundlegraph.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_diagrams.py), [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowpage.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph.py), [`tests/test_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_project_config.py)
 

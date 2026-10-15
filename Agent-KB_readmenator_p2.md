@@ -79,7 +79,7 @@ Previous: [KB_readmenator.md](Agent-KB_readmenator)
   - `SystemMapBuilder` (class, line 456) `class SystemMapBuilder`
   - `InteractiveMapRenderer` (class, line 1522) `class InteractiveMapRenderer`
   - `VisNetworkRenderer` (class, line 2233) `class VisNetworkRenderer`
-  - `DocsSitePublisher` (class, line 3224) `class DocsSitePublisher`
+  - `DocsSitePublisher` (class, line 3225) `class DocsSitePublisher`
   - `__init__` (method, line 235) `def __init__(self, config)`
   - `_effective_canvas` (method, line 243) `def _effective_canvas(self, system_map)`
   - `validate` (method, line 264) `def validate(self, system_map)`
@@ -131,36 +131,36 @@ Previous: [KB_readmenator.md](Agent-KB_readmenator)
   - `write` (method, line 2375) `def write(self, system_map, output_path)`
   - `_tooltip` (method, line 2392) `def _tooltip(self, node)`
   - `_template` (method, line 2423) `def _template(self)`
-  - `__init__` (method, line 3241) `def __init__(self, config)`
-  - `description_for` (method, line 3251) `def description_for(self, kind)`
-  - `publish` (method, line 3265) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries, extra_cards)`
-  - `collect_doc_sources` (method, line 3359) `def collect_doc_sources(self, project_root)`
-  - `publish_assets` (method, line 3385) `def publish_assets(self, project_root, output_dir)`
-  - `_render_poster` (method, line 3454) `def _render_poster(self, video, site_root)`
-  - `_doc_title` (method, line 3492) `def _doc_title(text)`
-  - `_doc_preview` (method, line 3501) `def _doc_preview(self, text)`
-  - `_prune_stale_docs` (method, line 3537) `def _prune_stale_docs(docs_root, keep)`
-  - `render_llms_txt` (method, line 3554) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
-  - `render_index` (method, line 3633) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries, poster_rel, extra_cards)`
-  - `_brand_block` (method, line 3711) `def _brand_block(self)`
-  - `_project_pills` (method, line 3738) `def _project_pills(self)`
-  - `_footer` (method, line 3767) `def _footer(self)`
-  - `_stat_tiles` (method, line 3815) `def _stat_tiles(self, stats)`
-  - `_start_here` (method, line 3835) `def _start_here(self, entries, video_rel)`
-  - `_video_section` (method, line 3875) `def _video_section(self, video_rel, poster_rel)`
-  - `_doc_group` (method, line 3902) `def _doc_group(self, name)`
-  - `_docs_section` (method, line 3914) `def _docs_section(self, doc_entries)`
-  - `_href_prefix` (method, line 3996) `def _href_prefix(self)`
-  - `_viewer_modal` (method, line 4007) `def _viewer_modal(self)`
-  - `_viewer_script` (method, line 4013) `def _viewer_script(self)`
+  - `__init__` (method, line 3242) `def __init__(self, config)`
+  - `description_for` (method, line 3252) `def description_for(self, kind)`
+  - `publish` (method, line 3266) `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries, extra_cards)`
+  - `collect_doc_sources` (method, line 3360) `def collect_doc_sources(self, project_root)`
+  - `publish_assets` (method, line 3386) `def publish_assets(self, project_root, output_dir)`
+  - `_render_poster` (method, line 3455) `def _render_poster(self, video, site_root)`
+  - `_doc_title` (method, line 3493) `def _doc_title(text)`
+  - `_doc_preview` (method, line 3502) `def _doc_preview(self, text)`
+  - `_prune_stale_docs` (method, line 3538) `def _prune_stale_docs(docs_root, keep)`
+  - `render_llms_txt` (method, line 3555) `def render_llms_txt(self, project_name, maps, stats, href_prefix, doc_entries)`
+  - `render_index` (method, line 3634) `def render_index(self, project_name, maps, stats, href_prefix, video_rel, doc_entries, poster_rel, extra_cards)`
+  - `_brand_block` (method, line 3712) `def _brand_block(self)`
+  - `_project_pills` (method, line 3739) `def _project_pills(self)`
+  - `_footer` (method, line 3768) `def _footer(self)`
+  - `_stat_tiles` (method, line 3816) `def _stat_tiles(self, stats)`
+  - `_start_here` (method, line 3836) `def _start_here(self, entries, video_rel)`
+  - `_video_section` (method, line 3876) `def _video_section(self, video_rel, poster_rel)`
+  - `_doc_group` (method, line 3903) `def _doc_group(self, name)`
+  - `_docs_section` (method, line 3915) `def _docs_section(self, doc_entries)`
+  - `_href_prefix` (method, line 3997) `def _href_prefix(self)`
+  - `_viewer_modal` (method, line 4008) `def _viewer_modal(self)`
+  - `_viewer_script` (method, line 4014) `def _viewer_script(self)`
   - `_viewer_css` (method, line 4027) `def _viewer_css(self)`
   - `_glyph` (method, line 4053) `def _glyph(self, kind)`
   - `_card` (method, line 4071) `def _card(self, kind, system_map, href_prefix)`
   - `_extra_card` (method, line 4112) `def _extra_card(self, entry)`
   - `_stats_line` (method, line 4143) `def _stats_line(self, stats)`
   - `_escape` (method, line 4157) `def _escape(self, value)`
-  - `order` (function, line 3605) `def order(entry)`
-  - `doc_order` (function, line 3940) `def doc_order(base)`
+  - `order` (function, line 3606) `def order(entry)`
+  - `doc_order` (function, line 3941) `def doc_order(base)`
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_config.py), [`readmenator/_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_folder_readme.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_htmlpack.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_models.py), [`readmenator/_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_project_config.py), [`readmenator/_viewer_ui.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_viewer_ui.py)
 - Imported by: [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/__init__.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_pipeline.py), [`tests/test_agent_friendliness.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_agent_friendliness.py), [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_components.py), [`tests/test_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_diagrams.py), [`tests/test_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_folder_readme.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_interactive_graph.py), [`tests/test_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_project_config.py)
 
@@ -476,7 +476,7 @@ Previous: [KB_readmenator.md](Agent-KB_readmenator)
 - Doc: HTML page template for the force-graph explorer.
 - Layer: presentation
 - Language: py
-- Imported by: [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph.py), [`tests/test_layout_quality.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_layout_quality.py)
+- Imported by: [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_forcegraph.py), [`tests/test_layout_quality.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_layout_quality.py), [`tests/test_project_config.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_project_config.py)
 
 
 Next: [KB_readmenator_p3.md](Agent-KB_readmenator_p3)
