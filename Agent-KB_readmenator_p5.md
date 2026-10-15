@@ -11,8 +11,8 @@ Previous: [KB_readmenator_p4.md](Agent-KB_readmenator_p4)
   - `_compute_snapshot` (method, line 51) `def _compute_snapshot(self)`
   - `start` (method, line 80) `def start(self)`
   - `stop` (method, line 97) `def stop(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_config.py)
-- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_app.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_config.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_app.py)
 
 ## readmenator/_wiki.py
 - Doc: Deterministic agent wiki generator for readmenator.
@@ -51,8 +51,8 @@ Previous: [KB_readmenator_p4.md](Agent-KB_readmenator_p4)
   - `_estimate_tokens` (method, line 1033) `def _estimate_tokens(self, nodes, connections)`
   - `_write` (method, line 1044) `def _write(path, content)`
   - `dominant` (function, line 428) `def dominant(ids, key)`
-- Depends on: [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_analyzer.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_models.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_purpose.py), [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_security.py)
-- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_pipeline.py), [`tests/test_wiki.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/tests/test_wiki.py)
+- Depends on: [`readmenator/_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_analyzer.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_models.py), [`readmenator/_purpose.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_purpose.py), [`readmenator/_security.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_security.py)
+- Imported by: [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_pipeline.py), [`tests/test_wiki.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/tests/test_wiki.py)
 
 ## readmenator/_yaralite.py
 - Doc: Zero-dependency YARA-lite rule parser and runner.
@@ -79,5 +79,5 @@ Previous: [KB_readmenator_p4.md](Agent-KB_readmenator_p4)
   - `tier` (method, line 42) `def tier(self)`
   - `replace_group` (function, line 270) `def replace_group(match)`
   - `replace_identifier` (function, line 292) `def replace_identifier(match)`
-- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/_app.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/tests/test_interactive_graph.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/_app.py), [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/tests/test_interactive_graph.py)
 

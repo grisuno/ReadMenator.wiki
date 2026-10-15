@@ -1,10 +1,17 @@
 # Subsystem: root
 
+## deploy.sh
+- Doc: one-liner deploy via deploynator (generic per-repo script).
+- Layer: utility
+- Language: sh
+- Symbols:
+  - `ensure_pkg` (function, line 22)
+
 ## readmenator.py
 - Doc: Launcher shim that runs the readmenator CLI from a source checkout.
 - Layer: utility
 - Language: py
-- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/2ac6fa683a55725456f087eaf986ebc709f0f0dd/readmenator/__main__.py)
+- Depends on: [`readmenator/__main__.py`](https://github.com/grisuno/ReadMenator/blob/b1c817ed3492ac31e54ca1c1ffb2e4ce3e517bc9/readmenator/__main__.py)
 
 ## readmenator_orchestrator.py
 - Doc: test_rebuild_command_includes_full_concept_layer: The orchestrator must force a full rebuild...
