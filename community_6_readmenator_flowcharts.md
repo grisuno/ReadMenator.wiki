@@ -4,57 +4,57 @@
 
 ## Definition
 
-This community groups 12 file(s) rooted at `readmenator` with dominant language py (cohesion 0.44). Central symbols: `ApiDocsWriter`, `ApiEntity`, `ApiLinker`, `ApiMarkdownRenderer`, `ApiParam`, `ApiReference`, `ApiReferenceBuilder`, `ArchitectureDiagramBuilder`. Core file: [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowcharts.py) (54 symbols). Documented purpose: Deterministic API reference model: extraction, cross-references, coverage.  Builds a Sphinx / Doxygen style API reference from the scanned graph with zero token.
+This community groups 12 file(s) rooted at `readmenator` with dominant language py (cohesion 0.44). Central symbols: `ApiDocsWriter`, `ApiEntity`, `ApiLinker`, `ApiMarkdownRenderer`, `ApiParam`, `ApiReference`, `ApiReferenceBuilder`, `ArchitectureDiagramBuilder`. Core file: [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowcharts.py) (54 symbols). Documented purpose: Deterministic API reference model: extraction, cross-references, coverage.  Builds a Sphinx / Doxygen style API reference from the scanned graph with zero token.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py) | py | utility | 52 | yes |
-| [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_page.py) | py | presentation | 2 | yes |
-| [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_render.py) | py | presentation | 45 | yes |
-| [`readmenator/_docstrings.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_docstrings.py) | py | utility | 30 | yes |
-| [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowcharts.py) | py | utility | 54 | yes |
-| [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowlayout.py) | py | utility | 11 | yes |
-| [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowpage.py) | py | utility | 3 | yes |
-| [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_pytypes.py) | py | utility | 16 | yes |
-| [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_symindex.py) | py | utility | 22 | yes |
-| [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_apidocs.py) | py | testing | 48 | yes |
-| [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_flowcharts.py) | py | testing | 35 | yes |
-| [`tests/test_symindex.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_symindex.py) | py | testing | 10 | yes |
+| [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py) | py | utility | 52 | yes |
+| [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_page.py) | py | presentation | 2 | yes |
+| [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_render.py) | py | presentation | 45 | yes |
+| [`readmenator/_docstrings.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_docstrings.py) | py | utility | 30 | yes |
+| [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowcharts.py) | py | utility | 54 | yes |
+| [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowlayout.py) | py | utility | 11 | yes |
+| [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowpage.py) | py | utility | 3 | yes |
+| [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_pytypes.py) | py | utility | 16 | yes |
+| [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_symindex.py) | py | utility | 22 | yes |
+| [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_apidocs.py) | py | testing | 48 | yes |
+| [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_flowcharts.py) | py | testing | 35 | yes |
+| [`tests/test_symindex.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_symindex.py) | py | testing | 10 | yes |
 
 ## Key Symbols
 
-- `ApiParam` (class, [`readmenator/_apidocs.py:76`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L76)) `class ApiParam` - One parameter of a callable signature.
-- `to_dict` (method, [`readmenator/_apidocs.py:91`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L91)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
-- `ApiEntity` (class, [`readmenator/_apidocs.py:98`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L98)) `class ApiEntity` - One documented API element (module, type, callable, or data member).
-- `is_documented` (method, [`readmenator/_apidocs.py:156`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L156)) `def is_documented(self)` - Return True when any documentation text was found.
-- `to_dict` (method, [`readmenator/_apidocs.py:160`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L160)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
-- `DocWarning` (class, [`readmenator/_apidocs.py:180`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L180)) `class DocWarning` - One documentation quality warning.
-- `to_dict` (method, [`readmenator/_apidocs.py:197`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L197)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
-- `ApiReference` (class, [`readmenator/_apidocs.py:204`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L204)) `class ApiReference` - Complete API reference for one project.
-- `children` (method, [`readmenator/_apidocs.py:221`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L221)) `def children(self, uid, kinds)` - Return direct members of *uid*, optionally filtered by kind, in source order.
-- `to_dict` (method, [`readmenator/_apidocs.py:232`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L232)) `def to_dict(self, schema_version)` - Serialise the whole reference for ``api.json``.
-- `_unparse` (function, [`readmenator/_apidocs.py:244`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L244)) `def _unparse(node)` - Return the source text of an AST node ("" for None).
-- `_PythonExtractor` (class, [`readmenator/_apidocs.py:254`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L254)) `class _PythonExtractor` - Extracts Python API entities with the native ``ast`` module.
-- `__init__` (method, [`readmenator/_apidocs.py:257`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L257)) `def __init__(self, file_id, language, include_private)` - Initialise for one file.
-- `extract` (method, [`readmenator/_apidocs.py:272`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L272)) `def extract(self, content)` - Parse *content*; return False when it is not valid Python.
-- `_read_all` (method, [`readmenator/_apidocs.py:286`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L286)) `def _read_all(tree)` - Return the names listed in a literal module ``__all__``.
-- `_visibility` (method, [`readmenator/_apidocs.py:305`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L305)) `def _visibility(self, name, parent_uid)` - Classify *name* as public, protected, or private.
-- `_keep` (method, [`readmenator/_apidocs.py:317`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L317)) `def _keep(self, name, visibility, documented)` - Return True when the entity belongs in the reference.
-- `_walk_body` (method, [`readmenator/_apidocs.py:325`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L325)) `def _walk_body(self, body, parent_uid, prefix)` - Extract entities from one statement list; return member uids.
-- `_class` (method, [`readmenator/_apidocs.py:344`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L344)) `def _class(self, node, parent_uid, prefix)` - Extract one class and its members.
-- `_params` (method, [`readmenator/_apidocs.py:391`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L391)) `def _params(self, args, drop_receiver)` - Convert ``ast.arguments`` into ordered ApiParam records.
-- `_render_params` (method, [`readmenator/_apidocs.py:410`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L410)) `def _render_params(params, args, receiver)` - Render a parameter list including ``/`` and ``*`` separators.
-- `_body_facts` (method, [`readmenator/_apidocs.py:432`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L432)) `def _body_facts(node)` - Return (raised exception names, returns a value, is generator).
-- `_function` (method, [`readmenator/_apidocs.py:455`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L455)) `def _function(self, node, parent_uid, prefix, in_class)` - Extract one function, method, property, or constructor.
-- `_data` (method, [`readmenator/_apidocs.py:513`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L513)) `def _data(self, stmt, body, pos, parent_uid, prefix, in_class)` - Extract a module constant or class attribute.
-- `_matching_close` (function, [`readmenator/_apidocs.py:564`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L564)) `def _matching_close(lines, start, scan_limit)` - Return the zero-based line closing the first ``{`` at or after *start*.
-- `_indent_end` (function, [`readmenator/_apidocs.py:620`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L620)) `def _indent_end(lines, start)` - Return the zero-based last line of an indentation block opened at *start*.
-- `_split_top_level` (function, [`readmenator/_apidocs.py:639`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L639)) `def _split_top_level(text, sep)` - Split *text* on *sep* outside brackets and strings.
-- `_param_span` (function, [`readmenator/_apidocs.py:668`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L668)) `def _param_span(signature, name)` - Return the (open, close) indexes of the parameter list after *name*.
-- `parse_signature_params` (function, [`readmenator/_apidocs.py:685`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L685)) `def parse_signature_params(signature, name, language)` - Split a non-Python signature into parameters and a return type.
-- `is_vendored_path` (function, [`readmenator/_apidocs.py:759`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py#L759)) `def is_vendored_path(file_id, config)` - Return True for minified bundles and files under vendored third-party trees.
+- `ApiParam` (class, [`readmenator/_apidocs.py:76`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L76)) `class ApiParam` - One parameter of a callable signature.
+- `to_dict` (method, [`readmenator/_apidocs.py:91`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L91)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
+- `ApiEntity` (class, [`readmenator/_apidocs.py:98`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L98)) `class ApiEntity` - One documented API element (module, type, callable, or data member).
+- `is_documented` (method, [`readmenator/_apidocs.py:156`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L156)) `def is_documented(self)` - Return True when any documentation text was found.
+- `to_dict` (method, [`readmenator/_apidocs.py:160`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L160)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
+- `DocWarning` (class, [`readmenator/_apidocs.py:180`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L180)) `class DocWarning` - One documentation quality warning.
+- `to_dict` (method, [`readmenator/_apidocs.py:197`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L197)) `def to_dict(self)` - Serialise to a plain dict for JSON output.
+- `ApiReference` (class, [`readmenator/_apidocs.py:204`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L204)) `class ApiReference` - Complete API reference for one project.
+- `children` (method, [`readmenator/_apidocs.py:221`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L221)) `def children(self, uid, kinds)` - Return direct members of *uid*, optionally filtered by kind, in source order.
+- `to_dict` (method, [`readmenator/_apidocs.py:232`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L232)) `def to_dict(self, schema_version)` - Serialise the whole reference for ``api.json``.
+- `_unparse` (function, [`readmenator/_apidocs.py:244`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L244)) `def _unparse(node)` - Return the source text of an AST node ("" for None).
+- `_PythonExtractor` (class, [`readmenator/_apidocs.py:254`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L254)) `class _PythonExtractor` - Extracts Python API entities with the native ``ast`` module.
+- `__init__` (method, [`readmenator/_apidocs.py:257`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L257)) `def __init__(self, file_id, language, include_private)` - Initialise for one file.
+- `extract` (method, [`readmenator/_apidocs.py:272`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L272)) `def extract(self, content)` - Parse *content*; return False when it is not valid Python.
+- `_read_all` (method, [`readmenator/_apidocs.py:286`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L286)) `def _read_all(tree)` - Return the names listed in a literal module ``__all__``.
+- `_visibility` (method, [`readmenator/_apidocs.py:305`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L305)) `def _visibility(self, name, parent_uid)` - Classify *name* as public, protected, or private.
+- `_keep` (method, [`readmenator/_apidocs.py:317`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L317)) `def _keep(self, name, visibility, documented)` - Return True when the entity belongs in the reference.
+- `_walk_body` (method, [`readmenator/_apidocs.py:325`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L325)) `def _walk_body(self, body, parent_uid, prefix)` - Extract entities from one statement list; return member uids.
+- `_class` (method, [`readmenator/_apidocs.py:344`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L344)) `def _class(self, node, parent_uid, prefix)` - Extract one class and its members.
+- `_params` (method, [`readmenator/_apidocs.py:391`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L391)) `def _params(self, args, drop_receiver)` - Convert ``ast.arguments`` into ordered ApiParam records.
+- `_render_params` (method, [`readmenator/_apidocs.py:410`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L410)) `def _render_params(params, args, receiver)` - Render a parameter list including ``/`` and ``*`` separators.
+- `_body_facts` (method, [`readmenator/_apidocs.py:432`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L432)) `def _body_facts(node)` - Return (raised exception names, returns a value, is generator).
+- `_function` (method, [`readmenator/_apidocs.py:455`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L455)) `def _function(self, node, parent_uid, prefix, in_class)` - Extract one function, method, property, or constructor.
+- `_data` (method, [`readmenator/_apidocs.py:513`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L513)) `def _data(self, stmt, body, pos, parent_uid, prefix, in_class)` - Extract a module constant or class attribute.
+- `_matching_close` (function, [`readmenator/_apidocs.py:564`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L564)) `def _matching_close(lines, start, scan_limit)` - Return the zero-based line closing the first ``{`` at or after *start*.
+- `_indent_end` (function, [`readmenator/_apidocs.py:620`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L620)) `def _indent_end(lines, start)` - Return the zero-based last line of an indentation block opened at *start*.
+- `_split_top_level` (function, [`readmenator/_apidocs.py:639`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L639)) `def _split_top_level(text, sep)` - Split *text* on *sep* outside brackets and strings.
+- `_param_span` (function, [`readmenator/_apidocs.py:668`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L668)) `def _param_span(signature, name)` - Return the (open, close) indexes of the parameter list after *name*.
+- `parse_signature_params` (function, [`readmenator/_apidocs.py:685`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L685)) `def parse_signature_params(signature, name, language)` - Split a non-Python signature into parameters and a return type.
+- `is_vendored_path` (function, [`readmenator/_apidocs.py:759`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py#L759)) `def is_vendored_path(file_id, config)` - Return True for minified bundles and files under vendored third-party trees.
 
 ## Internal vs External Edges
 
@@ -71,10 +71,11 @@ This community groups 12 file(s) rooted at `readmenator` with dominant language 
 
 ## Risks
 
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_documentation.py) -> [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowcharts.py) via `subprocess` (1 hops)
-- [layer strict] [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_apidocs.py) (testing) -> [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_page.py) (presentation)
-- [layer strict] [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_apidocs.py) (testing) -> [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_render.py) (presentation)
-- [layer strict] [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_flowcharts.py) (testing) -> [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_page.py) (presentation)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_documentation.py) -> [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowcharts.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_documentation.py) -> [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_symindex.py) via `subprocess` (2 hops)
+- [layer strict] [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_apidocs.py) (testing) -> [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_page.py) (presentation)
+- [layer strict] [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_apidocs.py) (testing) -> [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_render.py) (presentation)
+- [layer strict] [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_flowcharts.py) (testing) -> [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_page.py) (presentation)
 
 ## Open Questions
 
@@ -83,15 +84,15 @@ This community groups 12 file(s) rooted at `readmenator` with dominant language 
 
 ## Sources
 
-- [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs.py)
-- [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_page.py)
-- [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_apidocs_render.py)
-- [`readmenator/_docstrings.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_docstrings.py)
-- [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowcharts.py)
-- [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowlayout.py)
-- [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_flowpage.py)
-- [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_pytypes.py)
-- [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/readmenator/_symindex.py)
-- [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_apidocs.py)
-- [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_flowcharts.py)
-- [`tests/test_symindex.py`](https://github.com/grisuno/ReadMenator/blob/4f3af6cb5e3233e038c40af40e5fbc0b4595a5b2/tests/test_symindex.py)
+- [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs.py)
+- [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_page.py)
+- [`readmenator/_apidocs_render.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_apidocs_render.py)
+- [`readmenator/_docstrings.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_docstrings.py)
+- [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowcharts.py)
+- [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowlayout.py)
+- [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_flowpage.py)
+- [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_pytypes.py)
+- [`readmenator/_symindex.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/readmenator/_symindex.py)
+- [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_apidocs.py)
+- [`tests/test_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_flowcharts.py)
+- [`tests/test_symindex.py`](https://github.com/grisuno/ReadMenator/blob/63ff6647826304dafa028f046cad039ec879094d/tests/test_symindex.py)
