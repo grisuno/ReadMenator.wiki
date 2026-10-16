@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-10-14 | 155 files | 8 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-15 | 155 files | 8 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -24,7 +24,7 @@ Open work clusters around documentation (87% file coverage), 0 security findings
 | Communities | 8 |
 | Doc coverage | 87% (135/155 files) |
 | Security findings | 0 |
-| Estimated read cost | ~84027 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~84034 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -52,11 +52,11 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/b356dfb800deb6f4199491b43c2b52095959ebf2/readmenator/_models.py) | 206.3 |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/b356dfb800deb6f4199491b43c2b52095959ebf2/readmenator/_config.py) | 200.1 |
-| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/b356dfb800deb6f4199491b43c2b52095959ebf2/readmenator/_pipeline.py) | 93.3 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/b356dfb800deb6f4199491b43c2b52095959ebf2/readmenator/_app.py) | 92.7 |
-| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/b356dfb800deb6f4199491b43c2b52095959ebf2/readmenator/parsers/__init__.py) | 48.2 |
+| [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_models.py) | 206.3 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_config.py) | 200.1 |
+| [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_pipeline.py) | 93.3 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_app.py) | 92.7 |
+| [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/parsers/__init__.py) | 48.2 |
 
 ## Strongest Connections
 
