@@ -927,12 +927,12 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `_mermaid.py` | 0.1273 | 0.0032 | 0.0042 | 0.00 | 1.25 |
 | 10 | `_scantext.py` | 0.1256 | 0.0000 | 0.0029 | 0.00 | 1.25 |
 
-**Query anchors:** readmenator/_linter.py, tests/test_linter.py, tests/test_documentation.py, readmenator/_app.py, readmenator/_documentation.py, readmenator/_diagrams.py, tests/test_agent_output.py, tests/test_flowcharts.py (+6 more)
+**Query anchors:** tests/test_documentation.py, tests/test_flowcharts.py, readmenator/_diagrams.py, readmenator/_documentation.py, tests/test_rule_gen.py, tests/test_agent_output.py, readmenator/_app.py, tests/test_ranking.py (+6 more)
 
 **Top result justification paths:**
 
-  `_linter.py -> _config.py`
-  `_linter.py -> _symindex.py -> _config.py`
+  `test_documentation.py -> _config.py`
+  `test_documentation.py -> _documentation.py -> _analytics.py -> _config.py`
 
 ---
 
@@ -1182,42 +1182,42 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: _agent_injector.py
 - `_diagrams.py` imports `subprocess` (0 hop to `_diagrams.py`) [high]
   Path: _diagrams.py
-- `_diagrams.py` imports `subprocess` (1 hop to `_folder_readme.py`) [high]
-  Path: _diagrams.py -> _folder_readme.py
-- `_diagrams.py` imports `subprocess` (1 hop to `_viewer_ui.py`) [high]
-  Path: _diagrams.py -> _viewer_ui.py
-- `_diagrams.py` imports `subprocess` (1 hop to `_models.py`) [high]
-  Path: _diagrams.py -> _models.py
 - `_diagrams.py` imports `subprocess` (1 hop to `_htmlpack.py`) [high]
   Path: _diagrams.py -> _htmlpack.py
-- `_diagrams.py` imports `subprocess` (1 hop to `_config.py`) [high]
-  Path: _diagrams.py -> _config.py
+- `_diagrams.py` imports `subprocess` (1 hop to `_folder_readme.py`) [high]
+  Path: _diagrams.py -> _folder_readme.py
+- `_diagrams.py` imports `subprocess` (1 hop to `_models.py`) [high]
+  Path: _diagrams.py -> _models.py
+- `_diagrams.py` imports `subprocess` (1 hop to `_viewer_ui.py`) [high]
+  Path: _diagrams.py -> _viewer_ui.py
 - `_diagrams.py` imports `subprocess` (1 hop to `_project_config.py`) [high]
   Path: _diagrams.py -> _project_config.py
+- `_diagrams.py` imports `subprocess` (1 hop to `_config.py`) [high]
+  Path: _diagrams.py -> _config.py
 - `_diagrams.py` imports `subprocess` (2 hops to `_category.py`) [high]
   Path: _diagrams.py -> _models.py -> _category.py
 - `_documentation.py` imports `subprocess` (0 hop to `_documentation.py`) [high]
   Path: _documentation.py
-- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
-  Path: _documentation.py -> _rank.py
-- `_documentation.py` imports `subprocess` (1 hop to `_mermaid.py`) [high]
-  Path: _documentation.py -> _mermaid.py
-- `_documentation.py` imports `subprocess` (1 hop to `_analytics.py`) [high]
-  Path: _documentation.py -> _analytics.py
-- `_documentation.py` imports `subprocess` (1 hop to `_forcegraph.py`) [high]
-  Path: _documentation.py -> _forcegraph.py
+- `_documentation.py` imports `subprocess` (1 hop to `_cpg.py`) [high]
+  Path: _documentation.py -> _cpg.py
 - `_documentation.py` imports `subprocess` (1 hop to `_uml.py`) [high]
   Path: _documentation.py -> _uml.py
+- `_documentation.py` imports `subprocess` (1 hop to `_flowcharts.py`) [high]
+  Path: _documentation.py -> _flowcharts.py
+- `_documentation.py` imports `subprocess` (1 hop to `_analytics.py`) [high]
+  Path: _documentation.py -> _analytics.py
+- `_documentation.py` imports `subprocess` (1 hop to `_mermaid.py`) [high]
+  Path: _documentation.py -> _mermaid.py
 - `_documentation.py` imports `subprocess` (1 hop to `_models.py`) [high]
   Path: _documentation.py -> _models.py
 - `_documentation.py` imports `subprocess` (1 hop to `_config.py`) [high]
   Path: _documentation.py -> _config.py
-- `_documentation.py` imports `subprocess` (1 hop to `_cpg.py`) [high]
-  Path: _documentation.py -> _cpg.py
-- `_documentation.py` imports `subprocess` (1 hop to `_flowcharts.py`) [high]
-  Path: _documentation.py -> _flowcharts.py
-- `_documentation.py` imports `subprocess` (2 hops to `_category.py`) [high]
-  Path: _documentation.py -> _rank.py -> _category.py
+- `_documentation.py` imports `subprocess` (1 hop to `_forcegraph.py`) [high]
+  Path: _documentation.py -> _forcegraph.py
+- `_documentation.py` imports `subprocess` (1 hop to `_rank.py`) [high]
+  Path: _documentation.py -> _rank.py
+- `_documentation.py` imports `subprocess` (2 hops to `_symindex.py`) [high]
+  Path: _documentation.py -> _flowcharts.py -> _symindex.py
 
 ---
 
@@ -1340,7 +1340,7 @@ Files sorted by how many other files would be affected if they changed. High-imp
 
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
-| `_category.py` | 9 | 50 | 104 |
+| `_category.py` | 9 | 50 | 105 |
 | `_config.py` | 50 | 0 | 102 |
 | `_models.py` | 50 | 0 | 101 |
 | `_base.py` | 20 | 25 | 45 |
