@@ -4,63 +4,63 @@
 
 ## Definition
 
-This community groups 18 file(s) rooted at `readmenator` with dominant language py (cohesion 0.32). Central symbols: `Bm25Index`, `Category`, `ComponentDiagramBuilder`, `CompositeRanker`, `ConceptExtractor`, `DocProjection`, `EdgeKind`, `GraphRagBuilder`. Core file: [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_ranking.py) (72 symbols). Documented purpose: ReadMenator -- Zero-token polyglot codebase knowledge graph generator.  Public API: Config, Symbol, Node, Edge, EdgeKind, Morphism, Category, and readmenatorApp.
+This community groups 18 file(s) rooted at `readmenator` with dominant language py (cohesion 0.32). Central symbols: `Bm25Index`, `Category`, `ComponentDiagramBuilder`, `CompositeRanker`, `ConceptExtractor`, `DocProjection`, `EdgeKind`, `GraphRagBuilder`. Core file: [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_ranking.py) (72 symbols). Documented purpose: ReadMenator -- Zero-token polyglot codebase knowledge graph generator.  Public API: Config, Symbol, Node, Edge, EdgeKind, Morphism, Category, and readmenatorApp.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/__init__.py) | py | utility | 0 | yes |
-| [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py) | py | utility | 26 | yes |
-| [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py) | py | presentation | 25 | yes |
-| [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_concepts.py) | py | utility | 8 | yes |
-| [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_explain.py) | py | utility | 3 | yes |
-| [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_graphrag.py) | py | utility | 53 | yes |
-| [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_ollama.py) | py | utility | 7 | yes |
-| [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_projections.py) | py | utility | 15 | yes |
-| [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_query.py) | py | data_access | 17 | yes |
-| [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_rank.py) | py | utility | 18 | yes |
-| [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_skill_installer.py) | py | utility | 7 | yes |
-| [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_components.py) | py | testing | 36 | yes |
-| [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_concepts.py) | py | testing | 8 | no |
-| [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_graphrag.py) | py | testing | 28 | yes |
-| [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_memory.py) | py | testing | 17 | yes |
-| [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_ollama.py) | py | testing | 4 | yes |
-| [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_query.py) | py | testing | 18 | no |
-| [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_ranking.py) | py | testing | 72 | yes |
+| [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/__init__.py) | py | utility | 0 | yes |
+| [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py) | py | utility | 26 | yes |
+| [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py) | py | presentation | 25 | yes |
+| [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_concepts.py) | py | utility | 8 | yes |
+| [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_explain.py) | py | utility | 3 | yes |
+| [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_graphrag.py) | py | utility | 53 | yes |
+| [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_ollama.py) | py | utility | 7 | yes |
+| [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_projections.py) | py | utility | 15 | yes |
+| [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_query.py) | py | data_access | 17 | yes |
+| [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_rank.py) | py | utility | 18 | yes |
+| [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_skill_installer.py) | py | utility | 7 | yes |
+| [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_components.py) | py | testing | 36 | yes |
+| [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_concepts.py) | py | testing | 8 | no |
+| [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_graphrag.py) | py | testing | 28 | yes |
+| [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_memory.py) | py | testing | 17 | yes |
+| [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_ollama.py) | py | testing | 4 | yes |
+| [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_query.py) | py | testing | 18 | no |
+| [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_ranking.py) | py | testing | 72 | yes |
 
 ## Key Symbols
 
-- `EdgeKind` (class, [`readmenator/_category.py:24`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L24)) `class EdgeKind(str, Enum)` - Semantic type of a morphism between two code artifacts.
-- `__str__` (method, [`readmenator/_category.py:38`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L38)) `def __str__(self)`
-- `Morphism` (class, [`readmenator/_category.py:57`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L57)) `class Morphism` - A typed directed edge between two code artifacts.
-- `weight` (method, [`readmenator/_category.py:73`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L73)) `def weight(self)` - Effective weight for ranking = semantic weight * confidence.
-- `Category` (class, [`readmenator/_category.py:78`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L78)) `class Category` - A category of code artifacts with typed morphisms.
-- `__init__` (method, [`readmenator/_category.py:86`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L86)) `def __init__(self)`
-- `add_object` (method, [`readmenator/_category.py:92`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L92)) `def add_object(self, obj_id)`
-- `add_morphism` (method, [`readmenator/_category.py:95`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L95)) `def add_morphism(self, m)`
-- `objects` (method, [`readmenator/_category.py:103`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L103)) `def objects(self)`
-- `morphisms` (method, [`readmenator/_category.py:107`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L107)) `def morphisms(self)`
-- `outgoing` (method, [`readmenator/_category.py:110`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L110)) `def outgoing(self, obj_id)`
-- `incoming` (method, [`readmenator/_category.py:113`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L113)) `def incoming(self, obj_id)`
-- `compose` (method, [`readmenator/_category.py:116`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L116)) `def compose(self, a, b)` - Compose two morphisms if target of a matches source of b.
-- `paths` (method, [`readmenator/_category.py:133`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L133)) `def paths(self, source, target, max_depth)` - Find all composition paths from source to target up to max_depth.
-- `dfs` (function, [`readmenator/_category.py:139`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L139)) `def dfs(current, goal, path, depth)`
-- `_compose_kind` (method, [`readmenator/_category.py:157`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L157)) `def _compose_kind(a, b)` - Determine the composite edge kind.
-- `TypedGraph` (class, [`readmenator/_category.py:181`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L181)) `class TypedGraph` - Weighted directed graph for PageRank computations.
-- `__init__` (method, [`readmenator/_category.py:188`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L188)) `def __init__(self, category)`
-- `_compute_out_weights` (method, [`readmenator/_category.py:197`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L197)) `def _compute_out_weights(self)`
-- `nodes` (method, [`readmenator/_category.py:203`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L203)) `def nodes(self)`
-- `size` (method, [`readmenator/_category.py:207`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L207)) `def size(self)`
-- `node_index` (method, [`readmenator/_category.py:210`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L210)) `def node_index(self, node_id)`
-- `transition_weight` (method, [`readmenator/_category.py:213`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L213)) `def transition_weight(self, source, target)` - Sum of weights of all morphisms from source to target.
-- `stochastic_row` (method, [`readmenator/_category.py:221`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L221)) `def stochastic_row(self, source)` - Return dict of target -> probability for the row of *source*.
-- `build_category_from_edges` (function, [`readmenator/_category.py:236`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L236)) `def build_category_from_edges(edges, resolved_edges, node_ids)` - Build a Category from lists of Edge objects.
-- `_infer_edge_kind` (function, [`readmenator/_category.py:278`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py#L278)) `def _infer_edge_kind(relation)` - Map a relation string to an EdgeKind.
-- `sanitize` (function, [`readmenator/_components.py:45`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py#L45)) `def sanitize(name)` - Replace non-alphanumerics with underscores for Mermaid node ids.
-- `ComponentDiagramBuilder` (class, [`readmenator/_components.py:57`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py#L57)) `class ComponentDiagramBuilder` - Builds component-diagram analysis from readmenator topology.
-- `__init__` (method, [`readmenator/_components.py:60`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py#L60)) `def __init__(self, config)` - Initialise with application configuration.
-- `build` (method, [`readmenator/_components.py:70`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py#L70)) `def build(self, nodes, edges, resolved_edges, analysis, project_root, content_ma` - Build the full analysis document.
+- `EdgeKind` (class, [`readmenator/_category.py:24`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L24)) `class EdgeKind(str, Enum)` - Semantic type of a morphism between two code artifacts.
+- `__str__` (method, [`readmenator/_category.py:38`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L38)) `def __str__(self)`
+- `Morphism` (class, [`readmenator/_category.py:57`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L57)) `class Morphism` - A typed directed edge between two code artifacts.
+- `weight` (method, [`readmenator/_category.py:73`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L73)) `def weight(self)` - Effective weight for ranking = semantic weight * confidence.
+- `Category` (class, [`readmenator/_category.py:78`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L78)) `class Category` - A category of code artifacts with typed morphisms.
+- `__init__` (method, [`readmenator/_category.py:86`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L86)) `def __init__(self)`
+- `add_object` (method, [`readmenator/_category.py:92`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L92)) `def add_object(self, obj_id)`
+- `add_morphism` (method, [`readmenator/_category.py:95`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L95)) `def add_morphism(self, m)`
+- `objects` (method, [`readmenator/_category.py:103`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L103)) `def objects(self)`
+- `morphisms` (method, [`readmenator/_category.py:107`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L107)) `def morphisms(self)`
+- `outgoing` (method, [`readmenator/_category.py:110`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L110)) `def outgoing(self, obj_id)`
+- `incoming` (method, [`readmenator/_category.py:113`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L113)) `def incoming(self, obj_id)`
+- `compose` (method, [`readmenator/_category.py:116`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L116)) `def compose(self, a, b)` - Compose two morphisms if target of a matches source of b.
+- `paths` (method, [`readmenator/_category.py:133`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L133)) `def paths(self, source, target, max_depth)` - Find all composition paths from source to target up to max_depth.
+- `dfs` (function, [`readmenator/_category.py:139`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L139)) `def dfs(current, goal, path, depth)`
+- `_compose_kind` (method, [`readmenator/_category.py:157`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L157)) `def _compose_kind(a, b)` - Determine the composite edge kind.
+- `TypedGraph` (class, [`readmenator/_category.py:181`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L181)) `class TypedGraph` - Weighted directed graph for PageRank computations.
+- `__init__` (method, [`readmenator/_category.py:188`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L188)) `def __init__(self, category)`
+- `_compute_out_weights` (method, [`readmenator/_category.py:197`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L197)) `def _compute_out_weights(self)`
+- `nodes` (method, [`readmenator/_category.py:203`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L203)) `def nodes(self)`
+- `size` (method, [`readmenator/_category.py:207`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L207)) `def size(self)`
+- `node_index` (method, [`readmenator/_category.py:210`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L210)) `def node_index(self, node_id)`
+- `transition_weight` (method, [`readmenator/_category.py:213`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L213)) `def transition_weight(self, source, target)` - Sum of weights of all morphisms from source to target.
+- `stochastic_row` (method, [`readmenator/_category.py:221`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L221)) `def stochastic_row(self, source)` - Return dict of target -> probability for the row of *source*.
+- `build_category_from_edges` (function, [`readmenator/_category.py:236`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L236)) `def build_category_from_edges(edges, resolved_edges, node_ids)` - Build a Category from lists of Edge objects.
+- `_infer_edge_kind` (function, [`readmenator/_category.py:278`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py#L278)) `def _infer_edge_kind(relation)` - Map a relation string to an EdgeKind.
+- `sanitize` (function, [`readmenator/_components.py:45`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py#L45)) `def sanitize(name)` - Replace non-alphanumerics with underscores for Mermaid node ids.
+- `ComponentDiagramBuilder` (class, [`readmenator/_components.py:57`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py#L57)) `class ComponentDiagramBuilder` - Builds component-diagram analysis from readmenator topology.
+- `__init__` (method, [`readmenator/_components.py:60`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py#L60)) `def __init__(self, config)` - Initialise with application configuration.
+- `build` (method, [`readmenator/_components.py:70`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py#L70)) `def build(self, nodes, edges, resolved_edges, analysis, project_root, content_ma` - Build the full analysis document.
 
 ## Internal vs External Edges
 
@@ -69,44 +69,44 @@ This community groups 18 file(s) rooted at `readmenator` with dominant language 
 
 ## Connections
 
-- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_app.py.
+- [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_app.py.
 - [EXTRACTED] depends_on community 3 <-> 5 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_project_config.py.
 - [EXTRACTED] depends_on community 3 <-> 6 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_symindex.py.
-- [EXTRACTED] depends_on community 3 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 3 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_models.py.
 - [EXTRACTED] depends_on community 3 <-> 4 (strength 0.9): Extracted import edge crosses communities: readmenator/__init__.py imports readmenator/_readme_injector.py.
 - [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: readmenator/_components.py imports readmenator/_cache.py.
 
 ## Risks
 
-- [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_diagrams.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py) via `subprocess` (2 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_documentation.py) -> [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_rank.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_documentation.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py) via `subprocess` (2 hops)
-- [layer strict] [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_components.py) (testing) -> [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py) (presentation)
-- [layer strict] [`tests/test_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_folder_readme.py) (testing) -> [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py) (presentation)
+- [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_diagrams.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py) via `subprocess` (2 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_documentation.py) -> [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_rank.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_documentation.py) -> [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py) via `subprocess` (2 hops)
+- [layer strict] [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_components.py) (testing) -> [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py) (presentation)
+- [layer strict] [`tests/test_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_folder_readme.py) (testing) -> [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py) (presentation)
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_concepts.py))? What purpose do they serve?
+- Why do 2 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_concepts.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _graphrag changed?
 - Should readmenator: _graphrag be split, given cohesion 0.32?
 
 ## Sources
 
-- [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/__init__.py)
-- [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_category.py)
-- [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_components.py)
-- [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_concepts.py)
-- [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_explain.py)
-- [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_graphrag.py)
-- [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_ollama.py)
-- [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_projections.py)
-- [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_query.py)
-- [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_rank.py)
-- [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/readmenator/_skill_installer.py)
-- [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_components.py)
-- [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_concepts.py)
-- [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_graphrag.py)
-- [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_memory.py)
-- [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_ollama.py)
-- [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_query.py)
-- [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/0c608d6d6fa2bcc2790792c48713afad760cf44a/tests/test_ranking.py)
+- [`readmenator/__init__.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/__init__.py)
+- [`readmenator/_category.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_category.py)
+- [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_components.py)
+- [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_concepts.py)
+- [`readmenator/_explain.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_explain.py)
+- [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_graphrag.py)
+- [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_ollama.py)
+- [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_projections.py)
+- [`readmenator/_query.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_query.py)
+- [`readmenator/_rank.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_rank.py)
+- [`readmenator/_skill_installer.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/readmenator/_skill_installer.py)
+- [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_components.py)
+- [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_concepts.py)
+- [`tests/test_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_graphrag.py)
+- [`tests/test_memory.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_memory.py)
+- [`tests/test_ollama.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_ollama.py)
+- [`tests/test_query.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_query.py)
+- [`tests/test_ranking.py`](https://github.com/grisuno/ReadMenator/blob/dac48f868722620f0d01dac0d33102c5a514c03c/tests/test_ranking.py)
