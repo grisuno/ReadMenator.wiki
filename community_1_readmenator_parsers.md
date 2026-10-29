@@ -96,8 +96,8 @@ This community groups 34 file(s) rooted at `readmenator/parsers` with dominant l
 ## Risks
 
 - [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_diagrams.py) -> [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_documentation.py) -> [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_mermaid.py) via `subprocess` (1 hops)
 - [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_documentation.py) -> [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_documentation.py) -> [`readmenator/_mermaid.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_mermaid.py) via `subprocess` (1 hops)
 
 ## Open Questions
 
