@@ -79,7 +79,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `_project` (method, line 671) `def _project(self, tmp)`
   - `test_export_diagrams_writes_vis_maps_by_default` (method, line 676) `def test_export_diagrams_writes_vis_maps_by_default(self)`
   - `test_export_diagrams_falls_back_offline_when_disabled` (method, line 690) `def test_export_diagrams_falls_back_offline_when_disabled(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_diagrams.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_diagrams.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 ## tests/test_documentation.py
 - Layer: testing
@@ -114,7 +114,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_context_budget_prioritizes_god_nodes` (method, line 268) `def test_context_budget_prioritizes_god_nodes(self)`
   - `test_context_budget_truncates_at_limit` (method, line 285) `def test_context_budget_truncates_at_limit(self)`
   - `test_context_budget_includes_security_findings` (method, line 293) `def test_context_budget_includes_security_findings(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_documentation.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_documentation.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 ## tests/test_exporter.py
 - Doc: Contract tests for the GraphExporter.
@@ -136,7 +136,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_to_svg_render_truncation_for_large_graph` (method, line 145) `def test_to_svg_render_truncation_for_large_graph(self)`
   - `test_to_svg_includes_readmenator_title` (method, line 154) `def test_to_svg_includes_readmenator_title(self)`
   - `test_to_json_handles_resolved_edges` (method, line 160) `def test_to_json_handles_resolved_edges(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_exporter.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_exporter.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 ## tests/test_flowcharts.py
 - Doc: Contract tests for architecture tiers, execution flows, and receiver typing.
@@ -178,7 +178,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_flowpage_self_contained_and_escaped` (method, line 336) `def test_flowpage_self_contained_and_escaped(self)`
   - `test_flowpage_thumbnail` (method, line 345) `def test_flowpage_thumbnail(self)`
   - `test_flowpage_api_site_embeds_flows` (method, line 350) `def test_flowpage_api_site_embeds_flows(self)`
-- Depends on: [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_apidocs.py), [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_apidocs_page.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_documentation.py), [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_flowcharts.py), [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_flowlayout.py), [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_flowpage.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py), [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_pytypes.py)
+- Depends on: [`readmenator/_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_apidocs.py), [`readmenator/_apidocs_page.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_apidocs_page.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_documentation.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_documentation.py), [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_flowcharts.py), [`readmenator/_flowlayout.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_flowlayout.py), [`readmenator/_flowpage.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_flowpage.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py), [`readmenator/_pytypes.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_pytypes.py)
 
 ## tests/test_folder_readme.py
 - Doc: Contract tests for per-folder README.md files (readmenator/_folder_readme.py).
@@ -205,7 +205,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_folder_readme_excluded_from_agent_inventory` (method, line 133) `def test_folder_readme_excluded_from_agent_inventory(self)`
   - `test_folder_readme_survives_component_pruning` (method, line 137) `def test_folder_readme_survives_component_pruning(self)`
   - `test_folder_readme_written_by_export_apidocs` (method, line 147) `def test_folder_readme_written_by_export_apidocs(self)`
-- Depends on: [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_agent_output.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_components.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_diagrams.py), [`readmenator/_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_folder_readme.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_gh_wiki.py)
+- Depends on: [`readmenator/_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_agent_output.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_components.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_components.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_diagrams.py), [`readmenator/_folder_readme.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_folder_readme.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_gh_wiki.py)
 
 ## tests/test_gh_wiki.py
 - Doc: Contract tests for the GitHub wiki publisher (no network: git/gh calls are faked).
@@ -229,7 +229,35 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_gh_wiki_enabled_by_default` (method, line 154) `def test_gh_wiki_enabled_by_default(self)`
   - `test_rebuild_skips_wiki_outside_git_checkout` (method, line 157) `def test_rebuild_skips_wiki_outside_git_checkout(self)`
   - `test_rebuild_publishes_wiki_in_git_checkout` (method, line 167) `def test_rebuild_publishes_wiki_in_git_checkout(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_gh_wiki.py)
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_gh_wiki.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_gh_wiki.py)
+
+## tests/test_githistory.py
+- Doc: Contract tests for the git history reader used by the growth video act.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `_git_available` (function, line 14) `def _git_available()`
+  - `_run_git` (function, line 19) `def _run_git(root)`
+  - `_write` (function, line 36) `def _write(path, text)`
+  - `TestGitHistoryReader` (class, line 43) `class TestGitHistoryReader(TestCase)`
+  - `TestGitHistoryParsing` (class, line 134) `class TestGitHistoryParsing(TestCase)`
+  - `setUp` (method, line 46) `def setUp(self)`
+  - `tearDown` (method, line 64) `def tearDown(self)`
+  - `test_githistory_timeline_orders_releases` (method, line 68) `def test_githistory_timeline_orders_releases(self)`
+  - `test_githistory_untagged_first_commit_is_genesis` (method, line 76) `def test_githistory_untagged_first_commit_is_genesis(self)`
+  - `test_githistory_snapshots_count_files_and_links` (method, line 83) `def test_githistory_snapshots_count_files_and_links(self)`
+  - `test_githistory_skips_generated_outputs` (method, line 94) `def test_githistory_skips_generated_outputs(self)`
+  - `test_githistory_respects_snapshot_budget` (method, line 103) `def test_githistory_respects_snapshot_budget(self)`
+  - `test_githistory_disabled_returns_empty` (method, line 111) `def test_githistory_disabled_returns_empty(self)`
+  - `test_githistory_ignores_inherited_git_environment` (method, line 116) `def test_githistory_ignores_inherited_git_environment(self)`
+  - `test_githistory_unavailable_paths_are_empty` (method, line 125) `def test_githistory_unavailable_paths_are_empty(self)`
+  - `test_githistory_version_label_normalises_tags` (method, line 137) `def test_githistory_version_label_normalises_tags(self)`
+  - `test_githistory_parses_tree_listing` (method, line 144) `def test_githistory_parses_tree_listing(self)`
+  - `test_githistory_parses_blob_batch` (method, line 152) `def test_githistory_parses_blob_batch(self)`
+  - `test_githistory_failed_git_returns_empty_timeline` (method, line 160) `def test_githistory_failed_git_returns_empty_timeline(self)`
+  - `test_githistory_git_environment_is_sanitised` (method, line 170) `def test_githistory_git_environment_is_sanitised(self)`
+  - `broken` (function, line 163) `def broken(args, root, stdin_file, stdout_file)`
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_githistory.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_githistory.py)
 
 ## tests/test_graphlayout.py
 - Doc: Contract tests for ForceAtlas2 and hierarchical edge bundling layouts.
@@ -269,7 +297,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_graphlayout_sphere_cross_curve_dives_inside` (method, line 223) `def test_graphlayout_sphere_cross_curve_dives_inside(self)`
   - `test_graphlayout_sphere_is_deterministic_and_empty_safe` (method, line 228) `def test_graphlayout_sphere_is_deterministic_and_empty_safe(self)`
   - `mean` (function, line 52) `def mean(pairs)`
-- Depends on: [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_graphlayout.py)
+- Depends on: [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_graphlayout.py)
 
 ## tests/test_graphrag.py
 - Doc: Contract tests for the zero-token GraphRAG index and retrieval.
@@ -304,7 +332,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_graphrag_store_rejects_wrong_schema` (method, line 231) `def test_graphrag_store_rejects_wrong_schema(self)`
   - `test_graphrag_tokenize_splits_camel_and_keeps_whole` (method, line 244) `def test_graphrag_tokenize_splits_camel_and_keeps_whole(self)`
   - `test_graphrag_bm25_prefers_rare_terms` (method, line 250) `def test_graphrag_bm25_prefers_rare_terms(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_graphrag.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_graphrag.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_graphrag.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 ## tests/test_hotspots.py
 - Doc: TestHotspotAnalyzerContract: Contract: HotspotAnalyzer detects hotspots, cycles, and change impact.
@@ -322,7 +350,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_change_impact_ranks_by_total_impact` (method, line 79) `def test_change_impact_ranks_by_total_impact(self)`
   - `test_change_impact_no_edges` (method, line 94) `def test_change_impact_no_edges(self)`
   - `test_hotspot_weights_from_config` (method, line 100) `def test_hotspot_weights_from_config(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_hotspots.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_hotspots.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 ## tests/test_htmlpack.py
 - Doc: Contract tests for embedded page payload compression (readmenator/_htmlpack.py).
@@ -347,7 +375,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_htmlpack_pages_decode_identical_payloads` (method, line 162) `def test_htmlpack_pages_decode_identical_payloads(self)`
   - `test_htmlpack_pages_boot_through_the_shared_loader` (method, line 169) `def test_htmlpack_pages_boot_through_the_shared_loader(self)`
   - `test_htmlpack_pages_inline_scripts_are_valid_javascript` (method, line 177) `def test_htmlpack_pages_inline_scripts_are_valid_javascript(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_htmlpack.py)
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_htmlpack.py)
 
 ## tests/test_integration.py
 - Layer: testing
@@ -369,7 +397,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_audit_deep_returns_analysis` (method, line 98) `def test_audit_deep_returns_analysis(self)`
   - `test_privacy_mode_works` (method, line 105) `def test_privacy_mode_works(self)`
   - `test_export_sarif_produces_file` (method, line 114) `def test_export_sarif_produces_file(self)`
-- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py)
+- Depends on: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py)
 
 ## tests/test_interactive_graph.py
 - Doc: Contract tests for the interactive explorer modules.
@@ -436,7 +464,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_explorer_placeholders_inside_data_are_left_alone` (method, line 553) `def test_explorer_placeholders_inside_data_are_left_alone(self)`
   - `test_explorer_data_cannot_close_the_script` (method, line 563) `def test_explorer_data_cannot_close_the_script(self)`
   - `test_explorer_script_is_valid_javascript` (method, line 571) `def test_explorer_script_is_valid_javascript(self)`
-- Depends on: [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_analytics.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_diagrams.py), [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_embed.py), [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_exclusions.py), [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_explorer.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_exporter.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_forcegraph.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_htmlpack.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py), [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_provenance.py), [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_scantext.py), [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_yaralite.py)
+- Depends on: [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_analytics.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_diagrams.py), [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_embed.py), [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_exclusions.py), [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_explorer.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_exporter.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_forcegraph.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_htmlpack.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py), [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_provenance.py), [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_scantext.py), [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_yaralite.py)
 
 ## tests/test_layer_rules.py
 - Doc: TestLayerRuleEngineContract: Contract: LayerRuleEngine detects architectural layer violations.
@@ -456,30 +484,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_violation_summary` (method, line 82) `def test_violation_summary(self)`
   - `test_resolved_edges_also_checked` (method, line 104) `def test_resolved_edges_also_checked(self)`
   - `test_presentation_to_data_access_forbidden` (method, line 115) `def test_presentation_to_data_access_forbidden(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_layer_rules.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
-
-## tests/test_layout_quality.py
-- Doc: Contract tests for bundle crossing reduction and seeded explorer layouts.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `_clustered` (function, line 23) `def _clustered()`
-  - `_chords` (function, line 37) `def _chords(layout, edges)`
-  - `TestBundleOrdering` (class, line 42) `class TestBundleOrdering(TestCase)`
-  - `_force_payload_inputs` (function, line 100) `def _force_payload_inputs()`
-  - `TestSeededExplorer` (class, line 116) `class TestSeededExplorer(TestCase)`
-  - `test_layout_order_reduces_angular_cost` (method, line 45) `def test_layout_order_reduces_angular_cost(self)`
-  - `test_layout_order_keeps_members_and_first_group` (method, line 50) `def test_layout_order_keeps_members_and_first_group(self)`
-  - `test_layout_order_deterministic_and_never_worse` (method, line 56) `def test_layout_order_deterministic_and_never_worse(self)`
-  - `test_layout_more_sweeps_never_increase_cost` (method, line 63) `def test_layout_more_sweeps_never_increase_cost(self)`
-  - `test_layout_center_out_puts_hub_mid_arc` (method, line 77) `def test_layout_center_out_puts_hub_mid_arc(self)`
-  - `test_layout_sphere_refinement_shortens_chords` (method, line 82) `def test_layout_sphere_refinement_shortens_chords(self)`
-  - `test_layout_sphere_refine_in_bundling_call` (method, line 92) `def test_layout_sphere_refine_in_bundling_call(self)`
-  - `test_layout_seed_positions_present_and_scaled` (method, line 119) `def test_layout_seed_positions_present_and_scaled(self)`
-  - `test_layout_seed_deterministic_and_disableable` (method, line 132) `def test_layout_seed_deterministic_and_disableable(self)`
-  - `test_layout_seed_page_wiring` (method, line 142) `def test_layout_seed_page_wiring(self)`
-  - `test_layout_bundle_payload_uses_optimized_order` (method, line 150) `def test_layout_bundle_payload_uses_optimized_order(self)`
-- Depends on: [`readmenator/_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_bundlegraph.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_config.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_forcegraph.py), [`readmenator/_forcegraph_page.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_forcegraph_page.py), [`readmenator/_graphlayout.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_graphlayout.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/3ee91a383bd9a665371b7ff90fe7e08fbeca82c3/readmenator/_models.py)
+- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_config.py), [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_layer_rules.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/9f15c8bd2c4c1f9c5b8815b5e7236fcd3215bce6/readmenator/_models.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

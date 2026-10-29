@@ -5,8 +5,8 @@
 
 **Wiki**
 
-- [community_0_readmenator_parsers](community_0_readmenator_parsers)
-- [community_1_readmenator_video](community_1_readmenator_video)
+- [community_0_readmenator_video](community_0_readmenator_video)
+- [community_1_readmenator_parsers](community_1_readmenator_parsers)
 - [community_2_readmenator_agent_output](community_2_readmenator_agent_output)
 - [community_3_readmenator_graphrag](community_3_readmenator_graphrag)
 - [community_4_readmenator_pipeline](community_4_readmenator_pipeline)
@@ -21,6 +21,7 @@
 
 - [API](Agent-API)
 - [API_p2](Agent-API_p2)
+- [API_p3](Agent-API_p3)
 - [ARCHITECTURE](Agent-ARCHITECTURE)
 - [ARCHITECTURE_p2](Agent-ARCHITECTURE_p2)
 - [CONCEPTS](Agent-CONCEPTS)
