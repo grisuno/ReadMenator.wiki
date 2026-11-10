@@ -5,8 +5,8 @@
 
 **Wiki**
 
-- [community_0_readmenator_video](community_0_readmenator_video)
-- [community_1_readmenator_parsers](community_1_readmenator_parsers)
+- [community_0_readmenator_parsers](community_0_readmenator_parsers)
+- [community_1_readmenator_video](community_1_readmenator_video)
 - [community_2_readmenator_agent_output](community_2_readmenator_agent_output)
 - [community_3_readmenator_graphrag](community_3_readmenator_graphrag)
 - [community_4_readmenator_pipeline](community_4_readmenator_pipeline)
@@ -39,6 +39,7 @@
 - [KB_tests_p2](Agent-KB_tests_p2)
 - [KB_tests_p3](Agent-KB_tests_p3)
 - [KB_tests_p4](Agent-KB_tests_p4)
+- [KB_tests_p5](Agent-KB_tests_p5)
 - [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
 - [SYMBOLS](Agent-SYMBOLS)
