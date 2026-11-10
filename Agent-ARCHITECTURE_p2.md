@@ -192,7 +192,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`tests/test_agent_output.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_agent_output.py) -> dataclasses, json, os, pathlib, tempfile, unittest, unittest.mock
 - [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_analyzer.py) -> __future__, unittest
 - [`tests/test_apidocs.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_apidocs.py) -> __future__, base64, dataclasses, gzip, json, pathlib, re, shutil, tempfile, unittest
-- [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_bundlegraph.py) -> __future__, json, math, pathlib, re, tempfile, unittest
+- [`tests/test_bundlegraph.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_bundlegraph.py) -> __future__, dataclasses, json, math, pathlib, re, tempfile, unittest
 - [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_cache.py) -> __future__, os, pathlib, shutil, tempfile, unittest
 - [`tests/test_components.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_components.py) -> __future__, json, pathlib, shutil, subprocess, tempfile, unittest
 - [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_concepts.py) -> unittest

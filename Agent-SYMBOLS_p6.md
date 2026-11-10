@@ -3,6 +3,15 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `test_no_layers_returns_empty_violations` | method | [`tests/test_layer_rules.py:24`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L24) | `def test_no_layers_returns_empty_violations(self)` |
+| `test_presentation_to_data_access_forbidden` | method | [`tests/test_layer_rules.py:115`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L115) | `def test_presentation_to_data_access_forbidden(self)` |
+| `test_resolved_edges_also_checked` | method | [`tests/test_layer_rules.py:104`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L104) | `def test_resolved_edges_also_checked(self)` |
+| `test_same_layer_no_violation` | method | [`tests/test_layer_rules.py:29`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L29) | `def test_same_layer_no_violation(self)` |
+| `test_utility_layer_ignored` | method | [`tests/test_layer_rules.py:75`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L75) | `def test_utility_layer_ignored(self)` |
+| `test_violation_summary` | method | [`tests/test_layer_rules.py:82`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layer_rules.py#L82) | `def test_violation_summary(self)` |
+| `TestBundleOrdering` | class | [`tests/test_layout_quality.py:42`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L42) | `class TestBundleOrdering(TestCase)` |
+| `TestSeededExplorer` | class | [`tests/test_layout_quality.py:116`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L116) | `class TestSeededExplorer(TestCase)` |
+| `_chords` | function | [`tests/test_layout_quality.py:37`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L37) | `def _chords(layout, edges)` |
 | `_clustered` | function | [`tests/test_layout_quality.py:23`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L23) | `def _clustered()` |
 | `_force_payload_inputs` | function | [`tests/test_layout_quality.py:100`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L100) | `def _force_payload_inputs()` |
 | `test_layout_bundle_payload_uses_optimized_order` | method | [`tests/test_layout_quality.py:150`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_layout_quality.py#L150) | `def test_layout_bundle_payload_uses_optimized_order(self)` |
@@ -487,14 +496,5 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `setUp` | method | [`tests/test_sarif.py:14`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L14) | `def setUp(self)` |
 | `test_empty_findings_produces_valid_sarif` | method | [`tests/test_sarif.py:97`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L97) | `def test_empty_findings_produces_valid_sarif(self)` |
 | `test_export_includes_result` | method | [`tests/test_sarif.py:62`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L62) | `def test_export_includes_result(self)` |
-| `test_export_includes_rule` | method | [`tests/test_sarif.py:54`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L54) | `def test_export_includes_rule(self)` |
-| `test_export_includes_tool_info` | method | [`tests/test_sarif.py:46`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L46) | `def test_export_includes_tool_info(self)` |
-| `test_export_returns_valid_json` | method | [`tests/test_sarif.py:38`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L38) | `def test_export_returns_valid_json(self)` |
-| `test_privacy_mode_strips_snippets` | method | [`tests/test_sarif.py:88`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L88) | `def test_privacy_mode_strips_snippets(self)` |
-| `test_severity_maps_correctly` | method | [`tests/test_sarif.py:73`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_sarif.py#L73) | `def test_severity_maps_correctly(self)` |
-| `TestScannerContract` | class | [`tests/test_scanner.py:11`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_scanner.py#L11) | `class TestScannerContract(TestCase)` |
-| `_write` | method | [`tests/test_scanner.py:20`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_scanner.py#L20) | `def _write(self, path, content)` |
-| `setUp` | method | [`tests/test_scanner.py:12`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_scanner.py#L12) | `def setUp(self)` |
-| `tearDown` | method | [`tests/test_scanner.py:16`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/tests/test_scanner.py#L16) | `def tearDown(self)` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

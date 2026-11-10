@@ -468,32 +468,14 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_explorer_overlay_paints_once_per_scene_render` (method, line 576) `def test_explorer_overlay_paints_once_per_scene_render(self)`
   - `test_explorer_ships_motion_effects` (method, line 580) `def test_explorer_ships_motion_effects(self)`
   - `test_explorer_motion_effects_honor_reduced_motion` (method, line 590) `def test_explorer_motion_effects_honor_reduced_motion(self)`
-  - `test_explorer_settings_come_from_config` (method, line 596) `def test_explorer_settings_come_from_config(self)`
-  - `test_explorer_structural_edges_use_their_own_colors` (method, line 607) `def test_explorer_structural_edges_use_their_own_colors(self)`
-  - `test_explorer_placeholders_inside_data_are_left_alone` (method, line 614) `def test_explorer_placeholders_inside_data_are_left_alone(self)`
-  - `test_explorer_data_cannot_close_the_script` (method, line 624) `def test_explorer_data_cannot_close_the_script(self)`
-  - `test_explorer_script_is_valid_javascript` (method, line 632) `def test_explorer_script_is_valid_javascript(self)`
+  - `test_explorer_glows_and_flows_by_default` (method, line 596) `def test_explorer_glows_and_flows_by_default(self)`
+  - `test_explorer_ambient_motion_honors_reduced_motion` (method, line 611) `def test_explorer_ambient_motion_honors_reduced_motion(self)`
+  - `test_explorer_settings_come_from_config` (method, line 616) `def test_explorer_settings_come_from_config(self)`
+  - `test_explorer_structural_edges_use_their_own_colors` (method, line 627) `def test_explorer_structural_edges_use_their_own_colors(self)`
+  - `test_explorer_placeholders_inside_data_are_left_alone` (method, line 634) `def test_explorer_placeholders_inside_data_are_left_alone(self)`
+  - `test_explorer_data_cannot_close_the_script` (method, line 644) `def test_explorer_data_cannot_close_the_script(self)`
+  - `test_explorer_script_is_valid_javascript` (method, line 652) `def test_explorer_script_is_valid_javascript(self)`
 - Depends on: [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_analytics.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_app.py), [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_config.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_diagrams.py), [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_embed.py), [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_exclusions.py), [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_explorer.py), [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_exporter.py), [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_forcegraph.py), [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_htmlpack.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_models.py), [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_provenance.py), [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_scantext.py), [`readmenator/_yaralite.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_yaralite.py)
-
-## tests/test_layer_rules.py
-- Doc: TestLayerRuleEngineContract: Contract: LayerRuleEngine detects architectural layer violations.
-- Layer: testing
-- Language: py
-- Symbols:
-  - `TestLayerRuleEngineContract` (class, line 10) `class TestLayerRuleEngineContract(TestCase)`
-  - `setUp` (method, line 13) `def setUp(self)`
-  - `_make_node` (method, line 17) `def _make_node(self, nid, label)`
-  - `test_empty_graph_returns_empty_violations` (method, line 20) `def test_empty_graph_returns_empty_violations(self)`
-  - `test_no_layers_returns_empty_violations` (method, line 24) `def test_no_layers_returns_empty_violations(self)`
-  - `test_same_layer_no_violation` (method, line 29) `def test_same_layer_no_violation(self)`
-  - `test_forbidden_edge_detected` (method, line 36) `def test_forbidden_edge_detected(self)`
-  - `test_allowed_testing_edges_no_violation` (method, line 46) `def test_allowed_testing_edges_no_violation(self)`
-  - `test_multiple_violations` (method, line 57) `def test_multiple_violations(self)`
-  - `test_utility_layer_ignored` (method, line 75) `def test_utility_layer_ignored(self)`
-  - `test_violation_summary` (method, line 82) `def test_violation_summary(self)`
-  - `test_resolved_edges_also_checked` (method, line 104) `def test_resolved_edges_also_checked(self)`
-  - `test_presentation_to_data_access_forbidden` (method, line 115) `def test_presentation_to_data_access_forbidden(self)`
-- Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_config.py), [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_layer_rules.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_models.py)
 
 
 Next: [KB_tests_p3.md](Agent-KB_tests_p3)

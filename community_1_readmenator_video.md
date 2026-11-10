@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 38 file(s) rooted at `tests` with dominant language py (cohesion 0.34). Central symbols: `ArchitectureLinter`, `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_video.py) (109 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
+This community groups 38 file(s) rooted at `tests` with dominant language py (cohesion 0.34). Central symbols: `ArchitectureLinter`, `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/8cd446b6ea7fe1c13379a44e0d4a512be0e783f2/readmenator/_video.py) (114 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
 
 ## Files
 
@@ -81,7 +81,7 @@ This community groups 38 file(s) rooted at `tests` with dominant language py (co
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 77
+- Internal resolved imports (EXTRACTED): 78
 - Cross-boundary resolved imports (EXTRACTED): 162
 
 ## Connections
