@@ -5,13 +5,13 @@
 
 **Wiki**
 
-- [community_0_readmenator_parsers](community_0_readmenator_parsers)
-- [community_1_readmenator_video](community_1_readmenator_video)
-- [community_2_readmenator_agent_output](community_2_readmenator_agent_output)
-- [community_3_readmenator_graphrag](community_3_readmenator_graphrag)
-- [community_4_readmenator_pipeline](community_4_readmenator_pipeline)
-- [community_5_readmenator_diagrams](community_5_readmenator_diagrams)
-- [community_6_readmenator_flowcharts](community_6_readmenator_flowcharts)
+- [community_0_readmenator_app](community_0_readmenator_app)
+- [community_1_readmenator_parsers](community_1_readmenator_parsers)
+- [community_2_readmenator_pipeline](community_2_readmenator_pipeline)
+- [community_3_readmenator_diagrams](community_3_readmenator_diagrams)
+- [community_4_readmenator_mcp_server](community_4_readmenator_mcp_server)
+- [community_5_readmenator_flowcharts](community_5_readmenator_flowcharts)
+- [community_6_readmenator_video](community_6_readmenator_video)
 - [community_7_orphans](community_7_orphans)
 - [concepts](concepts)
 - [queries](queries)
