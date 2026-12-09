@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/a9971f32292f5649cb48179072ebe2b6b0d2f747/readmenator/_config.py) (114 dependents)
+Riskiest file: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/90fe062e39d2b38fc5cc34cf3d63ef2e4621dce2/readmenator/_config.py) (114 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

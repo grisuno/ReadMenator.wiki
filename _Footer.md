@@ -1,1 +1,1 @@
-Generated offline by readmenator from commit `a9971f32292f`. Edits here are overwritten by `readmenator . --rebuild`.
+Generated offline by readmenator from commit `90fe062e39d2`. Edits here are overwritten by `readmenator . --rebuild`.
