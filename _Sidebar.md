@@ -5,9 +5,9 @@
 
 **Wiki**
 
-- [community_0_readmenator_dataflow](community_0_readmenator_dataflow)
-- [community_1_readmenator_app](community_1_readmenator_app)
-- [community_2_readmenator_parsers](community_2_readmenator_parsers)
+- [community_0_readmenator_uml](community_0_readmenator_uml)
+- [community_1_readmenator_parsers](community_1_readmenator_parsers)
+- [community_2_readmenator_app](community_2_readmenator_app)
 - [community_3_readmenator_pipeline](community_3_readmenator_pipeline)
 - [community_4_readmenator_diagrams](community_4_readmenator_diagrams)
 - [community_5_readmenator_flowcharts](community_5_readmenator_flowcharts)

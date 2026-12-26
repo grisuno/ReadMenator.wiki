@@ -1,74 +1,75 @@
 # readmenator: _video
 
-*Community 6 | 13 files | cohesion 0.29*
+*Community 6 | 14 files | cohesion 0.28*
 
 ## Definition
 
-This community groups 13 file(s) rooted at `tests` with dominant language py (cohesion 0.29). Central symbols: `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `GitHistoryReader`, `HistoryRelease`, `ImportResolver`, `PolyglotScanner`, `SoundtrackComposer`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_video.py) (115 symbols). Documented purpose: Git history replay: read release snapshots from a repository.  The video needs the growth story of a project, not only its final shape. This module walks the gi.
+This community groups 14 file(s) rooted at `readmenator` with dominant language py (cohesion 0.28). Central symbols: `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `GitHistoryReader`, `HistoryRelease`, `ImportResolver`, `ParsedBlob`, `PolyglotScanner`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_video.py) (117 symbols). Documented purpose: Git history replay: read release snapshots from a repository.  The video needs the growth story of a project, not only its final shape. This module walks the gi.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`readmenator/_githistory.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py) | py | utility | 23 | yes |
-| [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py) | py | utility | 17 | yes |
-| [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_scanner.py) | py | utility | 16 | yes |
-| [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_soundtrack.py) | py | utility | 27 | yes |
-| [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_taint.py) | py | utility | 6 | yes |
-| [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_video.py) | py | utility | 115 | yes |
-| [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_githistory.py) | py | testing | 22 | yes |
-| [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_resolver.py) | py | testing | 22 | yes |
-| [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_scanner.py) | py | testing | 21 | no |
-| [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_soundtrack.py) | py | testing | 51 | yes |
-| [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_taint.py) | py | testing | 10 | no |
-| [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_taint_bdd.py) | py | testing | 26 | yes |
-| [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_video.py) | py | testing | 31 | yes |
+| [`readmenator/_githistory.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py) | py | utility | 28 | yes |
+| [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_resolver.py) | py | utility | 18 | yes |
+| [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_scanner.py) | py | utility | 17 | yes |
+| [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_soundtrack.py) | py | utility | 27 | yes |
+| [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_taint.py) | py | utility | 6 | yes |
+| [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_video.py) | py | utility | 117 | yes |
+| [`readmenator/_walk.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_walk.py) | py | utility | 1 | yes |
+| [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_githistory.py) | py | testing | 22 | yes |
+| [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_resolver.py) | py | testing | 22 | yes |
+| [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_scanner.py) | py | testing | 21 | no |
+| [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_soundtrack.py) | py | testing | 51 | yes |
+| [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_taint.py) | py | testing | 10 | no |
+| [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_taint_bdd.py) | py | testing | 26 | yes |
+| [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_video.py) | py | testing | 31 | yes |
 
 ## Key Symbols
 
-- `HistoryRelease` (class, [`readmenator/_githistory.py:43`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L43)) `class HistoryRelease` - One point of the repository timeline.
-- `GitHistoryReader` (class, [`readmenator/_githistory.py:67`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L67)) `class GitHistoryReader` - Read release snapshots from a git repository (read-only).
-- `__init__` (method, [`readmenator/_githistory.py:76`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L76)) `def __init__(self, config, runner)` - Initialise the reader with configuration and optional runner.
-- `available` (method, [`readmenator/_githistory.py:81`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L81)) `def available(self, project_root)` - Return ``True`` when the target looks like a readable git checkout.
-- `timeline` (method, [`readmenator/_githistory.py:100`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L100)) `def timeline(self, project_root)` - Build the ordered release timeline of a repository.
-- `_entries` (method, [`readmenator/_githistory.py:139`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L139)) `def _entries(self, root)` - Collect ``(label, ref, commit, date)`` points of the timeline.
-- `_genesis` (method, [`readmenator/_githistory.py:162`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L162)) `def _genesis(self, root)` - Return the root commits of the current history with their dates.
-- `_tags` (method, [`readmenator/_githistory.py:171`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L171)) `def _tags(self, root)` - Return ``(ref, commit, date)`` for every tag, oldest first.
-- `_head` (method, [`readmenator/_githistory.py:191`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L191)) `def _head(self, root)` - Return the HEAD commit sha and its date.
-- `_commit_date` (method, [`readmenator/_githistory.py:198`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L198)) `def _commit_date(self, root, commit)` - Return the ISO date of a commit.
-- `_snapshot` (method, [`readmenator/_githistory.py:202`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L202)) `def _snapshot(self, root, label, ref, commit, date)` - Materialise and parse the source tree of one commit.
-- `_resolve_links` (method, [`readmenator/_githistory.py:233`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L233)) `def _resolve_links(self, file_ids, edges, root)` - Resolve raw import strings into project-internal file pairs.
-- `_source_files` (method, [`readmenator/_githistory.py:247`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L247)) `def _source_files(self, tree)` - Filter a tree listing down to parseable, non-generated sources.
-- `_is_source` (method, [`readmenator/_githistory.py:261`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L261)) `def _is_source(self, path, scanner)` - Return ``True`` when a tracked path is a source file worth parsing.
-- `_tree` (method, [`readmenator/_githistory.py:274`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L274)) `def _tree(self, root, commit)` - Return ``(blob_sha, path)`` for every file tracked at a commit.
-- `_blobs` (method, [`readmenator/_githistory.py:279`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L279)) `def _blobs(self, root, shas)` - Read blob contents for the given object ids.
-- `_git` (method, [`readmenator/_githistory.py:296`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L296)) `def _git(self, root, args)` - Run a git command and return its stdout as text.
-- `_git_bytes` (method, [`readmenator/_githistory.py:301`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L301)) `def _git_bytes(self, root, args)` - Run a git command and return its raw stdout.
-- `_run` (method, [`readmenator/_githistory.py:308`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L308)) `def _run(self, root, args, stdin_file, stdout_file)` - Run a git command with a timeout, returning ``None`` on failure.
-- `_git_env` (method, [`readmenator/_githistory.py:333`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L333)) `def _git_env()` - Return the environment for git calls, without repository overrides.
-- `_version_label` (method, [`readmenator/_githistory.py:341`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L341)) `def _version_label(ref)` - Normalise a tag name into a version label.
-- `_parse_tree` (method, [`readmenator/_githistory.py:353`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L353)) `def _parse_tree(raw)` - Parse ``git ls-tree -r -z`` output into ``(sha, path)`` pairs.
-- `_parse_blobs` (method, [`readmenator/_githistory.py:367`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py#L367)) `def _parse_blobs(payload)` - Parse ``git cat-file --batch`` output into ``{sha: content}``.
-- `ImportResolver` (class, [`readmenator/_resolver.py:18`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L18)) `class ImportResolver` - Resolves raw import strings to project file paths.
-- `__init__` (method, [`readmenator/_resolver.py:61`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L61)) `def __init__(self, file_ids, root, extensions, include_dirs)` - Initialise the resolver with all known file paths.
-- `_build_stem_index` (method, [`readmenator/_resolver.py:83`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L83)) `def _build_stem_index(self, file_ids)` - Map file stems (without extension) to their full paths.
-- `_build_dir_index` (method, [`readmenator/_resolver.py:93`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L93)) `def _build_dir_index(self, file_ids)` - Map directory paths to the files they contain.
-- `resolve` (method, [`readmenator/_resolver.py:110`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L110)) `def resolve(self, import_str, source_file)` - Resolve an import string to a concrete project file path.
-- `resolve_all` (method, [`readmenator/_resolver.py:163`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L163)) `def resolve_all(self, import_str, source_file)` - Resolve *import_str* to all possible matching project file paths.
-- `_resolve_include_dirs` (method, [`readmenator/_resolver.py:179`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py#L179)) `def _resolve_include_dirs(self, import_str)` - Resolve *import_str* against configured ``-I`` include dirs.
+- `HistoryRelease` (class, [`readmenator/_githistory.py:41`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L41)) `class HistoryRelease` - One point of the repository timeline.
+- `ParsedBlob` (class, [`readmenator/_githistory.py:65`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L65)) `class ParsedBlob(NamedTuple)` - What the timeline needs from one parsed file version.
+- `GitHistoryReader` (class, [`readmenator/_githistory.py:77`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L77)) `class GitHistoryReader` - Read release snapshots from a git repository (read-only).
+- `__init__` (method, [`readmenator/_githistory.py:86`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L86)) `def __init__(self, config, runner)` - Initialise the reader with configuration and optional runner.
+- `available` (method, [`readmenator/_githistory.py:93`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L93)) `def available(self, project_root)` - Return ``True`` when the target looks like a readable git checkout.
+- `timeline` (method, [`readmenator/_githistory.py:112`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L112)) `def timeline(self, project_root)` - Build the ordered release timeline of a repository.
+- `_cache_path` (method, [`readmenator/_githistory.py:154`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L154)) `def _cache_path(self, root)` - Return the parsed-version cache file, or None when disabled or unsafe.
+- `_cache_key` (method, [`readmenator/_githistory.py:162`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L162)) `def _cache_key(self)` - Digest the settings and parser sources that shape a parsed version.
+- `_load_parsed` (method, [`readmenator/_githistory.py:173`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L173)) `def _load_parsed(self, root)` - Load file versions parsed by earlier runs.
+- `_save_parsed` (method, [`readmenator/_githistory.py:203`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L203)) `def _save_parsed(self, root)` - Persist the file versions this timeline used (never fatal).
+- `_entries` (method, [`readmenator/_githistory.py:224`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L224)) `def _entries(self, root)` - Collect ``(label, ref, commit, date)`` points of the timeline.
+- `_genesis` (method, [`readmenator/_githistory.py:247`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L247)) `def _genesis(self, root)` - Return the root commits of the current history with their dates.
+- `_tags` (method, [`readmenator/_githistory.py:256`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L256)) `def _tags(self, root)` - Return ``(ref, commit, date)`` for every tag, oldest first.
+- `_head` (method, [`readmenator/_githistory.py:276`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L276)) `def _head(self, root)` - Return the HEAD commit sha and its date.
+- `_commit_date` (method, [`readmenator/_githistory.py:283`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L283)) `def _commit_date(self, root, commit)` - Return the ISO date of a commit.
+- `_snapshot` (method, [`readmenator/_githistory.py:287`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L287)) `def _snapshot(self, root, label, ref, commit, date)` - Materialise and parse the source tree of one commit.
+- `_parse_new` (method, [`readmenator/_githistory.py:312`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L312)) `def _parse_new(self, root, sources)` - Read and parse the file versions no earlier release contained.
+- `_resolve_links` (method, [`readmenator/_githistory.py:337`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L337)) `def _resolve_links(self, file_ids, edges, root)` - Resolve raw import strings into project-internal file pairs.
+- `_source_files` (method, [`readmenator/_githistory.py:351`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L351)) `def _source_files(self, tree)` - Filter a tree listing down to parseable, non-generated sources.
+- `_is_source` (method, [`readmenator/_githistory.py:365`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L365)) `def _is_source(self, path, scanner)` - Return ``True`` when a tracked path is a source file worth parsing.
+- `_tree` (method, [`readmenator/_githistory.py:378`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L378)) `def _tree(self, root, commit)` - Return ``(blob_sha, path)`` for every file tracked at a commit.
+- `_blobs` (method, [`readmenator/_githistory.py:383`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L383)) `def _blobs(self, root, shas)` - Read blob contents for the given object ids.
+- `_git` (method, [`readmenator/_githistory.py:400`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L400)) `def _git(self, root, args)` - Run a git command and return its stdout as text.
+- `_git_bytes` (method, [`readmenator/_githistory.py:405`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L405)) `def _git_bytes(self, root, args)` - Run a git command and return its raw stdout.
+- `_run` (method, [`readmenator/_githistory.py:412`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L412)) `def _run(self, root, args, stdin_file, stdout_file)` - Run a git command with a timeout, returning ``None`` on failure.
+- `_version_label` (method, [`readmenator/_githistory.py:437`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L437)) `def _version_label(ref)` - Normalise a tag name into a version label.
+- `_parse_tree` (method, [`readmenator/_githistory.py:449`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L449)) `def _parse_tree(raw)` - Parse ``git ls-tree -r -z`` output into ``(sha, path)`` pairs.
+- `_parse_blobs` (method, [`readmenator/_githistory.py:463`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py#L463)) `def _parse_blobs(payload)` - Parse ``git cat-file --batch`` output into ``{sha: content}``.
+- `ImportResolver` (class, [`readmenator/_resolver.py:18`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_resolver.py#L18)) `class ImportResolver` - Resolves raw import strings to project file paths.
+- `__init__` (method, [`readmenator/_resolver.py:61`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_resolver.py#L61)) `def __init__(self, file_ids, root, extensions, include_dirs)` - Initialise the resolver with all known file paths.
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 17
-- Cross-boundary resolved imports (EXTRACTED): 34
+- Internal resolved imports (EXTRACTED): 18
+- Cross-boundary resolved imports (EXTRACTED): 38
 
 ## Connections
 
 - [EXTRACTED] depends_on community 3 <-> 6 (strength 0.9): Extracted import edge crosses communities: readmenator/_agent_output.py imports readmenator/_resolver.py.
-- [EXTRACTED] depends_on community 1 <-> 6 (strength 0.9): Extracted import edge crosses communities: readmenator/_app.py imports readmenator/_resolver.py.
+- [EXTRACTED] depends_on community 2 <-> 6 (strength 0.9): Extracted import edge crosses communities: readmenator/_app.py imports readmenator/_resolver.py.
 - [EXTRACTED] depends_on community 4 <-> 6 (strength 0.9): Extracted import edge crosses communities: readmenator/_forcegraph.py imports readmenator/_resolver.py.
 - [EXTRACTED] depends_on community 6 <-> 0 (strength 0.9): Extracted import edge crosses communities: readmenator/_githistory.py imports readmenator/_config.py.
-- [EXTRACTED] depends_on community 6 <-> 2 (strength 0.9): Extracted import edge crosses communities: readmenator/_scanner.py imports readmenator/_models.py.
+- [EXTRACTED] depends_on community 6 <-> 1 (strength 0.9): Extracted import edge crosses communities: readmenator/_githistory.py imports readmenator/_models.py.
 
 ## Risks
 
@@ -76,22 +77,23 @@ This community groups 13 file(s) rooted at `tests` with dominant language py (co
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_scanner.py))? What purpose do they serve?
+- Why do 2 file(s) lack file-level docs (e.g. [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_scanner.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _video changed?
-- Should readmenator: _video be split, given cohesion 0.29?
+- Should readmenator: _video be split, given cohesion 0.28?
 
 ## Sources
 
-- [`readmenator/_githistory.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_githistory.py)
-- [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_resolver.py)
-- [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_scanner.py)
-- [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_soundtrack.py)
-- [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_taint.py)
-- [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/readmenator/_video.py)
-- [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_githistory.py)
-- [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_resolver.py)
-- [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_scanner.py)
-- [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_soundtrack.py)
-- [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_taint.py)
-- [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_taint_bdd.py)
-- [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/3c28c5cdb01aff4b075c4ebeea789145d7cc7655/tests/test_video.py)
+- [`readmenator/_githistory.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_githistory.py)
+- [`readmenator/_resolver.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_resolver.py)
+- [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_scanner.py)
+- [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_soundtrack.py)
+- [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_taint.py)
+- [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_video.py)
+- [`readmenator/_walk.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_walk.py)
+- [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_githistory.py)
+- [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_resolver.py)
+- [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_scanner.py)
+- [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_soundtrack.py)
+- [`tests/test_taint.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_taint.py)
+- [`tests/test_taint_bdd.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_taint_bdd.py)
+- [`tests/test_video.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_video.py)

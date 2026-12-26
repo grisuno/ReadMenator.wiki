@@ -39,9 +39,9 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_readmenator_dataflow.md
-community_1_readmenator_app.md
-community_2_readmenator_parsers.md
+community_0_readmenator_uml.md
+community_1_readmenator_parsers.md
+community_2_readmenator_app.md
 community_3_readmenator_pipeline.md
 community_4_readmenator_diagrams.md
 community_5_readmenator_flowcharts.md
