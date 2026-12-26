@@ -2,19 +2,19 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 179 files at commit `54ef40d25062`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 179 files at commit `bd6c32ee43e3`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
-- What it is: A token-free, offline, production-grade polyglot codebase knowledge graph & architectural analyzer. ([`README.md:7`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/README.md#L7))
+- What it is: A token-free, offline, production-grade polyglot codebase knowledge graph & architectural analyzer. ([`README.md:7`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/README.md#L7))
 - Domain vocabulary (term, files): `readmenator` (123), `file` (108), `graph` (80), `files` (80), `project` (73), `node` (68), `config` (67), `one` (66), `set` (65), `without` (64), `edges` (63), `path` (62), `symbols` (62), `build` (60), `text` (59)
-- Subsystem `readmenator: _dataflow`: 37 files, core [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py): Procedural intra-function dataflow analysis for readmenator.
-- Subsystem `readmenator/parsers`: 30 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_models.py): Data model types for the readmenator knowledge graph.
-- Subsystem `readmenator: _app`: 28 files, core [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py): Application orchestrator: scan, resolve, analyze, and write every output.
-- Subsystem `readmenator: _pipeline`: 28 files, core [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pipeline.py): AnalyzerFactory (lazy component construction) and DeepAnalysisRunner.
-- Subsystem `readmenator: _diagrams`: 20 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
-- Subsystem `readmenator: _flowcharts`: 17 files, core [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_flowcharts.py): Architecture and execution-flow Mermaid diagrams from static structure.
-- Subsystem `readmenator: _video`: 15 files, core [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py): Cinematic codebase overview video, general purpose.
+- Subsystem `readmenator: _pipeline`: 51 files, core [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_pipeline.py): AnalyzerFactory (lazy component construction) and DeepAnalysisRunner.
+- Subsystem `readmenator: _app`: 34 files, core [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_app.py): Application orchestrator: scan, resolve, analyze, and write every output.
+- Subsystem `readmenator/parsers`: 34 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_models.py): Data model types for the readmenator knowledge graph.
+- Subsystem `readmenator: _diagrams`: 20 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
+- Subsystem `readmenator: _mcp_server`: 17 files, core [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_mcp_server.py): MCP (Model Context Protocol) stdio server for ReadMenator.
+- Subsystem `readmenator: _flowcharts`: 15 files, core [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_flowcharts.py): Architecture and execution-flow Mermaid diagrams from static structure.
+- Subsystem `readmenator: _video`: 4 files, core [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_video.py): Cinematic codebase overview video, general purpose.
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -29,7 +29,7 @@ Detected commands:
 
 Session protocol:
 1. Start: read this file, then `readmenator . fresh` (exit 1 means run `readmenator . --rebuild`).
-2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
+2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
 3. Before editing a file: `grep -n '<file>' readmenator-agent/GOTCHAS.md readmenator-agent/SECURITY.md`.
 4. After the change: run the tests above, then `readmenator . --rebuild` so the maps, wiki, and this file stay true.
 5. End: record decisions, business rules, and gotchas with `readmenator . remember "<note>" --kind decision`.
@@ -37,35 +37,35 @@ Session protocol:
 ## 3. Rules and constraints
 
 Declared:
-- Config is the single source of truth for all constants ([`CLAUDE.md:935`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L935))
-- Symbol creation logic is not duplicated across parsers ([`CLAUDE.md:936`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L936))
-- Docstring extraction lives once in LanguageParser base class ([`CLAUDE.md:937`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L937))
-- File-level doc extraction lives once in PolyglotScanner ([`CLAUDE.md:938`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L938))
-- All analysis thresholds in Config, never hardcoded ([`CLAUDE.md:939`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L939))
-- Single Responsibility: each module has one job ([`CLAUDE.md:942`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L942))
-- Open/Closed: add parsers/analyzers without modifying existing code ([`CLAUDE.md:943`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L943))
-- Liskov Substitution: all parsers inherit from LanguageParser ([`CLAUDE.md:944`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L944))
-- Interface Segregation: each contract exposes minimal surface ([`CLAUDE.md:945`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L945))
-- Dependency Inversion: app depends on abstractions (Config, Scanner) ([`CLAUDE.md:946`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L946))
-- No absolute paths in source code ([`CLAUDE.md:949`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L949))
-- No network calls from the core scanner ([`CLAUDE.md:950`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L950))
-- Symlinks rejected ([`CLAUDE.md:951`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L951))
-- File size limits enforced ([`CLAUDE.md:952`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L952))
-- Directory depth limits enforced ([`CLAUDE.md:953`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L953))
-- All parsing exceptions caught ([`CLAUDE.md:954`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L954))
-- No external API calls in any analysis or export module ([`CLAUDE.md:955`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L955))
-- Pattern-based security analyzer with 18 language rule sets ([`CLAUDE.md:956`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L956))
-- Privacy mode strips source snippets from output ([`CLAUDE.md:957`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L957))
-- Fix any security issues found (symlinks, path traversal, size limits) ([`CLAUDE.md:986`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L986))
-- Remove hardcoded values and move to Config if they are tuneable ([`CLAUDE.md:987`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L987))
-- Update tests to cover new behaviors ([`CLAUDE.md:988`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L988))
-- Keep the "Classs" pluralization fix intact ([`CLAUDE.md:989`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L989))
-- Do not add absolute paths ([`CLAUDE.md:990`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L990))
-- Do not add external dependencies to the core scanner ([`CLAUDE.md:991`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L991))
-- Maintain backward compatibility of the CLI interface ([`CLAUDE.md:992`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L992))
-- Update this CLAUDE.md and README.md for any contract changes ([`CLAUDE.md:993`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L993))
-- Fix inline imports (move to top of file) ([`CLAUDE.md:994`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L994))
-- Add type annotations to all function signatures ([`CLAUDE.md:995`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L995))
+- Config is the single source of truth for all constants ([`CLAUDE.md:935`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L935))
+- Symbol creation logic is not duplicated across parsers ([`CLAUDE.md:936`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L936))
+- Docstring extraction lives once in LanguageParser base class ([`CLAUDE.md:937`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L937))
+- File-level doc extraction lives once in PolyglotScanner ([`CLAUDE.md:938`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L938))
+- All analysis thresholds in Config, never hardcoded ([`CLAUDE.md:939`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L939))
+- Single Responsibility: each module has one job ([`CLAUDE.md:942`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L942))
+- Open/Closed: add parsers/analyzers without modifying existing code ([`CLAUDE.md:943`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L943))
+- Liskov Substitution: all parsers inherit from LanguageParser ([`CLAUDE.md:944`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L944))
+- Interface Segregation: each contract exposes minimal surface ([`CLAUDE.md:945`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L945))
+- Dependency Inversion: app depends on abstractions (Config, Scanner) ([`CLAUDE.md:946`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L946))
+- No absolute paths in source code ([`CLAUDE.md:949`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L949))
+- No network calls from the core scanner ([`CLAUDE.md:950`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L950))
+- Symlinks rejected ([`CLAUDE.md:951`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L951))
+- File size limits enforced ([`CLAUDE.md:952`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L952))
+- Directory depth limits enforced ([`CLAUDE.md:953`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L953))
+- All parsing exceptions caught ([`CLAUDE.md:954`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L954))
+- No external API calls in any analysis or export module ([`CLAUDE.md:955`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L955))
+- Pattern-based security analyzer with 18 language rule sets ([`CLAUDE.md:956`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L956))
+- Privacy mode strips source snippets from output ([`CLAUDE.md:957`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L957))
+- Fix any security issues found (symlinks, path traversal, size limits) ([`CLAUDE.md:986`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L986))
+- Remove hardcoded values and move to Config if they are tuneable ([`CLAUDE.md:987`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L987))
+- Update tests to cover new behaviors ([`CLAUDE.md:988`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L988))
+- Keep the "Classs" pluralization fix intact ([`CLAUDE.md:989`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L989))
+- Do not add absolute paths ([`CLAUDE.md:990`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L990))
+- Do not add external dependencies to the core scanner ([`CLAUDE.md:991`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L991))
+- Maintain backward compatibility of the CLI interface ([`CLAUDE.md:992`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L992))
+- Update this CLAUDE.md and README.md for any contract changes ([`CLAUDE.md:993`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L993))
+- Fix inline imports (move to top of file) ([`CLAUDE.md:994`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L994))
+- Add type annotations to all function signatures ([`CLAUDE.md:995`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L995))
 - Maintain strict separation of concerns. (`.cursorrules:5`)
 - UI/presentation components must not contain business logic or database queries. (`.cursorrules:6`)
 - Business logic must not depend on presentation or infrastructure details. (`.cursorrules:7`)
@@ -78,26 +78,26 @@ Declared:
 - Follow the existing code style and naming conventions. (`.cursorrules:14`)
 
 Measured baseline:
-- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-agent/SECURITY.md)); do not add new ones.
-- Dependency cycles: 0; layer violations: 13 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-agent/GOTCHAS.md)).
+- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-agent/SECURITY.md)); do not add new ones.
+- Dependency cycles: 0; layer violations: 13 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-agent/GOTCHAS.md)).
 
 ## 4. Style norms
 
 Declared:
-- English only, no emojis, docstrings on every function, no code comments. ([`AGENTS.md:39`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L39))
-- Standard library only; no new runtime dependencies. ([`AGENTS.md:40`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L40))
-- Every tuneable goes in `Config`; every output path comes from Config. ([`AGENTS.md:41`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L41))
-- One module per contract and one `tests/test_<contract>.py` per module. ([`AGENTS.md:42`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L42))
-- Escape untrusted text at the boundary; refuse symlinks; bound every loop. ([`AGENTS.md:43`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L43))
-- Never commit generated artifacts unless the task explicitly asks. ([`AGENTS.md:44`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L44))
-- Update [`CLAUDE.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md) and [`CHANGELOG.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CHANGELOG.md) when a contract changes. ([`AGENTS.md:45`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/AGENTS.md#L45))
-- All progress/report messages use `logging.getLogger(__name__)` (never `print()`) ([`CLAUDE.md:960`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L960))
-- User-facing output (query results, summaries) uses `print()` to stdout ([`CLAUDE.md:961`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L961))
-- Logging format configured in `__main__.py` via `logging.basicConfig` ([`CLAUDE.md:962`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L962))
-- Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:963`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L963))
+- English only, no emojis, docstrings on every function, no code comments. ([`AGENTS.md:39`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L39))
+- Standard library only; no new runtime dependencies. ([`AGENTS.md:40`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L40))
+- Every tuneable goes in `Config`; every output path comes from Config. ([`AGENTS.md:41`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L41))
+- One module per contract and one `tests/test_<contract>.py` per module. ([`AGENTS.md:42`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L42))
+- Escape untrusted text at the boundary; refuse symlinks; bound every loop. ([`AGENTS.md:43`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L43))
+- Never commit generated artifacts unless the task explicitly asks. ([`AGENTS.md:44`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L44))
+- Update [`CLAUDE.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md) and [`CHANGELOG.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CHANGELOG.md) when a contract changes. ([`AGENTS.md:45`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/AGENTS.md#L45))
+- All progress/report messages use `logging.getLogger(__name__)` (never `print()`) ([`CLAUDE.md:960`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L960))
+- User-facing output (query results, summaries) uses `print()` to stdout ([`CLAUDE.md:961`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L961))
+- Logging format configured in `__main__.py` via `logging.basicConfig` ([`CLAUDE.md:962`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L962))
+- Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:963`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L963))
 
 Measured baseline:
-- py: 177 files, 3589 symbols; docstrings on 58% of symbols; functions snake_case (96%); types PascalCase (100%); median file 208 lines, max 4258.
+- py: 177 files, 3596 symbols; docstrings on 58% of symbols; functions snake_case (96%); types PascalCase (100%); median file 208 lines, max 4258.
 - js: 1 files, 35 symbols; docstrings on 100% of symbols; functions snake_case (80%); types PascalCase (40%); median file 5 lines, max 5.
 - sh: 1 files, 1 symbols; docstrings on 100% of symbols; functions snake_case (100%); median file 42 lines, max 42.
 - Tests: 64 files under tests; follow the existing naming (e.g. `test_agent_friendliness.py`).
@@ -105,20 +105,20 @@ Measured baseline:
 ## 5. Minimum deliverables
 
 Declared:
-- Tests named as `test_<contract>_<behavior>` (BDD style) ([`CLAUDE.md:966`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L966))
-- Each module has its own test class ([`CLAUDE.md:967`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L967))
-- Security behaviors tested explicitly ([`CLAUDE.md:968`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L968))
-- Edge cases tested (empty files, syntax errors, symlinks) ([`CLAUDE.md:969`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L969))
-- Integration tests validate end-to-end pipeline ([`CLAUDE.md:970`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L970))
-- "Classs" regression test prevents re-introduction ([`CLAUDE.md:971`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L971))
-- All new modules have complete contract test suites ([`CLAUDE.md:972`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L972))
-- Mutation check after SDD+TDD+BDD: introduce one-line mutants (validation bypass, escaping bypass, ordering change); a killed mutant fails at least one test, a surviving mutant requires a stronger test before refactor ([`CLAUDE.md:973`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L973))
-- Property-based parser tests skip cleanly when hypothesis is not installed (inert strategy placeholders, identity decorators) ([`CLAUDE.md:974`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L974))
-- English only, no emojis, no prose comments, docstrings on every public and private function ([`CLAUDE.md:977`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L977))
-- DRY and SOLID, one self-contained file per contract, production code with no placeholders or simplifications ([`CLAUDE.md:978`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L978))
-- No hardcoded tuneables or magic numbers: every setting lives in Config ([`CLAUDE.md:979`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L979))
-- No absolute paths, no network calls from analysis or export modules, all untrusted text escaped at the boundary ([`CLAUDE.md:980`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L980))
-- Boy scout: any technical debt or security flaw found during the change is fixed without losing functionality ([`CLAUDE.md:981`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L981))
+- Tests named as `test_<contract>_<behavior>` (BDD style) ([`CLAUDE.md:966`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L966))
+- Each module has its own test class ([`CLAUDE.md:967`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L967))
+- Security behaviors tested explicitly ([`CLAUDE.md:968`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L968))
+- Edge cases tested (empty files, syntax errors, symlinks) ([`CLAUDE.md:969`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L969))
+- Integration tests validate end-to-end pipeline ([`CLAUDE.md:970`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L970))
+- "Classs" regression test prevents re-introduction ([`CLAUDE.md:971`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L971))
+- All new modules have complete contract test suites ([`CLAUDE.md:972`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L972))
+- Mutation check after SDD+TDD+BDD: introduce one-line mutants (validation bypass, escaping bypass, ordering change); a killed mutant fails at least one test, a surviving mutant requires a stronger test before refactor ([`CLAUDE.md:973`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L973))
+- Property-based parser tests skip cleanly when hypothesis is not installed (inert strategy placeholders, identity decorators) ([`CLAUDE.md:974`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L974))
+- English only, no emojis, no prose comments, docstrings on every public and private function ([`CLAUDE.md:977`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L977))
+- DRY and SOLID, one self-contained file per contract, production code with no placeholders or simplifications ([`CLAUDE.md:978`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L978))
+- No hardcoded tuneables or magic numbers: every setting lives in Config ([`CLAUDE.md:979`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L979))
+- No absolute paths, no network calls from analysis or export modules, all untrusted text escaped at the boundary ([`CLAUDE.md:980`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L980))
+- Boy scout: any technical debt or security flaw found during the change is fixed without losing functionality ([`CLAUDE.md:981`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/CLAUDE.md#L981))
 
 Measured baseline:
 - Tests pass: `python -m pytest -q`.
@@ -130,9 +130,9 @@ Measured baseline:
 
 ## 6. Risks to respect
 
-- God nodes (changes ripple widely): [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_models.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pipeline.py), [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/parsers/__init__.py)
-- Hotspots (complex and central): [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_vendor/force-graph.min.js), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py), [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_parsers.py)
-- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-agent/SECURITY.md).
+- God nodes (changes ripple widely): [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_config.py), [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_models.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_app.py), [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_pipeline.py), [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/parsers/__init__.py)
+- Hotspots (complex and central): [`readmenator/_vendor/force-graph.min.js`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_vendor/force-graph.min.js), [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_video.py), [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_app.py), [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator/_diagrams.py), [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/tests/test_parsers.py)
+- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/ReadMenator/blob/bd6c32ee43e3bcfb382fd2f4ec4295baa81ab662/readmenator-agent/SECURITY.md).
 
 ## 7. Session log (preserved across rebuilds)
 

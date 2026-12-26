@@ -5,11 +5,11 @@
 
 **Wiki**
 
-- [community_0_readmenator_dataflow](community_0_readmenator_dataflow)
-- [community_1_readmenator_parsers](community_1_readmenator_parsers)
-- [community_2_readmenator_app](community_2_readmenator_app)
-- [community_3_readmenator_pipeline](community_3_readmenator_pipeline)
-- [community_4_readmenator_diagrams](community_4_readmenator_diagrams)
+- [community_0_readmenator_pipeline](community_0_readmenator_pipeline)
+- [community_1_readmenator_app](community_1_readmenator_app)
+- [community_2_readmenator_parsers](community_2_readmenator_parsers)
+- [community_3_readmenator_diagrams](community_3_readmenator_diagrams)
+- [community_4_readmenator_mcp_server](community_4_readmenator_mcp_server)
 - [community_5_readmenator_flowcharts](community_5_readmenator_flowcharts)
 - [community_6_readmenator_video](community_6_readmenator_video)
 - [community_7_orphans](community_7_orphans)
