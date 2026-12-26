@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 15 file(s) rooted at `readmenator` with dominant language py (cohesion 0.29). Central symbols: `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `GitHistoryReader`, `HistoryRelease`, `ImportResolver`, `ParsedBlob`, `PolyglotScanner`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py) (117 symbols). Documented purpose: Git history replay: read release snapshots from a repository.  The video needs the growth story of a project, not only its final shape. This module walks the gi.
+This community groups 15 file(s) rooted at `tests` with dominant language py (cohesion 0.29). Central symbols: `AudioCue`, `Backdrop`, `CinematicVideoRenderer`, `GitHistoryReader`, `HistoryRelease`, `ImportResolver`, `ParsedBlob`, `PolyglotScanner`. Core file: [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py) (117 symbols). Documented purpose: Git history replay: read release snapshots from a repository.  The video needs the growth story of a project, not only its final shape. This module walks the gi.
 
 ## Files
 
@@ -17,8 +17,8 @@ This community groups 15 file(s) rooted at `readmenator` with dominant language 
 | [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_soundtrack.py) | py | utility | 27 | yes |
 | [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_taint.py) | py | utility | 6 | yes |
 | [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py) | py | utility | 117 | yes |
-| [`readmenator/_walk.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_walk.py) | py | utility | 1 | yes |
 | [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_githistory.py) | py | testing | 22 | yes |
+| [`tests/test_progress.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_progress.py) | py | testing | 21 | no |
 | [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_resolver.py) | py | testing | 22 | yes |
 | [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_scanner.py) | py | testing | 21 | no |
 | [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_soundtrack.py) | py | testing | 51 | yes |
@@ -61,8 +61,8 @@ This community groups 15 file(s) rooted at `readmenator` with dominant language 
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 19
-- Cross-boundary resolved imports (EXTRACTED): 40
+- Internal resolved imports (EXTRACTED): 20
+- Cross-boundary resolved imports (EXTRACTED): 42
 
 ## Connections
 
@@ -78,7 +78,7 @@ This community groups 15 file(s) rooted at `readmenator` with dominant language 
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_scanner.py))? What purpose do they serve?
+- Why do 3 file(s) lack file-level docs (e.g. [`tests/test_progress.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_progress.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _video changed?
 - Should readmenator: _video be split, given cohesion 0.29?
 
@@ -91,8 +91,8 @@ This community groups 15 file(s) rooted at `readmenator` with dominant language 
 - [`readmenator/_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_soundtrack.py)
 - [`readmenator/_taint.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_taint.py)
 - [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py)
-- [`readmenator/_walk.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_walk.py)
 - [`tests/test_githistory.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_githistory.py)
+- [`tests/test_progress.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_progress.py)
 - [`tests/test_resolver.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_resolver.py)
 - [`tests/test_scanner.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_scanner.py)
 - [`tests/test_soundtrack.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_soundtrack.py)

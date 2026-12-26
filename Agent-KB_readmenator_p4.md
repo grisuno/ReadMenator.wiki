@@ -287,23 +287,23 @@ Previous: [KB_readmenator_p3.md](Agent-KB_readmenator_p3)
   - `ProgressReporter` (class, line 52) `class ProgressReporter`
   - `emit` (method, line 35) `def emit(self, record)`
   - `__init__` (method, line 61) `def __init__(self, config, stream)`
-  - `__enter__` (method, line 81) `def __enter__(self)`
-  - `__exit__` (method, line 86) `def __exit__(self, exc_type, exc, tb)`
-  - `_attach` (method, line 93) `def _attach(self)`
-  - `_detach` (method, line 103) `def _detach(self)`
-  - `start` (method, line 113) `def start(self)`
-  - `_overall_fraction` (method, line 125) `def _overall_fraction(self)`
-  - `_eta_seconds` (method, line 133) `def _eta_seconds(self, elapsed, fraction)`
-  - `_render` (method, line 142) `def _render(self, final)`
-  - `_emit` (method, line 157) `def _emit(self, final, force)`
-  - `scan_total` (method, line 175) `def scan_total(self, total)`
-  - `scan_progress` (method, line 180) `def scan_progress(self, processed, scanned, total)`
-  - `set_stage` (method, line 195) `def set_stage(self, name, fraction)`
-  - `advance` (method, line 214) `def advance(self, name, fraction)`
-  - `finish` (method, line 228) `def finish(self)`
-  - `close` (method, line 240) `def close(self)`
+  - `__enter__` (method, line 82) `def __enter__(self)`
+  - `__exit__` (method, line 87) `def __exit__(self, exc_type, exc, tb)`
+  - `_attach` (method, line 94) `def _attach(self)`
+  - `_detach` (method, line 107) `def _detach(self)`
+  - `start` (method, line 118) `def start(self)`
+  - `_overall_fraction` (method, line 130) `def _overall_fraction(self)`
+  - `_eta_seconds` (method, line 138) `def _eta_seconds(self, elapsed, fraction)`
+  - `_render` (method, line 147) `def _render(self, final)`
+  - `_emit` (method, line 162) `def _emit(self, final, force)`
+  - `scan_total` (method, line 180) `def scan_total(self, total)`
+  - `scan_progress` (method, line 185) `def scan_progress(self, processed, scanned, total)`
+  - `set_stage` (method, line 200) `def set_stage(self, name, fraction)`
+  - `advance` (method, line 219) `def advance(self, name, fraction)`
+  - `finish` (method, line 233) `def finish(self)`
+  - `close` (method, line 245) `def close(self)`
 - Depends on: [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py)
-- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py), [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_scanner.py)
+- Imported by: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py), [`readmenator/_scanner.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_scanner.py), [`tests/test_progress.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_progress.py)
 
 ## readmenator/_project_config.py
 - Doc: Per-project persistent configuration (readmenator.toml).

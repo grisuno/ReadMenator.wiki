@@ -1,10 +1,10 @@
 # readmenator: _app
 
-*Community 2 | 28 files | cohesion 0.34*
+*Community 2 | 28 files | cohesion 0.33*
 
 ## Definition
 
-This community groups 28 file(s) rooted at `readmenator` with dominant language py (cohesion 0.34). Central symbols: `Bm25Index`, `Category`, `CompositeRanker`, `DirectoryWatcher`, `DocProjection`, `EdgeInfo`, `EdgeKind`, `GraphRagBuilder`. Core file: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py) (104 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
+This community groups 28 file(s) rooted at `readmenator` with dominant language py (cohesion 0.33). Central symbols: `Bm25Index`, `Category`, `CompositeRanker`, `DirectoryWatcher`, `DocProjection`, `EdgeInfo`, `EdgeKind`, `GraphRagBuilder`. Core file: [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py) (104 symbols). Documented purpose: Launcher shim that runs the readmenator CLI from a source checkout..
 
 ## Files
 
@@ -87,7 +87,7 @@ This community groups 28 file(s) rooted at `readmenator` with dominant language 
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 50
-- Cross-boundary resolved imports (EXTRACTED): 99
+- Cross-boundary resolved imports (EXTRACTED): 100
 
 ## Connections
 
@@ -107,7 +107,7 @@ This community groups 28 file(s) rooted at `readmenator` with dominant language 
 
 - Why do 3 file(s) lack file-level docs (e.g. [`tests/test_integration.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_integration.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _app changed?
-- Should readmenator: _app be split, given cohesion 0.34?
+- Should readmenator: _app be split, given cohesion 0.33?
 
 ## Sources
 

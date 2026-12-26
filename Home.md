@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-12-25 | 178 files | 8 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-25 | 179 files | 8 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -9,7 +9,7 @@
 
 The codebase centres on `_config.py`, `_models.py`, `_app.py`. Architecturally it is 6 layers, dominant utility (98 files) across 8 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Surprising tissue lives between readmenator: _uml, readmenator/parsers, readmenator: _app: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between readmenator: _dataflow, readmenator/parsers, readmenator: _app: 20 extracted cross-community imports and 0 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (88% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -17,14 +17,14 @@ Open work clusters around documentation (88% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 178 |
-| Symbols | 3604 |
-| Resolved imports | 684 |
+| Files | 179 |
+| Symbols | 3625 |
+| Resolved imports | 688 |
 | Languages | js, py, sh |
 | Communities | 8 |
-| Doc coverage | 88% (157/178 files) |
+| Doc coverage | 88% (157/179 files) |
 | Security findings | 0 |
-| Estimated read cost | ~103169 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~103363 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -39,10 +39,10 @@ readmenator query "<question>" --target ReadMenator
 
 ## Concept Wiki
 
-- [readmenator: _uml (39 files, cohesion 0.28)](community_0_readmenator_uml)
+- [readmenator: _dataflow (37 files, cohesion 0.28)](community_0_readmenator_dataflow)
 - [readmenator/parsers (30 files, cohesion 0.50)](community_1_readmenator_parsers)
-- [readmenator: _app (28 files, cohesion 0.34)](community_2_readmenator_app)
-- [readmenator: _pipeline (25 files, cohesion 0.35)](community_3_readmenator_pipeline)
+- [readmenator: _app (28 files, cohesion 0.33)](community_2_readmenator_app)
+- [readmenator: _pipeline (28 files, cohesion 0.36)](community_3_readmenator_pipeline)
 - [readmenator: _diagrams (20 files, cohesion 0.41)](community_4_readmenator_diagrams)
 - [readmenator: _flowcharts (17 files, cohesion 0.41)](community_5_readmenator_flowcharts)
 - [readmenator: _video (15 files, cohesion 0.29)](community_6_readmenator_video)
@@ -52,9 +52,9 @@ readmenator query "<question>" --target ReadMenator
 
 | File | Score |
 |------|-------|
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) | 232.1 |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) | 234.1 |
 | [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_models.py) | 208.3 |
-| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py) | 112.4 |
+| [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py) | 114.4 |
 | [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pipeline.py) | 103.8 |
 | [`readmenator/parsers/__init__.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/parsers/__init__.py) | 48.2 |
 
