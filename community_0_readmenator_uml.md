@@ -1,10 +1,10 @@
 # readmenator: _uml
 
-*Community 0 | 39 files | cohesion 0.29*
+*Community 0 | 39 files | cohesion 0.28*
 
 ## Definition
 
-This community groups 39 file(s) rooted at `tests` with dominant language py (cohesion 0.29). Central symbols: `AnalyticsBuilder`, `ConceptExtractor`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`, `Embedder`, `ExclusionEntry`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule y.
+This community groups 39 file(s) rooted at `tests` with dominant language py (cohesion 0.28). Central symbols: `AnalyticsBuilder`, `ConceptExtractor`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`, `Embedder`, `ExclusionEntry`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule y.
 
 ## Files
 
@@ -77,7 +77,7 @@ This community groups 39 file(s) rooted at `tests` with dominant language py (co
 ## Internal vs External Edges
 
 - Internal resolved imports (EXTRACTED): 58
-- Cross-boundary resolved imports (EXTRACTED): 159
+- Cross-boundary resolved imports (EXTRACTED): 160
 
 ## Connections
 
@@ -99,7 +99,7 @@ This community groups 39 file(s) rooted at `tests` with dominant language py (co
 
 - Why do 8 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_concepts.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _uml changed?
-- Should readmenator: _uml be split, given cohesion 0.29?
+- Should readmenator: _uml be split, given cohesion 0.28?
 
 ## Sources
 

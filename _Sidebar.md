@@ -34,6 +34,7 @@
 - [KB_readmenator_p3](Agent-KB_readmenator_p3)
 - [KB_readmenator_p4](Agent-KB_readmenator_p4)
 - [KB_readmenator_p5](Agent-KB_readmenator_p5)
+- [KB_readmenator_p6](Agent-KB_readmenator_p6)
 - [KB_root](Agent-KB_root)
 - [KB_tests](Agent-KB_tests)
 - [KB_tests_p2](Agent-KB_tests_p2)

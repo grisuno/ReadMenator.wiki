@@ -3,6 +3,7 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `doc_order` | function | [`readmenator/_diagrams.py:4033`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py#L4033) | `def doc_order(base)` |
 | `order` | function | [`readmenator/_diagrams.py:3625`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py#L3625) | `def order(entry)` |
 | `publish` | method | [`readmenator/_diagrams.py:3277`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py#L3277) | `def publish(self, maps, project_name, output_dir, stats, renderer, project_root, video_rel, doc_entries, extra_cards)` |
 | `publish_assets` | method | [`readmenator/_diagrams.py:3405`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py#L3405) | `def publish_assets(self, project_root, output_dir)` |
@@ -495,6 +496,5 @@ Previous: [SYMBOLS.md](Agent-SYMBOLS)
 | `_prompt_safe_change` | method | [`readmenator/_mcp_server.py:717`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_mcp_server.py#L717) | `def _prompt_safe_change(self, target)` |
 | `_register_all` | method | [`readmenator/_mcp_server.py:338`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_mcp_server.py#L338) | `def _register_all(self)` |
 | `_resource_analysis` | method | [`readmenator/_mcp_server.py:1164`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_mcp_server.py#L1164) | `def _resource_analysis(self)` |
-| `_resource_analytics` | method | [`readmenator/_mcp_server.py:1253`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_mcp_server.py#L1253) | `def _resource_analytics(self)` |
 
 Next: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)

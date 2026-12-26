@@ -4,7 +4,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 ## Suggested
 
-### Q: What does _config.py depend on, and what depends on it? (115 connections)
+### Q: What does _config.py depend on, and what depends on it? (116 connections)
 
 - Status: unanswered
 
@@ -12,7 +12,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: What does _app.py depend on, and what depends on it? (50 connections)
+### Q: What does _app.py depend on, and what depends on it? (51 connections)
 
 - Status: unanswered
 

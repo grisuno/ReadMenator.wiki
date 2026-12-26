@@ -2,19 +2,19 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 177 files at commit `54ef40d25062`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 178 files at commit `54ef40d25062`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: A token-free, offline, production-grade polyglot codebase knowledge graph & architectural analyzer. ([`README.md:7`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/README.md#L7))
-- Domain vocabulary (term, files): `readmenator` (122), `file` (108), `graph` (80), `files` (78), `project` (72), `node` (68), `one` (66), `config` (66), `edges` (63), `set` (63), `path` (62), `without` (62), `symbols` (62), `build` (59), `text` (59)
+- Domain vocabulary (term, files): `readmenator` (123), `file` (108), `graph` (80), `files` (79), `project` (73), `node` (68), `config` (67), `one` (66), `set` (64), `edges` (63), `without` (63), `path` (62), `symbols` (62), `build` (60), `text` (59)
 - Subsystem `readmenator: _uml`: 39 files, core [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_uml.py): UML class diagram renderer (Mermaid classDiagram) and 12-language stub generator.
 - Subsystem `readmenator/parsers`: 30 files, core [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_models.py): Data model types for the readmenator knowledge graph.
 - Subsystem `readmenator: _app`: 28 files, core [`readmenator/_app.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_app.py): Application orchestrator: scan, resolve, analyze, and write every output.
 - Subsystem `readmenator: _pipeline`: 25 files, core [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pipeline.py): AnalyzerFactory (lazy component construction) and DeepAnalysisRunner.
 - Subsystem `readmenator: _diagrams`: 20 files, core [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py): Self-contained interactive system maps for the knowledge graph.
 - Subsystem `readmenator: _flowcharts`: 17 files, core [`readmenator/_flowcharts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_flowcharts.py): Architecture and execution-flow Mermaid diagrams from static structure.
-- Subsystem `readmenator: _video`: 14 files, core [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py): Cinematic codebase overview video, general purpose.
+- Subsystem `readmenator: _video`: 15 files, core [`readmenator/_video.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_video.py): Cinematic codebase overview video, general purpose.
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -97,7 +97,7 @@ Declared:
 - Each module gets its own logger via `logger = logging.getLogger(__name__)` ([`CLAUDE.md:956`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/CLAUDE.md#L956))
 
 Measured baseline:
-- py: 175 files, 3547 symbols; docstrings on 58% of symbols; functions snake_case (96%); types PascalCase (100%); median file 208 lines, max 4258.
+- py: 176 files, 3568 symbols; docstrings on 59% of symbols; functions snake_case (96%); types PascalCase (100%); median file 212 lines, max 4258.
 - js: 1 files, 35 symbols; docstrings on 100% of symbols; functions snake_case (80%); types PascalCase (40%); median file 5 lines, max 5.
 - sh: 1 files, 1 symbols; docstrings on 100% of symbols; functions snake_case (100%); median file 42 lines, max 42.
 - Tests: 63 files under tests; follow the existing naming (e.g. `test_agent_friendliness.py`).

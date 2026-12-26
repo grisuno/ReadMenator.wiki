@@ -2,6 +2,9 @@
 Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 
 ## Internal Dependencies (continued)
+- [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_explorer.py)
+- [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_exporter.py)
+- [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_forcegraph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_forcegraph.py)
 - [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_htmlpack.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_htmlpack.py)
 - [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_models.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_models.py)
 - [`tests/test_interactive_graph.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_interactive_graph.py) -> [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_provenance.py)
@@ -189,6 +192,7 @@ Previous: [ARCHITECTURE.md](Agent-ARCHITECTURE)
 - [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_ollama.py) -> __future__, json, re, typing, urllib.request
 - [`readmenator/_pages.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pages.py) -> __future__, dataclasses, json, logging, pathlib, re, subprocess, typing
 - [`readmenator/_pipeline.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pipeline.py) -> __future__, typing
+- [`readmenator/_progress.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_progress.py) -> __future__, logging, sys, time, typing
 - [`readmenator/_project_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_project_config.py) -> __future__, dataclasses, json, logging, pathlib, re, time, tomli, tomllib, typing
 - [`readmenator/_projections.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_projections.py) -> __future__, typing
 - [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_provenance.py) -> __future__, dataclasses, typing
