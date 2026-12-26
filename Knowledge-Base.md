@@ -1342,7 +1342,7 @@ Files sorted by how many other files would be affected if they changed. High-imp
 | File | Direct Dependents | Transitive Dependents | Total Impact |
 |------|------------------|----------------------|--------------|
 | `_config.py` | 50 | 0 | 117 |
-| `_category.py` | 9 | 50 | 107 |
+| `_category.py` | 9 | 50 | 106 |
 | `_models.py` | 50 | 0 | 102 |
 | `_base.py` | 20 | 30 | 50 |
 | `_resolver.py` | 8 | 35 | 43 |
