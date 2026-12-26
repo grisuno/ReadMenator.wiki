@@ -8,7 +8,7 @@
   - `list_schemas` (function, line 18) `def list_schemas()`
   - `load_schema` (function, line 27) `def load_schema(name)`
   - `schema_index` (function, line 46) `def schema_index()`
-- Imported by: [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_mcp_server.py), [`tests/test_schemas.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_schemas.py)
+- Imported by: [`readmenator/_mcp_server.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_mcp_server.py), [`tests/test_schemas.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_schemas.py)
 
 ## readmenator/_vendor/force-graph.min.js
 - Doc: Version 1.52.0 force-graph - https://github.com/vasturiano/force-graph

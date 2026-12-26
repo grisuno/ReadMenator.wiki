@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 39 file(s) rooted at `tests` with dominant language py (cohesion 0.29). Central symbols: `AnalyticsBuilder`, `ConceptExtractor`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`, `Embedder`, `ExclusionEntry`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule y.
+This community groups 39 file(s) rooted at `tests` with dominant language py (cohesion 0.29). Central symbols: `AnalyticsBuilder`, `ConceptExtractor`, `Config`, `CursorRulesGenerator`, `DataflowAnalyzer`, `DeadCodeStripper`, `Embedder`, `ExclusionEntry`. Core file: [`tests/test_parsers.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_parsers.py) (87 symbols). Documented purpose: Corpus analytics aggregations for the readmenator knowledge graph.  Computes the explorer dashboard payloads (attribution funnel, distributions, scatter, rule y.
 
 ## Files
 
@@ -12,67 +12,67 @@ This community groups 39 file(s) rooted at `tests` with dominant language py (co
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_analyzer.py) | py | testing | 14 | yes |
-| [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_cache.py) | py | testing | 22 | yes |
-| [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_concepts.py) | py | testing | 8 | no |
-| [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_config.py) | py | testing | 6 | no |
-| [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_cursorrules.py) | py | testing | 12 | yes |
-| [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_dataflow.py) | py | testing | 47 | no |
-| [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_dead_code.py) | py | testing | 15 | yes |
-| [`tests/test_docscheck.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_docscheck.py) | py | testing | 24 | yes |
-| [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_exporter.py) | py | testing | 15 | yes |
-| [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_hotspots.py) | py | testing | 11 | no |
+| [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_analyzer.py) | py | testing | 14 | yes |
+| [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_cache.py) | py | testing | 22 | yes |
+| [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_concepts.py) | py | testing | 8 | no |
+| [`tests/test_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_config.py) | py | testing | 6 | no |
+| [`tests/test_cursorrules.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_cursorrules.py) | py | testing | 12 | yes |
+| [`tests/test_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_dataflow.py) | py | testing | 47 | no |
+| [`tests/test_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_dead_code.py) | py | testing | 15 | yes |
+| [`tests/test_docscheck.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_docscheck.py) | py | testing | 24 | yes |
+| [`tests/test_exporter.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_exporter.py) | py | testing | 15 | yes |
+| [`tests/test_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_hotspots.py) | py | testing | 11 | no |
 
 ### `readmenator` (18 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py) | py | utility | 9 | yes |
-| [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py) | py | utility | 8 | yes |
-| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py) | py | infrastructure | 1 | yes |
-| [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py) | py | utility | 8 | yes |
-| [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py) | py | data_access | 21 | yes |
-| [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dead_code.py) | py | utility | 5 | yes |
-| [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_embed.py) | py | utility | 11 | yes |
-| [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_exclusions.py) | py | utility | 11 | yes |
-| [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_explorer.py) | py | utility | 14 | yes |
-| [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_exporter.py) | py | utility | 16 | yes |
+| [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py) | py | utility | 9 | yes |
+| [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py) | py | utility | 8 | yes |
+| [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) | py | infrastructure | 1 | yes |
+| [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py) | py | utility | 8 | yes |
+| [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py) | py | data_access | 21 | yes |
+| [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dead_code.py) | py | utility | 5 | yes |
+| [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_embed.py) | py | utility | 11 | yes |
+| [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_exclusions.py) | py | utility | 11 | yes |
+| [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_explorer.py) | py | utility | 14 | yes |
+| [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_exporter.py) | py | utility | 16 | yes |
 
 *... and 19 more files in this community.*
 
 
 ## Key Symbols
 
-- `AnalyticsBuilder` (class, [`readmenator/_analytics.py:25`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L25)) `class AnalyticsBuilder` - Builds analytics payloads from scanned topology and findings.
-- `__init__` (method, [`readmenator/_analytics.py:28`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L28)) `def __init__(self, config)` - Initialise with application configuration.
-- `build` (method, [`readmenator/_analytics.py:36`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L36)) `def build(self, nodes, edges, resolved_edges, analysis, findings, layers, v2, ho` - Build the full analytics payload.
-- `_layer_distribution` (method, [`readmenator/_analytics.py:100`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L100)) `def _layer_distribution(self, nodes, layers)` - Count files per architectural layer.
-- `_language_distribution` (method, [`readmenator/_analytics.py:112`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L112)) `def _language_distribution(self, nodes)` - Count files per programming language.
-- `_hotspot_ranking` (method, [`readmenator/_analytics.py:120`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L120)) `def _hotspot_ranking(self, nodes, fan_in, fan_out, hotspots)` - Rank files by combined symbol and connectivity weight.
-- `_rule_yield` (method, [`readmenator/_analytics.py:152`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L152)) `def _rule_yield(self, findings)` - Count security findings per rule with severity breakdown.
-- `_size_bands` (method, [`readmenator/_analytics.py:164`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L164)) `def _size_bands(self, nodes)` - Bucket files by symbol-count bands.
-- `_scatter` (method, [`readmenator/_analytics.py:181`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py#L181)) `def _scatter(self, nodes, fan_in, fan_out, layers)` - Build a file scatter of symbols versus connectivity.
-- `verb_for_relation` (function, [`readmenator/_concepts.py:33`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L33)) `def verb_for_relation(relation)` - Return the verb label for a structural edge relation.
-- `ConceptExtractor` (class, [`readmenator/_concepts.py:38`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L38)) `class ConceptExtractor` - Builds a ConceptGraph from scanned nodes and structural edges.
-- `__init__` (method, [`readmenator/_concepts.py:41`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L41)) `def __init__(self, config)` - Store configuration for concept extraction budgets.
-- `extract` (method, [`readmenator/_concepts.py:47`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L47)) `def extract(self, nodes, edges, resolved_edges)` - Build concepts and verb relations from structural topology.
-- `_tokens_for_node` (method, [`readmenator/_concepts.py:101`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L101)) `def _tokens_for_node(self, node)` - Return atomic noun tokens extracted from one file node.
-- `_tokenize` (method, [`readmenator/_concepts.py:115`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L115)) `def _tokenize(self, text)` - Split text atomically into normalised noun tokens.
-- `_build_relations` (method, [`readmenator/_concepts.py:130`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L130)) `def _build_relations(self, edges, file_to_concepts)` - Aggregate structural edges into concept verb relations.
-- `_build_dialectic` (method, [`readmenator/_concepts.py:169`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py#L169)) `def _build_dialectic(self, concepts, relations)` - Generate deterministic thesis/antithesis/synthesis prompts.
-- `Config` (class, [`readmenator/_config.py:15`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py#L15)) `class Config` - Single source of truth for all readmenator settings.
-- `CursorRulesGenerator` (class, [`readmenator/_cursorrules_generator.py:18`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L18)) `class CursorRulesGenerator` - Generates a .cursorrules file from architectural analysis.
-- `__init__` (method, [`readmenator/_cursorrules_generator.py:25`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L25)) `def __init__(self, config)`
-- `generate` (method, [`readmenator/_cursorrules_generator.py:28`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L28)) `def generate(self, nodes, edges, analysis, layers, violations, project_root)` - Generate the .cursorrules content string.
-- `_build_base_rules` (method, [`readmenator/_cursorrules_generator.py:63`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L63)) `def _build_base_rules(self)`
-- `_extract_layer_constraints` (method, [`readmenator/_cursorrules_generator.py:81`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L81)) `def _extract_layer_constraints(self, layers)`
-- `_extract_analysis_constraints` (method, [`readmenator/_cursorrules_generator.py:92`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L92)) `def _extract_analysis_constraints(self, analysis)`
-- `_extract_violation_rules` (method, [`readmenator/_cursorrules_generator.py:107`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L107)) `def _extract_violation_rules(self, violations)`
-- `_write_file` (method, [`readmenator/_cursorrules_generator.py:115`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py#L115)) `def _write_file(self, project_root, content)`
-- `_strip_noise` (function, [`readmenator/_dataflow.py:96`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py#L96)) `def _strip_noise(line)` - Remove comments and string contents that confuse identifier scans.
-- `_strip_block_comments` (function, [`readmenator/_dataflow.py:107`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py#L107)) `def _strip_block_comments(content)` - Blank block comments while preserving newlines and line numbers.
-- `_blank` (function, [`readmenator/_dataflow.py:110`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py#L110)) `def _blank(match)`
-- `_strip_sizeof` (function, [`readmenator/_dataflow.py:116`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py#L116)) `def _strip_sizeof(line)` - Blank sizeof operands, which never evaluate their argument at runtime.
+- `AnalyticsBuilder` (class, [`readmenator/_analytics.py:25`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L25)) `class AnalyticsBuilder` - Builds analytics payloads from scanned topology and findings.
+- `__init__` (method, [`readmenator/_analytics.py:28`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L28)) `def __init__(self, config)` - Initialise with application configuration.
+- `build` (method, [`readmenator/_analytics.py:36`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L36)) `def build(self, nodes, edges, resolved_edges, analysis, findings, layers, v2, ho` - Build the full analytics payload.
+- `_layer_distribution` (method, [`readmenator/_analytics.py:100`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L100)) `def _layer_distribution(self, nodes, layers)` - Count files per architectural layer.
+- `_language_distribution` (method, [`readmenator/_analytics.py:112`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L112)) `def _language_distribution(self, nodes)` - Count files per programming language.
+- `_hotspot_ranking` (method, [`readmenator/_analytics.py:120`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L120)) `def _hotspot_ranking(self, nodes, fan_in, fan_out, hotspots)` - Rank files by combined symbol and connectivity weight.
+- `_rule_yield` (method, [`readmenator/_analytics.py:152`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L152)) `def _rule_yield(self, findings)` - Count security findings per rule with severity breakdown.
+- `_size_bands` (method, [`readmenator/_analytics.py:164`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L164)) `def _size_bands(self, nodes)` - Bucket files by symbol-count bands.
+- `_scatter` (method, [`readmenator/_analytics.py:181`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py#L181)) `def _scatter(self, nodes, fan_in, fan_out, layers)` - Build a file scatter of symbols versus connectivity.
+- `verb_for_relation` (function, [`readmenator/_concepts.py:33`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L33)) `def verb_for_relation(relation)` - Return the verb label for a structural edge relation.
+- `ConceptExtractor` (class, [`readmenator/_concepts.py:38`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L38)) `class ConceptExtractor` - Builds a ConceptGraph from scanned nodes and structural edges.
+- `__init__` (method, [`readmenator/_concepts.py:41`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L41)) `def __init__(self, config)` - Store configuration for concept extraction budgets.
+- `extract` (method, [`readmenator/_concepts.py:47`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L47)) `def extract(self, nodes, edges, resolved_edges)` - Build concepts and verb relations from structural topology.
+- `_tokens_for_node` (method, [`readmenator/_concepts.py:101`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L101)) `def _tokens_for_node(self, node)` - Return atomic noun tokens extracted from one file node.
+- `_tokenize` (method, [`readmenator/_concepts.py:115`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L115)) `def _tokenize(self, text)` - Split text atomically into normalised noun tokens.
+- `_build_relations` (method, [`readmenator/_concepts.py:130`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L130)) `def _build_relations(self, edges, file_to_concepts)` - Aggregate structural edges into concept verb relations.
+- `_build_dialectic` (method, [`readmenator/_concepts.py:169`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py#L169)) `def _build_dialectic(self, concepts, relations)` - Generate deterministic thesis/antithesis/synthesis prompts.
+- `Config` (class, [`readmenator/_config.py:15`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py#L15)) `class Config` - Single source of truth for all readmenator settings.
+- `CursorRulesGenerator` (class, [`readmenator/_cursorrules_generator.py:18`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L18)) `class CursorRulesGenerator` - Generates a .cursorrules file from architectural analysis.
+- `__init__` (method, [`readmenator/_cursorrules_generator.py:25`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L25)) `def __init__(self, config)`
+- `generate` (method, [`readmenator/_cursorrules_generator.py:28`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L28)) `def generate(self, nodes, edges, analysis, layers, violations, project_root)` - Generate the .cursorrules content string.
+- `_build_base_rules` (method, [`readmenator/_cursorrules_generator.py:63`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L63)) `def _build_base_rules(self)`
+- `_extract_layer_constraints` (method, [`readmenator/_cursorrules_generator.py:81`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L81)) `def _extract_layer_constraints(self, layers)`
+- `_extract_analysis_constraints` (method, [`readmenator/_cursorrules_generator.py:92`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L92)) `def _extract_analysis_constraints(self, analysis)`
+- `_extract_violation_rules` (method, [`readmenator/_cursorrules_generator.py:107`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L107)) `def _extract_violation_rules(self, violations)`
+- `_write_file` (method, [`readmenator/_cursorrules_generator.py:115`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py#L115)) `def _write_file(self, project_root, content)`
+- `_strip_noise` (function, [`readmenator/_dataflow.py:96`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py#L96)) `def _strip_noise(line)` - Remove comments and string contents that confuse identifier scans.
+- `_strip_block_comments` (function, [`readmenator/_dataflow.py:107`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py#L107)) `def _strip_block_comments(content)` - Blank block comments while preserving newlines and line numbers.
+- `_blank` (function, [`readmenator/_dataflow.py:110`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py#L110)) `def _blank(match)`
+- `_strip_sizeof` (function, [`readmenator/_dataflow.py:116`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py#L116)) `def _strip_sizeof(line)` - Blank sizeof operands, which never evaluate their argument at runtime.
 
 ## Internal vs External Edges
 
@@ -90,37 +90,37 @@ This community groups 39 file(s) rooted at `tests` with dominant language py (co
 
 ## Risks
 
-- [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_diagrams.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_docbranch.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_docbranch.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py) via `subprocess` (1 hops)
-- [taint high] [`readmenator/_docmigrate.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_docmigrate.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py) via `subprocess` (1 hops)
-- [layer strict] [`tests/test_pages.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_pages.py) (testing) -> [`readmenator/_pages.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_pages.py) (presentation)
+- [taint high] [`readmenator/_diagrams.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_diagrams.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_docbranch.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_docbranch.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) via `subprocess` (1 hops)
+- [taint high] [`readmenator/_docmigrate.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_docmigrate.py) -> [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py) via `subprocess` (1 hops)
+- [layer strict] [`tests/test_pages.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_pages.py) (testing) -> [`readmenator/_pages.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_pages.py) (presentation)
 
 ## Open Questions
 
-- Why do 8 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_concepts.py))? What purpose do they serve?
+- Why do 8 file(s) lack file-level docs (e.g. [`tests/test_concepts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_concepts.py))? What purpose do they serve?
 - What would break if the most connected file in readmenator: _uml changed?
 - Should readmenator: _uml be split, given cohesion 0.29?
 
 ## Sources
 
-- [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_analytics.py)
-- [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_concepts.py)
-- [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_config.py)
-- [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_cursorrules_generator.py)
-- [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dataflow.py)
-- [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_dead_code.py)
-- [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_embed.py)
-- [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_exclusions.py)
-- [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_explorer.py)
-- [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_exporter.py)
-- [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_hotspots.py)
-- [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_layer_rules.py)
-- [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_ollama.py)
-- [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_provenance.py)
-- [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_refactorizer.py)
-- [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_rule_gen.py)
-- [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_scantext.py)
-- [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/readmenator/_uml.py)
-- [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_analyzer.py)
-- [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/28025c3bbde91031be09f8a366e1e9b4785bafdd/tests/test_cache.py)
+- [`readmenator/_analytics.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_analytics.py)
+- [`readmenator/_concepts.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_concepts.py)
+- [`readmenator/_config.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_config.py)
+- [`readmenator/_cursorrules_generator.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_cursorrules_generator.py)
+- [`readmenator/_dataflow.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dataflow.py)
+- [`readmenator/_dead_code.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_dead_code.py)
+- [`readmenator/_embed.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_embed.py)
+- [`readmenator/_exclusions.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_exclusions.py)
+- [`readmenator/_explorer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_explorer.py)
+- [`readmenator/_exporter.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_exporter.py)
+- [`readmenator/_hotspots.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_hotspots.py)
+- [`readmenator/_layer_rules.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_layer_rules.py)
+- [`readmenator/_ollama.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_ollama.py)
+- [`readmenator/_provenance.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_provenance.py)
+- [`readmenator/_refactorizer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_refactorizer.py)
+- [`readmenator/_rule_gen.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_rule_gen.py)
+- [`readmenator/_scantext.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_scantext.py)
+- [`readmenator/_uml.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/readmenator/_uml.py)
+- [`tests/test_analyzer.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_analyzer.py)
+- [`tests/test_cache.py`](https://github.com/grisuno/ReadMenator/blob/54ef40d2506240dc4ac07dd1b271c1a5eebe804f/tests/test_cache.py)
 - *... and 19 more*
